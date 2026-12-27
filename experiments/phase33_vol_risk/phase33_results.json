@@ -1,0 +1,625 @@
+{
+  "horizon_mean": [
+    {
+      "horizon": 5,
+      "model": "Baseline_HistRV20",
+      "mae": 0.0756,
+      "rmse": 0.1007,
+      "r2": -0.2492,
+      "spearman": 0.1592
+    },
+    {
+      "horizon": 5,
+      "model": "Baseline_TrainMean",
+      "mae": 0.071,
+      "rmse": 0.0929,
+      "r2": -0.1065,
+      "spearman": 0.0
+    },
+    {
+      "horizon": 5,
+      "model": "RandomForestReg",
+      "mae": 0.0701,
+      "rmse": 0.0924,
+      "r2": -0.0838,
+      "spearman": 0.2298
+    },
+    {
+      "horizon": 5,
+      "model": "Ridge",
+      "mae": 0.0694,
+      "rmse": 0.0912,
+      "r2": -0.0678,
+      "spearman": 0.231
+    },
+    {
+      "horizon": 5,
+      "model": "XGBRegressor",
+      "mae": 0.0699,
+      "rmse": 0.0919,
+      "r2": -0.0735,
+      "spearman": 0.2105
+    },
+    {
+      "horizon": 10,
+      "model": "Baseline_HistRV20",
+      "mae": 0.0612,
+      "rmse": 0.0809,
+      "r2": -0.3256,
+      "spearman": 0.2168
+    },
+    {
+      "horizon": 10,
+      "model": "Baseline_TrainMean",
+      "mae": 0.0596,
+      "rmse": 0.0749,
+      "r2": -0.2056,
+      "spearman": 0.0
+    },
+    {
+      "horizon": 10,
+      "model": "RandomForestReg",
+      "mae": 0.057,
+      "rmse": 0.0744,
+      "r2": -0.1735,
+      "spearman": 0.2917
+    },
+    {
+      "horizon": 10,
+      "model": "Ridge",
+      "mae": 0.0568,
+      "rmse": 0.0723,
+      "r2": -0.1185,
+      "spearman": 0.3033
+    },
+    {
+      "horizon": 10,
+      "model": "XGBRegressor",
+      "mae": 0.0559,
+      "rmse": 0.072,
+      "r2": -0.0885,
+      "spearman": 0.2775
+    },
+    {
+      "horizon": 20,
+      "model": "Baseline_HistRV20",
+      "mae": 0.0516,
+      "rmse": 0.0679,
+      "r2": -0.5778,
+      "spearman": 0.2677
+    },
+    {
+      "horizon": 20,
+      "model": "Baseline_TrainMean",
+      "mae": 0.0498,
+      "rmse": 0.0605,
+      "r2": -0.3284,
+      "spearman": 0.0
+    },
+    {
+      "horizon": 20,
+      "model": "RandomForestReg",
+      "mae": 0.0474,
+      "rmse": 0.059,
+      "r2": -0.2517,
+      "spearman": 0.3162
+    },
+    {
+      "horizon": 20,
+      "model": "Ridge",
+      "mae": 0.0485,
+      "rmse": 0.0598,
+      "r2": -0.3117,
+      "spearman": 0.3519
+    },
+    {
+      "horizon": 20,
+      "model": "XGBRegressor",
+      "mae": 0.0466,
+      "rmse": 0.0579,
+      "r2": -0.2006,
+      "spearman": 0.3233
+    }
+  ],
+  "feature_set_mean": [
+    {
+      "horizon": 5,
+      "feature_set": "F_A_base5",
+      "mae": 0.0694,
+      "rmse": 0.0912,
+      "r2": -0.0678,
+      "spearman": 0.231
+    },
+    {
+      "horizon": 5,
+      "feature_set": "F_F_minus_vol_press",
+      "mae": 0.0693,
+      "rmse": 0.091,
+      "r2": -0.0615,
+      "spearman": 0.2393
+    },
+    {
+      "horizon": 5,
+      "feature_set": "F_G_vol_focused",
+      "mae": 0.0687,
+      "rmse": 0.0907,
+      "r2": -0.0435,
+      "spearman": 0.2158
+    },
+    {
+      "horizon": 10,
+      "feature_set": "F_A_base5",
+      "mae": 0.0568,
+      "rmse": 0.0723,
+      "r2": -0.1185,
+      "spearman": 0.3033
+    },
+    {
+      "horizon": 10,
+      "feature_set": "F_F_minus_vol_press",
+      "mae": 0.0567,
+      "rmse": 0.0722,
+      "r2": -0.1165,
+      "spearman": 0.3077
+    },
+    {
+      "horizon": 10,
+      "feature_set": "F_G_vol_focused",
+      "mae": 0.0563,
+      "rmse": 0.0717,
+      "r2": -0.0875,
+      "spearman": 0.2694
+    },
+    {
+      "horizon": 20,
+      "feature_set": "F_A_base5",
+      "mae": 0.0485,
+      "rmse": 0.0598,
+      "r2": -0.3117,
+      "spearman": 0.3519
+    },
+    {
+      "horizon": 20,
+      "feature_set": "F_F_minus_vol_press",
+      "mae": 0.0482,
+      "rmse": 0.0595,
+      "r2": -0.3022,
+      "spearman": 0.3661
+    },
+    {
+      "horizon": 20,
+      "feature_set": "F_G_vol_focused",
+      "mae": 0.0465,
+      "rmse": 0.0568,
+      "r2": -0.1763,
+      "spearman": 0.3625
+    }
+  ],
+  "walkforward_per_stock": [
+    {
+      "stock": "RELIANCE.NS",
+      "variant": "V1_FixedATR",
+      "net_return_pct": -0.014,
+      "max_dd_pct": 1.025,
+      "profit_factor": 0.991,
+      "trades": 11,
+      "avg_trade_net_pct": -0.001,
+      "exposure_pct": 23.61,
+      "avg_notional_inr": 11096.4,
+      "stop_exits": 4,
+      "gap_loss_inr": 571.12
+    },
+    {
+      "stock": "RELIANCE.NS",
+      "variant": "V2_HistRV20_Size",
+      "net_return_pct": -0.148,
+      "max_dd_pct": 0.781,
+      "profit_factor": 0.873,
+      "trades": 11,
+      "avg_trade_net_pct": -0.013,
+      "exposure_pct": 23.61,
+      "avg_notional_inr": 7997.53,
+      "stop_exits": 4,
+      "gap_loss_inr": 428.34
+    },
+    {
+      "stock": "RELIANCE.NS",
+      "variant": "V3_Ridge_Size",
+      "net_return_pct": -0.081,
+      "max_dd_pct": 0.823,
+      "profit_factor": 0.93,
+      "trades": 11,
+      "avg_trade_net_pct": -0.007,
+      "exposure_pct": 23.61,
+      "avg_notional_inr": 8741.29,
+      "stop_exits": 4,
+      "gap_loss_inr": 356.95
+    },
+    {
+      "stock": "RELIANCE.NS",
+      "variant": "V4_Ridge_SizeAndStop",
+      "net_return_pct": -0.507,
+      "max_dd_pct": 0.994,
+      "profit_factor": 0.55,
+      "trades": 10,
+      "avg_trade_net_pct": -0.051,
+      "exposure_pct": 23.18,
+      "avg_notional_inr": 8004.28,
+      "stop_exits": 4,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "RELIANCE.NS",
+      "variant": "V5_ATRPct_Size",
+      "net_return_pct": -0.117,
+      "max_dd_pct": 0.686,
+      "profit_factor": 0.892,
+      "trades": 11,
+      "avg_trade_net_pct": -0.011,
+      "exposure_pct": 23.61,
+      "avg_notional_inr": 7997.64,
+      "stop_exits": 4,
+      "gap_loss_inr": 356.95
+    },
+    {
+      "stock": "HDFCBANK.NS",
+      "variant": "V1_FixedATR",
+      "net_return_pct": -0.885,
+      "max_dd_pct": 2.172,
+      "profit_factor": 0.66,
+      "trades": 13,
+      "avg_trade_net_pct": -0.068,
+      "exposure_pct": 22.28,
+      "avg_notional_inr": 16797.63,
+      "stop_exits": 6,
+      "gap_loss_inr": 1208.69
+    },
+    {
+      "stock": "HDFCBANK.NS",
+      "variant": "V2_HistRV20_Size",
+      "net_return_pct": -1.153,
+      "max_dd_pct": 2.178,
+      "profit_factor": 0.545,
+      "trades": 13,
+      "avg_trade_net_pct": -0.089,
+      "exposure_pct": 22.28,
+      "avg_notional_inr": 15573.22,
+      "stop_exits": 6,
+      "gap_loss_inr": 1183.42
+    },
+    {
+      "stock": "HDFCBANK.NS",
+      "variant": "V3_Ridge_Size",
+      "net_return_pct": -1.151,
+      "max_dd_pct": 2.169,
+      "profit_factor": 0.547,
+      "trades": 13,
+      "avg_trade_net_pct": -0.089,
+      "exposure_pct": 22.28,
+      "avg_notional_inr": 15935.51,
+      "stop_exits": 6,
+      "gap_loss_inr": 1170.35
+    },
+    {
+      "stock": "HDFCBANK.NS",
+      "variant": "V4_Ridge_SizeAndStop",
+      "net_return_pct": -1.293,
+      "max_dd_pct": 2.149,
+      "profit_factor": 0.484,
+      "trades": 13,
+      "avg_trade_net_pct": -0.099,
+      "exposure_pct": 22.28,
+      "avg_notional_inr": 15352.52,
+      "stop_exits": 6,
+      "gap_loss_inr": 1170.35
+    },
+    {
+      "stock": "HDFCBANK.NS",
+      "variant": "V5_ATRPct_Size",
+      "net_return_pct": -1.128,
+      "max_dd_pct": 2.177,
+      "profit_factor": 0.559,
+      "trades": 13,
+      "avg_trade_net_pct": -0.087,
+      "exposure_pct": 22.28,
+      "avg_notional_inr": 16080.05,
+      "stop_exits": 6,
+      "gap_loss_inr": 1208.69
+    },
+    {
+      "stock": "INFY.NS",
+      "variant": "V1_FixedATR",
+      "net_return_pct": -1.194,
+      "max_dd_pct": 1.218,
+      "profit_factor": 0.049,
+      "trades": 5,
+      "avg_trade_net_pct": -0.239,
+      "exposure_pct": 3.26,
+      "avg_notional_inr": 11665.38,
+      "stop_exits": 2,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "INFY.NS",
+      "variant": "V2_HistRV20_Size",
+      "net_return_pct": -1.065,
+      "max_dd_pct": 1.079,
+      "profit_factor": 0.055,
+      "trades": 5,
+      "avg_trade_net_pct": -0.213,
+      "exposure_pct": 3.26,
+      "avg_notional_inr": 11026.84,
+      "stop_exits": 2,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "INFY.NS",
+      "variant": "V3_Ridge_Size",
+      "net_return_pct": -1.135,
+      "max_dd_pct": 1.153,
+      "profit_factor": 0.045,
+      "trades": 5,
+      "avg_trade_net_pct": -0.227,
+      "exposure_pct": 3.26,
+      "avg_notional_inr": 10717.52,
+      "stop_exits": 2,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "INFY.NS",
+      "variant": "V4_Ridge_SizeAndStop",
+      "net_return_pct": -1.132,
+      "max_dd_pct": 1.146,
+      "profit_factor": 0.046,
+      "trades": 5,
+      "avg_trade_net_pct": -0.226,
+      "exposure_pct": 4.35,
+      "avg_notional_inr": 10398.25,
+      "stop_exits": 2,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "INFY.NS",
+      "variant": "V5_ATRPct_Size",
+      "net_return_pct": -1.065,
+      "max_dd_pct": 1.079,
+      "profit_factor": 0.055,
+      "trades": 5,
+      "avg_trade_net_pct": -0.213,
+      "exposure_pct": 3.26,
+      "avg_notional_inr": 11026.84,
+      "stop_exits": 2,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "TCS.NS",
+      "variant": "V1_FixedATR",
+      "net_return_pct": -0.431,
+      "max_dd_pct": 0.661,
+      "profit_factor": 0.589,
+      "trades": 6,
+      "avg_trade_net_pct": -0.072,
+      "exposure_pct": 10.33,
+      "avg_notional_inr": 13608.98,
+      "stop_exits": 2,
+      "gap_loss_inr": 466.27
+    },
+    {
+      "stock": "TCS.NS",
+      "variant": "V2_HistRV20_Size",
+      "net_return_pct": -0.58,
+      "max_dd_pct": 0.634,
+      "profit_factor": 0.429,
+      "trades": 6,
+      "avg_trade_net_pct": -0.097,
+      "exposure_pct": 10.33,
+      "avg_notional_inr": 12058.38,
+      "stop_exits": 2,
+      "gap_loss_inr": 466.27
+    },
+    {
+      "stock": "TCS.NS",
+      "variant": "V3_Ridge_Size",
+      "net_return_pct": -0.58,
+      "max_dd_pct": 0.634,
+      "profit_factor": 0.429,
+      "trades": 6,
+      "avg_trade_net_pct": -0.097,
+      "exposure_pct": 10.33,
+      "avg_notional_inr": 12058.38,
+      "stop_exits": 2,
+      "gap_loss_inr": 466.27
+    },
+    {
+      "stock": "TCS.NS",
+      "variant": "V4_Ridge_SizeAndStop",
+      "net_return_pct": -0.58,
+      "max_dd_pct": 0.634,
+      "profit_factor": 0.429,
+      "trades": 6,
+      "avg_trade_net_pct": -0.097,
+      "exposure_pct": 10.33,
+      "avg_notional_inr": 12058.38,
+      "stop_exits": 2,
+      "gap_loss_inr": 466.27
+    },
+    {
+      "stock": "TCS.NS",
+      "variant": "V5_ATRPct_Size",
+      "net_return_pct": -0.608,
+      "max_dd_pct": 0.662,
+      "profit_factor": 0.419,
+      "trades": 6,
+      "avg_trade_net_pct": -0.101,
+      "exposure_pct": 10.33,
+      "avg_notional_inr": 13092.06,
+      "stop_exits": 2,
+      "gap_loss_inr": 466.27
+    },
+    {
+      "stock": "ICICIBANK.NS",
+      "variant": "V1_FixedATR",
+      "net_return_pct": 0.0,
+      "max_dd_pct": 0.0,
+      "profit_factor": 0.0,
+      "trades": 0,
+      "avg_trade_net_pct": 0.0,
+      "exposure_pct": 0.0,
+      "avg_notional_inr": 0.0,
+      "stop_exits": 0,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "ICICIBANK.NS",
+      "variant": "V2_HistRV20_Size",
+      "net_return_pct": 0.0,
+      "max_dd_pct": 0.0,
+      "profit_factor": 0.0,
+      "trades": 0,
+      "avg_trade_net_pct": 0.0,
+      "exposure_pct": 0.0,
+      "avg_notional_inr": 0.0,
+      "stop_exits": 0,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "ICICIBANK.NS",
+      "variant": "V3_Ridge_Size",
+      "net_return_pct": 0.0,
+      "max_dd_pct": 0.0,
+      "profit_factor": 0.0,
+      "trades": 0,
+      "avg_trade_net_pct": 0.0,
+      "exposure_pct": 0.0,
+      "avg_notional_inr": 0.0,
+      "stop_exits": 0,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "ICICIBANK.NS",
+      "variant": "V4_Ridge_SizeAndStop",
+      "net_return_pct": 0.0,
+      "max_dd_pct": 0.0,
+      "profit_factor": 0.0,
+      "trades": 0,
+      "avg_trade_net_pct": 0.0,
+      "exposure_pct": 0.0,
+      "avg_notional_inr": 0.0,
+      "stop_exits": 0,
+      "gap_loss_inr": 0.0
+    },
+    {
+      "stock": "ICICIBANK.NS",
+      "variant": "V5_ATRPct_Size",
+      "net_return_pct": 0.0,
+      "max_dd_pct": 0.0,
+      "profit_factor": 0.0,
+      "trades": 0,
+      "avg_trade_net_pct": 0.0,
+      "exposure_pct": 0.0,
+      "avg_notional_inr": 0.0,
+      "stop_exits": 0,
+      "gap_loss_inr": 0.0
+    }
+  ],
+  "walkforward_mean": [
+    {
+      "variant": "V1_FixedATR",
+      "net_return_pct": -0.505,
+      "max_dd_pct": 1.015,
+      "profit_factor": 0.458,
+      "trades": 7.0,
+      "avg_trade_net_pct": -0.076,
+      "exposure_pct": 11.896,
+      "stop_exits": 2.8,
+      "gap_loss_inr": 449.216
+    },
+    {
+      "variant": "V2_HistRV20_Size",
+      "net_return_pct": -0.589,
+      "max_dd_pct": 0.934,
+      "profit_factor": 0.38,
+      "trades": 7.0,
+      "avg_trade_net_pct": -0.082,
+      "exposure_pct": 11.896,
+      "stop_exits": 2.8,
+      "gap_loss_inr": 415.606
+    },
+    {
+      "variant": "V3_Ridge_Size",
+      "net_return_pct": -0.589,
+      "max_dd_pct": 0.956,
+      "profit_factor": 0.39,
+      "trades": 7.0,
+      "avg_trade_net_pct": -0.084,
+      "exposure_pct": 11.896,
+      "stop_exits": 2.8,
+      "gap_loss_inr": 398.714
+    },
+    {
+      "variant": "V4_Ridge_SizeAndStop",
+      "net_return_pct": -0.702,
+      "max_dd_pct": 0.985,
+      "profit_factor": 0.302,
+      "trades": 6.8,
+      "avg_trade_net_pct": -0.095,
+      "exposure_pct": 12.028,
+      "stop_exits": 2.8,
+      "gap_loss_inr": 327.324
+    },
+    {
+      "variant": "V5_ATRPct_Size",
+      "net_return_pct": -0.584,
+      "max_dd_pct": 0.921,
+      "profit_factor": 0.385,
+      "trades": 7.0,
+      "avg_trade_net_pct": -0.082,
+      "exposure_pct": 11.896,
+      "stop_exits": 2.8,
+      "gap_loss_inr": 406.382
+    }
+  ],
+  "paired_vs_fixed": {
+    "V2_HistRV20_Size": {
+      "mean_diff_net_ret_pct": -0.084,
+      "mean_diff_max_dd_pct": -0.081,
+      "stocks_better_dd": 3,
+      "stocks_better_ret": 1,
+      "boot_dd_95_ci": [
+        -0.174,
+        -0.003
+      ]
+    },
+    "V3_Ridge_Size": {
+      "mean_diff_net_ret_pct": -0.085,
+      "mean_diff_max_dd_pct": -0.059,
+      "stocks_better_dd": 4,
+      "stocks_better_ret": 1,
+      "boot_dd_95_ci": [
+        -0.135,
+        -0.007
+      ]
+    },
+    "V4_Ridge_SizeAndStop": {
+      "mean_diff_net_ret_pct": -0.198,
+      "mean_diff_max_dd_pct": -0.031,
+      "stocks_better_dd": 4,
+      "stocks_better_ret": 1,
+      "boot_dd_95_ci": [
+        -0.054,
+        -0.012
+      ]
+    },
+    "V5_ATRPct_Size": {
+      "mean_diff_net_ret_pct": -0.079,
+      "mean_diff_max_dd_pct": -0.094,
+      "stocks_better_dd": 2,
+      "stocks_better_ret": 1,
+      "boot_dd_95_ci": [
+        -0.231,
+        0.002
+      ]
+    }
+  },
+  "shadow_replay_rows": 233
+}
