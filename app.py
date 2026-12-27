@@ -15,6 +15,8 @@ from dashboard.paper_trading_v2 import render_paper_trading_v2
 from dashboard.predictions import render_predictions
 from dashboard.risk import render_risk
 from dashboard.risk_intelligence_v2 import render_risk_intelligence_v2
+from dashboard.stock_terminal import render_stock_terminal
+from dashboard.trade_simulator_ui import render_trade_simulator
 from src.models.model_registry import list_model_versions
 from src.utils.helpers import get_project_root, load_all_configs
 
@@ -96,6 +98,8 @@ def main() -> None:
             "Risk Management",
             "Backtest & Ablation",
             "Explainability",
+            "Stock Terminal",
+            "Trade Simulator",
             "v2 Risk Intelligence (Experimental)",
             "v2 Prospective Paper Trading",
         ]
@@ -116,8 +120,12 @@ def main() -> None:
     with tabs[6]:
         render_explainability(data["features"], data["decisions"])
     with tabs[7]:
-        render_risk_intelligence_v2()
+        render_stock_terminal(data["features"], data["decisions"])
     with tabs[8]:
+        render_trade_simulator()
+    with tabs[9]:
+        render_risk_intelligence_v2()
+    with tabs[10]:
         render_paper_trading_v2()
 
 
