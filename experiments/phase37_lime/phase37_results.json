@@ -1,0 +1,202 @@
+{
+  "dataset": "RELIANCE.NS (strict maturity-purged split)",
+  "perturbation_in_bounds_pct": 95.92,
+  "agreement_mean_spearman": {
+    "XGBoost": 0.6667,
+    "ExtraTrees": 0.9,
+    "LogReg": 0.9333
+  },
+  "stability_5seed_mean_spearman": {
+    "XGBoost": 0.93,
+    "ExtraTrees": 0.9867,
+    "LogReg": 0.98
+  },
+  "local_explanations": {
+    "XGBoost": {
+      "SELL": {
+        "date": "2026-12-16",
+        "output_scale": "raw_probability (LIME) vs raw_margin (SHAP)",
+        "lime_weights": {
+          "factor_trend": -0.03743,
+          "factor_momentum": 0.00428,
+          "factor_volatility": 0.11017,
+          "factor_volume_pressure": -0.01085,
+          "factor_market_regime": 0.02434
+        },
+        "shap_values": {
+          "factor_trend": -0.01329,
+          "factor_momentum": 0.00218,
+          "factor_volatility": 0.20979,
+          "factor_volume_pressure": -0.09897,
+          "factor_market_regime": 0.15778
+        },
+        "rank_agreement_spearman": 0.9,
+        "seed_stability_spearman": 0.96
+      },
+      "HOLD": {
+        "date": "2026-12-16",
+        "output_scale": "raw_probability (LIME) vs raw_margin (SHAP)",
+        "lime_weights": {
+          "factor_trend": 0.02062,
+          "factor_momentum": 0.00116,
+          "factor_volatility": -0.02265,
+          "factor_volume_pressure": 0.00033,
+          "factor_market_regime": 0.00054
+        },
+        "shap_values": {
+          "factor_trend": 0.06773,
+          "factor_momentum": -0.08034,
+          "factor_volatility": -0.08306,
+          "factor_volume_pressure": 0.21872,
+          "factor_market_regime": 0.06044
+        },
+        "rank_agreement_spearman": 0.3,
+        "seed_stability_spearman": 0.91
+      },
+      "BUY": {
+        "date": "2026-11-25",
+        "output_scale": "raw_probability (LIME) vs raw_margin (SHAP)",
+        "lime_weights": {
+          "factor_trend": -0.03506,
+          "factor_momentum": -0.02619,
+          "factor_volatility": 0.10358,
+          "factor_volume_pressure": -0.02605,
+          "factor_market_regime": 0.08263
+        },
+        "shap_values": {
+          "factor_trend": -0.15494,
+          "factor_momentum": -0.16635,
+          "factor_volatility": 0.13385,
+          "factor_volume_pressure": -0.02916,
+          "factor_market_regime": 0.23736
+        },
+        "rank_agreement_spearman": 0.8,
+        "seed_stability_spearman": 0.92
+      }
+    },
+    "ExtraTrees": {
+      "SELL": {
+        "date": "2026-12-16",
+        "output_scale": "raw_probability (LIME) vs raw_probability (SHAP)",
+        "lime_weights": {
+          "factor_trend": -0.02061,
+          "factor_momentum": -0.00495,
+          "factor_volatility": 0.03524,
+          "factor_volume_pressure": -0.00208,
+          "factor_market_regime": 0.0379
+        },
+        "shap_values": {
+          "factor_trend": -0.00128,
+          "factor_momentum": -0.00533,
+          "factor_volatility": 0.02108,
+          "factor_volume_pressure": -0.00113,
+          "factor_market_regime": 0.05944
+        },
+        "rank_agreement_spearman": 0.9,
+        "seed_stability_spearman": 0.96
+      },
+      "HOLD": {
+        "date": "2026-12-16",
+        "output_scale": "raw_probability (LIME) vs raw_probability (SHAP)",
+        "lime_weights": {
+          "factor_trend": 0.00908,
+          "factor_momentum": -0.00376,
+          "factor_volatility": -0.01007,
+          "factor_volume_pressure": 0.0024,
+          "factor_market_regime": -0.00609
+        },
+        "shap_values": {
+          "factor_trend": 0.00345,
+          "factor_momentum": -0.00303,
+          "factor_volatility": -0.00747,
+          "factor_volume_pressure": 0.00913,
+          "factor_market_regime": -0.00884
+        },
+        "rank_agreement_spearman": 0.8,
+        "seed_stability_spearman": 1.0
+      },
+      "BUY": {
+        "date": "2026-11-25",
+        "output_scale": "raw_probability (LIME) vs raw_probability (SHAP)",
+        "lime_weights": {
+          "factor_trend": -0.0199,
+          "factor_momentum": -0.01547,
+          "factor_volatility": 0.0436,
+          "factor_volume_pressure": -0.00307,
+          "factor_market_regime": 0.05958
+        },
+        "shap_values": {
+          "factor_trend": -0.01777,
+          "factor_momentum": -0.00941,
+          "factor_volatility": 0.02885,
+          "factor_volume_pressure": -0.00048,
+          "factor_market_regime": 0.04243
+        },
+        "rank_agreement_spearman": 1.0,
+        "seed_stability_spearman": 1.0
+      }
+    },
+    "LogReg": {
+      "SELL": {
+        "date": "2026-12-16",
+        "output_scale": "raw_probability (LIME) vs std_log_odds (SHAP)",
+        "lime_weights": {
+          "factor_trend": -0.01285,
+          "factor_momentum": 0.01878,
+          "factor_volatility": -0.00633,
+          "factor_volume_pressure": -0.01185,
+          "factor_market_regime": 0.07048
+        },
+        "shap_values": {
+          "factor_trend": -0.00642,
+          "factor_momentum": 0.11608,
+          "factor_volatility": -0.0064,
+          "factor_volume_pressure": -0.04278,
+          "factor_market_regime": 0.15979
+        },
+        "rank_agreement_spearman": 0.9,
+        "seed_stability_spearman": 0.94
+      },
+      "HOLD": {
+        "date": "2026-12-16",
+        "output_scale": "raw_probability (LIME) vs std_log_odds (SHAP)",
+        "lime_weights": {
+          "factor_trend": 0.00687,
+          "factor_momentum": -0.03974,
+          "factor_volatility": -0.00362,
+          "factor_volume_pressure": 0.01832,
+          "factor_market_regime": -0.00089
+        },
+        "shap_values": {
+          "factor_trend": 0.00756,
+          "factor_momentum": -0.23503,
+          "factor_volatility": -0.02084,
+          "factor_volume_pressure": 0.08395,
+          "factor_market_regime": -0.00868
+        },
+        "rank_agreement_spearman": 1.0,
+        "seed_stability_spearman": 1.0
+      },
+      "BUY": {
+        "date": "2026-11-25",
+        "output_scale": "raw_probability (LIME) vs std_log_odds (SHAP)",
+        "lime_weights": {
+          "factor_trend": -0.01361,
+          "factor_momentum": -0.02095,
+          "factor_volatility": 0.02292,
+          "factor_volume_pressure": 0.0038,
+          "factor_market_regime": 0.07139
+        },
+        "shap_values": {
+          "factor_trend": 0.01293,
+          "factor_momentum": -0.05495,
+          "factor_volatility": 0.06167,
+          "factor_volume_pressure": 0.01144,
+          "factor_market_regime": 0.12475
+        },
+        "rank_agreement_spearman": 0.9,
+        "seed_stability_spearman": 1.0
+      }
+    }
+  }
+}

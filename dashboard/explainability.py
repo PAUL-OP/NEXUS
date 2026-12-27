@@ -1,6 +1,8 @@
 """Historical Decision Explainability & Signal Replay (zero look-ahead in decision view)."""
 
 from typing import Any
+import json
+from pathlib import Path
 
 import pandas as pd
 import streamlit as st
@@ -72,3 +74,21 @@ def render_explainability(
                     st.caption("No simulated trade entered on the next session (`T+1`) for this decision date.")
         else:
             st.write("Feature snapshot unavailable for retrospective inspection.")
+
+    # Optional post-hoc XAI comparison expander (raw outputs only, never alters decisions)
+    p37_path = Path("experiments/phase37_lime/phase37_results.json")
+    if p37_path.exists():
+        with st.expander("Local XAI Audit: LIME vs SHAP (Raw Model Outputs Only)"):
+            p37 = json.loads(p37_path.read_text(encoding="utf-8"))
+            st.caption(
+                f"Post-hoc audit on `RELIANCE.NS` — explains **raw model outputs**, not calibrated probabilities or risk locks. "
+                f"Gaussian perturbation in-bounds `[-1, 1]`: `{p37.get('perturbation_in_bounds_pct', 'N/A')}%`."
+            )
+            c1, c2 = st.columns(2)
+            with c1:
+                st.markdown("**LIME vs SHAP Rank Agreement (Mean ρ)**")
+                st.json(p37.get("agreement_mean_spearman", {}))
+            with c2:
+                st.markdown("**LIME 5-Seed Stability (Mean ρ)**")
+                st.json(p37.get("stability_5seed_mean_spearman", {}))
+
