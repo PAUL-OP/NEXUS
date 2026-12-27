@@ -41,6 +41,20 @@ def render_overview(
     c3.metric("Simulated Equity", f"₹{latest_eq:,.2f}", f"Signal: {signal}")
     c4.metric("Confidence / Risk", f"{conf:.1%}", risk_status)
 
+    if latest_dec is not None:
+        st.caption(
+            f"**Production Decision Engine (`v1_base`, Frozen)** | "
+            f"BUY: `{float(latest_dec['prob_buy']):.1%}` · HOLD: `{float(latest_dec['prob_hold']):.1%}` · "
+            f"SELL: `{float(latest_dec['prob_sell']):.1%}` · "
+            f"Disagreement: `{float(latest_dec['disagreement']):.4f}` · Entropy: `{float(latest_dec['entropy']):.4f}` · "
+            f"Risk Limits: `0.5%`/trade · `1.5%` daily lock · `8.0%` max DD lock · `1.0%` monthly eval target."
+        )
+        st.info(f"**Latest Decision Reasoning:** {latest_dec['reasoning']}")
+        st.caption(
+            "Tabs 1–7 display the **Production Decision Engine** (`RELIANCE.NS`, historical simulation). "
+            "Tabs 8–9 (`v2 Risk Intelligence`, `v2 Prospective Paper Trading`) are **Experimental Research Views** and never influence production decisions."
+        )
+
     # Price + EMA chart
     tail_df = features_df.tail(252)
     fig = go.Figure()
