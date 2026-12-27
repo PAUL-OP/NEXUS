@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Local caches & raw market data dumps
+data/raw/
+data/cache/
+data/paper_trading_v2/
+
+# Secrets & OS
+.env
+*.key
+.DS_Store
+Thumbs.db

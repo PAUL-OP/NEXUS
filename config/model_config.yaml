@@ -1,0 +1,55 @@
+baseline:
+  weights:
+    trend: 0.25
+    momentum: 0.25
+    volatility: 0.15
+    volume_pressure: 0.20
+    market_regime: 0.15
+  buy_score_threshold: 0.20
+  sell_score_threshold: -0.20
+
+xgboost:
+  objective: "multi:softprob"
+  eval_metric: "mlogloss"
+  max_depth: 3
+  learning_rate: 0.05
+  n_estimators: 80
+  subsample: 0.8
+  colsample_bytree: 0.8
+  reg_alpha: 0.5
+  reg_lambda: 1.5
+  early_stopping_rounds: null
+  seeds: [42, 137, 256]
+
+calibration:
+  method: "isotonic"  # 'sigmoid' or 'isotonic'
+
+uncertainty:
+  max_disagreement: 0.12
+  max_normalized_entropy: 0.980
+
+adaptation:
+  base_confidence_threshold: 0.40
+  min_threshold: 0.40
+  max_threshold: 0.70
+  regime_penalties:
+    bullish: 0.00
+    bearish: 0.04
+    sideways: 0.03
+    high_volatility: 0.06
+  regime_risk_multipliers:
+    bullish: 1.00
+    bearish: 0.75
+    sideways: 0.80
+    high_volatility: 0.50
+  performance:
+    rolling_trades_window: 30
+    min_completed_trades: 5
+    expectancy_coef: 1.5
+    drawdown_reference: 0.03
+    drawdown_coef: 1.0
+    max_penalty: 0.08
+    poor_perf_risk_multiplier: 0.60
+  retraining:
+    frequency_months: 1
+    min_train_rows: 250

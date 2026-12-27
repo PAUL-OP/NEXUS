@@ -1,0 +1,53 @@
+{
+  "version": "v1_base",
+  "created_at": "2026-12-27T14:00:57.128949+00:00",
+  "training_start": "2022-01-12",
+  "training_end": "2024-12-27",
+  "features": [
+    "factor_trend",
+    "factor_momentum",
+    "factor_volatility",
+    "factor_volume_pressure",
+    "factor_market_regime",
+    "regime_code"
+  ],
+  "hyperparameters": {
+    "objective": "multi:softprob",
+    "eval_metric": "mlogloss",
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "n_estimators": 80,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0.5,
+    "reg_lambda": 1.5,
+    "early_stopping_rounds": null,
+    "seeds": [
+      42,
+      137,
+      256
+    ]
+  },
+  "calibration_method": "isotonic",
+  "validation_metrics": {
+    "val_raw": {
+      "log_loss": 1.10668,
+      "brier_score": 0.67499
+    },
+    "val_calibrated": {
+      "log_loss": 1.03901,
+      "brier_score": 0.63385
+    }
+  },
+  "calibration_metrics": {
+    "val_raw": {
+      "log_loss": 1.10668,
+      "brier_score": 0.67499
+    },
+    "val_calibrated": {
+      "log_loss": 1.03901,
+      "brier_score": 0.63385
+    }
+  },
+  "checkpoint_path": "C:\\Users\\Acer\\Desktop\\Nexus\\models\\checkpoints\\v1_base\\ensemble.joblib"
+}

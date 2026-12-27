@@ -1,0 +1,25 @@
+capital:
+  initial_capital_inr: 100000.0
+  max_exposure_pct: 0.95
+
+position_sizing:
+  risk_per_trade_pct: 0.005
+  atr_stop_multiplier: 2.0
+  trailing_stop_atr_multiplier: 2.0
+  max_holding_sessions: 7
+
+limits:
+  daily_loss_limit_pct: 0.015
+  max_drawdown_limit_pct: 0.08
+  monthly_profit_target_pct: 0.01
+
+costs:
+  # NSE equity delivery schedule (simulated)
+  brokerage_pct: 0.0003          # Configurable (0.03% or flat cap)
+  brokerage_max_per_order: 20.0  # INR cap per executed order
+  stt_pct: 0.001                 # 0.1% on buy & sell for delivery
+  exchange_txn_pct: 0.0000322    # NSE equity delivery txn charge
+  sebi_charges_pct: 0.000001     # ₹10 per crore
+  gst_pct: 0.18                  # 18% on brokerage + exchange + SEBI
+  stamp_duty_buy_pct: 0.00015    # 0.015% on buy side only
+  slippage_bps: 5.0              # 5 bps conservative slippage per side

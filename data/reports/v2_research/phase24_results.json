@@ -1,0 +1,713 @@
+{
+  "eval_period": "2024-01-01..2025-12-26",
+  "basket": [
+    "RELIANCE.NS",
+    "HDFCBANK.NS",
+    "INFY.NS",
+    "TCS.NS",
+    "ICICIBANK.NS"
+  ],
+  "git_branch_note": "Workspace is not a git repo; v2 research is isolated under src/v2_research/, models/v2_research/, data/reports/v2_research/.",
+  "regime_classifier_eval": {
+    "RELIANCE.NS": {
+      "accuracy_pct": 30.86,
+      "balanced_accuracy_pct": 32.94,
+      "persistence_pct": 75.26,
+      "transition_rate_pct": 24.74,
+      "per_class": {
+        "trending_up": {
+          "precision": 0.2,
+          "recall": 0.24,
+          "support": 100
+        },
+        "trending_down": {
+          "precision": 0.2286,
+          "recall": 0.0708,
+          "support": 113
+        },
+        "sideways": {
+          "precision": 0.3333,
+          "recall": 0.0105,
+          "support": 95
+        },
+        "low_volatility": {
+          "precision": 0.3257,
+          "recall": 0.8256,
+          "support": 86
+        },
+        "high_volatility": {
+          "precision": 0.4182,
+          "recall": 0.5,
+          "support": 92
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          14,
+          1,
+          38,
+          23
+        ],
+        [
+          40,
+          8,
+          1,
+          42,
+          22
+        ],
+        [
+          27,
+          7,
+          1,
+          41,
+          19
+        ],
+        [
+          14,
+          1,
+          0,
+          71,
+          0
+        ],
+        [
+          15,
+          5,
+          0,
+          26,
+          46
+        ]
+      ]
+    },
+    "HDFCBANK.NS": {
+      "accuracy_pct": 42.59,
+      "balanced_accuracy_pct": 41.01,
+      "persistence_pct": 75.88,
+      "transition_rate_pct": 24.12,
+      "per_class": {
+        "trending_up": {
+          "precision": 0.3333,
+          "recall": 0.3763,
+          "support": 93
+        },
+        "trending_down": {
+          "precision": 0.14,
+          "recall": 0.0833,
+          "support": 84
+        },
+        "sideways": {
+          "precision": 0.2593,
+          "recall": 0.066,
+          "support": 106
+        },
+        "low_volatility": {
+          "precision": 0.6398,
+          "recall": 0.8374,
+          "support": 123
+        },
+        "high_volatility": {
+          "precision": 0.3846,
+          "recall": 0.6875,
+          "support": 80
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          8,
+          3,
+          12,
+          35
+        ],
+        [
+          27,
+          7,
+          5,
+          27,
+          18
+        ],
+        [
+          30,
+          16,
+          7,
+          18,
+          35
+        ],
+        [
+          5,
+          15,
+          0,
+          103,
+          0
+        ],
+        [
+          8,
+          4,
+          12,
+          1,
+          55
+        ]
+      ]
+    },
+    "INFY.NS": {
+      "accuracy_pct": 42.59,
+      "balanced_accuracy_pct": 42.8,
+      "persistence_pct": 82.89,
+      "transition_rate_pct": 17.11,
+      "per_class": {
+        "trending_up": {
+          "precision": 0.2857,
+          "recall": 0.4144,
+          "support": 111
+        },
+        "trending_down": {
+          "precision": 0.4667,
+          "recall": 0.0648,
+          "support": 108
+        },
+        "sideways": {
+          "precision": 0.2,
+          "recall": 0.0122,
+          "support": 82
+        },
+        "low_volatility": {
+          "precision": 0.4375,
+          "recall": 0.8167,
+          "support": 60
+        },
+        "high_volatility": {
+          "precision": 0.5389,
+          "recall": 0.832,
+          "support": 125
+        }
+      },
+      "confusion_matrix": [
+        [
+          46,
+          3,
+          1,
+          24,
+          37
+        ],
+        [
+          58,
+          7,
+          0,
+          22,
+          21
+        ],
+        [
+          31,
+          2,
+          1,
+          17,
+          31
+        ],
+        [
+          10,
+          1,
+          0,
+          49,
+          0
+        ],
+        [
+          16,
+          2,
+          3,
+          0,
+          104
+        ]
+      ]
+    },
+    "TCS.NS": {
+      "accuracy_pct": 37.65,
+      "balanced_accuracy_pct": 37.04,
+      "persistence_pct": 75.67,
+      "transition_rate_pct": 24.33,
+      "per_class": {
+        "trending_up": {
+          "precision": 0.2381,
+          "recall": 0.4667,
+          "support": 75
+        },
+        "trending_down": {
+          "precision": 0.1429,
+          "recall": 0.0556,
+          "support": 108
+        },
+        "sideways": {
+          "precision": 0.3636,
+          "recall": 0.1395,
+          "support": 86
+        },
+        "low_volatility": {
+          "precision": 0.5444,
+          "recall": 0.5765,
+          "support": 85
+        },
+        "high_volatility": {
+          "precision": 0.4655,
+          "recall": 0.6136,
+          "support": 132
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          3,
+          3,
+          8,
+          26
+        ],
+        [
+          34,
+          6,
+          12,
+          20,
+          36
+        ],
+        [
+          27,
+          9,
+          12,
+          9,
+          29
+        ],
+        [
+          20,
+          11,
+          3,
+          49,
+          2
+        ],
+        [
+          31,
+          13,
+          3,
+          4,
+          81
+        ]
+      ]
+    },
+    "ICICIBANK.NS": {
+      "accuracy_pct": 47.33,
+      "balanced_accuracy_pct": 45.02,
+      "persistence_pct": 79.18,
+      "transition_rate_pct": 20.82,
+      "per_class": {
+        "trending_up": {
+          "precision": 0.2834,
+          "recall": 0.5248,
+          "support": 101
+        },
+        "trending_down": {
+          "precision": 0.1458,
+          "recall": 0.0921,
+          "support": 76
+        },
+        "sideways": {
+          "precision": 0.2667,
+          "recall": 0.0808,
+          "support": 99
+        },
+        "low_volatility": {
+          "precision": 0.7984,
+          "recall": 0.7557,
+          "support": 131
+        },
+        "high_volatility": {
+          "precision": 0.6495,
+          "recall": 0.7975,
+          "support": 79
+        }
+      },
+      "confusion_matrix": [
+        [
+          53,
+          21,
+          9,
+          7,
+          11
+        ],
+        [
+          42,
+          7,
+          12,
+          11,
+          4
+        ],
+        [
+          58,
+          8,
+          8,
+          6,
+          19
+        ],
+        [
+          20,
+          11,
+          1,
+          99,
+          0
+        ],
+        [
+          14,
+          1,
+          0,
+          1,
+          63
+        ]
+      ]
+    }
+  },
+  "quantile_diagnostics": [
+    {
+      "horizon_sessions": 1,
+      "mean_pi80_coverage_pct": 82.57,
+      "mean_width_pct": 3.477,
+      "mean_pinball_q10": 0.2456,
+      "mean_pinball_q50": 0.5165,
+      "mean_pinball_q90": 0.2623,
+      "mean_width_vs_err_rho": 0.0813
+    },
+    {
+      "horizon_sessions": 3,
+      "mean_pi80_coverage_pct": 77.91,
+      "mean_width_pct": 5.542,
+      "mean_pinball_q10": 0.4216,
+      "mean_pinball_q50": 0.907,
+      "mean_pinball_q90": 0.4318,
+      "mean_width_vs_err_rho": 0.12
+    },
+    {
+      "horizon_sessions": 5,
+      "mean_pi80_coverage_pct": 76.05,
+      "mean_width_pct": 6.916,
+      "mean_pinball_q10": 0.5585,
+      "mean_pinball_q50": 1.1804,
+      "mean_pinball_q90": 0.5428,
+      "mean_width_vs_err_rho": 0.0892
+    },
+    {
+      "horizon_sessions": 10,
+      "mean_pi80_coverage_pct": 73.59,
+      "mean_width_pct": 9.508,
+      "mean_pinball_q10": 0.821,
+      "mean_pinball_q50": 1.7804,
+      "mean_pinball_q90": 0.7785,
+      "mean_width_vs_err_rho": -0.0023
+    }
+  ],
+  "experiment_aggregate": [
+    {
+      "configuration": "A. Fixed Risk (2.5x ATR)",
+      "port_net_ret_pct": -0.98,
+      "port_max_dd_pct": 1.15,
+      "median_pf": 0.617,
+      "median_wr_pct": 50.0,
+      "total_trades": 133,
+      "mean_exposure_pct": 2.45,
+      "mean_risk_mult": 0.99,
+      "worst_stock_loss_pct": -0.714,
+      "b10_net_ret_95ci": [
+        -2.33,
+        0.39
+      ],
+      "b10_max_dd_95ci": [
+        0.52,
+        2.47
+      ]
+    },
+    {
+      "configuration": "B. Regime Risk Adjustment",
+      "port_net_ret_pct": -1.07,
+      "port_max_dd_pct": 1.18,
+      "median_pf": 0.568,
+      "median_wr_pct": 50.0,
+      "total_trades": 133,
+      "mean_exposure_pct": 2.23,
+      "mean_risk_mult": 0.93,
+      "worst_stock_loss_pct": -0.714,
+      "b10_net_ret_95ci": [
+        -2.28,
+        0.11
+      ],
+      "b10_max_dd_95ci": [
+        0.51,
+        2.42
+      ]
+    },
+    {
+      "configuration": "C. Quantile Uncertainty Adjustment",
+      "port_net_ret_pct": -1.09,
+      "port_max_dd_pct": 1.19,
+      "median_pf": 0.566,
+      "median_wr_pct": 50.0,
+      "total_trades": 133,
+      "mean_exposure_pct": 2.27,
+      "mean_risk_mult": 0.901,
+      "worst_stock_loss_pct": -0.714,
+      "b10_net_ret_95ci": [
+        -2.31,
+        0.13
+      ],
+      "b10_max_dd_95ci": [
+        0.53,
+        2.43
+      ]
+    },
+    {
+      "configuration": "D. Combined Regime + Uncertainty",
+      "port_net_ret_pct": -1.09,
+      "port_max_dd_pct": 1.18,
+      "median_pf": 0.538,
+      "median_wr_pct": 50.0,
+      "total_trades": 133,
+      "mean_exposure_pct": 2.05,
+      "mean_risk_mult": 0.848,
+      "worst_stock_loss_pct": -0.714,
+      "b10_net_ret_95ci": [
+        -2.2,
+        0.01
+      ],
+      "b10_max_dd_95ci": [
+        0.52,
+        2.32
+      ]
+    }
+  ],
+  "per_stock_results": {
+    "RELIANCE.NS": {
+      "A. Fixed Risk (2.5x ATR)": {
+        "net_return_pct": 0.51,
+        "max_dd_pct": 1.65,
+        "pf": 1.25,
+        "win_rate_pct": 53.33,
+        "trades": 15,
+        "exposure_pct": 1.59,
+        "avg_risk_mult": 1.0,
+        "worst_loss_pct": -0.471
+      },
+      "B. Regime Risk Adjustment": {
+        "net_return_pct": 0.32,
+        "max_dd_pct": 1.44,
+        "pf": 1.171,
+        "win_rate_pct": 53.33,
+        "trades": 15,
+        "exposure_pct": 1.44,
+        "avg_risk_mult": 0.9,
+        "worst_loss_pct": -0.471
+      },
+      "C. Quantile Uncertainty Adjustment": {
+        "net_return_pct": 0.29,
+        "max_dd_pct": 1.43,
+        "pf": 1.157,
+        "win_rate_pct": 53.33,
+        "trades": 15,
+        "exposure_pct": 1.43,
+        "avg_risk_mult": 0.877,
+        "worst_loss_pct": -0.412
+      },
+      "D. Combined Regime + Uncertainty": {
+        "net_return_pct": 0.18,
+        "max_dd_pct": 1.22,
+        "pf": 1.113,
+        "win_rate_pct": 53.33,
+        "trades": 15,
+        "exposure_pct": 1.31,
+        "avg_risk_mult": 0.802,
+        "worst_loss_pct": -0.412
+      }
+    },
+    "HDFCBANK.NS": {
+      "A. Fixed Risk (2.5x ATR)": {
+        "net_return_pct": 0.43,
+        "max_dd_pct": 0.95,
+        "pf": 1.256,
+        "win_rate_pct": 70.59,
+        "trades": 17,
+        "exposure_pct": 1.49,
+        "avg_risk_mult": 1.0,
+        "worst_loss_pct": -0.714
+      },
+      "B. Regime Risk Adjustment": {
+        "net_return_pct": 0.33,
+        "max_dd_pct": 0.95,
+        "pf": 1.197,
+        "win_rate_pct": 70.59,
+        "trades": 17,
+        "exposure_pct": 1.45,
+        "avg_risk_mult": 0.971,
+        "worst_loss_pct": -0.714
+      },
+      "C. Quantile Uncertainty Adjustment": {
+        "net_return_pct": 0.26,
+        "max_dd_pct": 0.95,
+        "pf": 1.156,
+        "win_rate_pct": 70.59,
+        "trades": 17,
+        "exposure_pct": 1.43,
+        "avg_risk_mult": 0.922,
+        "worst_loss_pct": -0.714
+      },
+      "D. Combined Regime + Uncertainty": {
+        "net_return_pct": 0.16,
+        "max_dd_pct": 0.95,
+        "pf": 1.095,
+        "win_rate_pct": 70.59,
+        "trades": 17,
+        "exposure_pct": 1.38,
+        "avg_risk_mult": 0.897,
+        "worst_loss_pct": -0.714
+      }
+    },
+    "INFY.NS": {
+      "A. Fixed Risk (2.5x ATR)": {
+        "net_return_pct": -4.2,
+        "max_dd_pct": 4.81,
+        "pf": 0.6,
+        "win_rate_pct": 42.03,
+        "trades": 69,
+        "exposure_pct": 6.69,
+        "avg_risk_mult": 0.95,
+        "worst_loss_pct": -0.479
+      },
+      "B. Regime Risk Adjustment": {
+        "net_return_pct": -4.22,
+        "max_dd_pct": 4.77,
+        "pf": 0.568,
+        "win_rate_pct": 42.03,
+        "trades": 69,
+        "exposure_pct": 5.97,
+        "avg_risk_mult": 0.843,
+        "worst_loss_pct": -0.479
+      },
+      "C. Quantile Uncertainty Adjustment": {
+        "net_return_pct": -4.4,
+        "max_dd_pct": 4.98,
+        "pf": 0.557,
+        "win_rate_pct": 42.03,
+        "trades": 69,
+        "exposure_pct": 6.26,
+        "avg_risk_mult": 0.893,
+        "worst_loss_pct": -0.479
+      },
+      "D. Combined Regime + Uncertainty": {
+        "net_return_pct": -4.2,
+        "max_dd_pct": 4.71,
+        "pf": 0.537,
+        "win_rate_pct": 42.03,
+        "trades": 69,
+        "exposure_pct": 5.47,
+        "avg_risk_mult": 0.784,
+        "worst_loss_pct": -0.479
+      }
+    },
+    "TCS.NS": {
+      "A. Fixed Risk (2.5x ATR)": {
+        "net_return_pct": -0.91,
+        "max_dd_pct": 1.23,
+        "pf": 0.617,
+        "win_rate_pct": 50.0,
+        "trades": 16,
+        "exposure_pct": 1.72,
+        "avg_risk_mult": 1.0,
+        "worst_loss_pct": -0.471
+      },
+      "B. Regime Risk Adjustment": {
+        "net_return_pct": -1.04,
+        "max_dd_pct": 1.28,
+        "pf": 0.526,
+        "win_rate_pct": 50.0,
+        "trades": 16,
+        "exposure_pct": 1.54,
+        "avg_risk_mult": 0.934,
+        "worst_loss_pct": -0.471
+      },
+      "C. Quantile Uncertainty Adjustment": {
+        "net_return_pct": -0.98,
+        "max_dd_pct": 1.21,
+        "pf": 0.566,
+        "win_rate_pct": 50.0,
+        "trades": 16,
+        "exposure_pct": 1.57,
+        "avg_risk_mult": 0.93,
+        "worst_loss_pct": -0.436
+      },
+      "D. Combined Regime + Uncertainty": {
+        "net_return_pct": -0.96,
+        "max_dd_pct": 1.2,
+        "pf": 0.538,
+        "win_rate_pct": 50.0,
+        "trades": 16,
+        "exposure_pct": 1.44,
+        "avg_risk_mult": 0.871,
+        "worst_loss_pct": -0.436
+      }
+    },
+    "ICICIBANK.NS": {
+      "A. Fixed Risk (2.5x ATR)": {
+        "net_return_pct": -0.7,
+        "max_dd_pct": 0.79,
+        "pf": 0.5,
+        "win_rate_pct": 25.0,
+        "trades": 16,
+        "exposure_pct": 0.76,
+        "avg_risk_mult": 1.0,
+        "worst_loss_pct": -0.393
+      },
+      "B. Regime Risk Adjustment": {
+        "net_return_pct": -0.7,
+        "max_dd_pct": 0.79,
+        "pf": 0.5,
+        "win_rate_pct": 25.0,
+        "trades": 16,
+        "exposure_pct": 0.76,
+        "avg_risk_mult": 1.0,
+        "worst_loss_pct": -0.393
+      },
+      "C. Quantile Uncertainty Adjustment": {
+        "net_return_pct": -0.6,
+        "max_dd_pct": 0.73,
+        "pf": 0.519,
+        "win_rate_pct": 25.0,
+        "trades": 16,
+        "exposure_pct": 0.67,
+        "avg_risk_mult": 0.884,
+        "worst_loss_pct": -0.361
+      },
+      "D. Combined Regime + Uncertainty": {
+        "net_return_pct": -0.6,
+        "max_dd_pct": 0.73,
+        "pf": 0.519,
+        "win_rate_pct": 25.0,
+        "trades": 16,
+        "exposure_pct": 0.67,
+        "avg_risk_mult": 0.884,
+        "worst_loss_pct": -0.361
+      }
+    }
+  },
+  "latest_reliance_snapshot": {
+    "date": "2025-12-26",
+    "predicted_regime": "low_volatility",
+    "regime_max_prob": 0.8627,
+    "regime_probs": {
+      "trending_up": 0.048,
+      "trending_down": 0.0709,
+      "sideways": 0.0105,
+      "low_volatility": 0.8627,
+      "high_volatility": 0.008
+    },
+    "q10_pct": -2.824,
+    "q50_pct": 0.099,
+    "q90_pct": 3.06,
+    "width_pct": 5.884,
+    "baseline_width_pct": 6.758,
+    "exposure_multiplier": 1.0,
+    "suggested_qty": 10,
+    "eligible": true,
+    "warning": "NORMAL",
+    "reason": "regime=low_volatility (x1.00), PI_width=5.88% vs base=6.76% (x1.00), dd=0.00% (x1.00) -> mult=1.00, qty=10"
+  }
+}

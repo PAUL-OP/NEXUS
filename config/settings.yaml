@@ -1,0 +1,39 @@
+project:
+  name: "NEXUS Trade"
+  subtitle: "Adaptive Five-Factor Trading Intelligence"
+  mode: "historical_simulation"
+  timezone: "Asia/Kolkata"
+
+data:
+  primary_symbol: "RELIANCE.NS"
+  benchmark_symbol: "^NSEI"
+  vix_symbol: "^INDIAVIX"
+  target_years: 5
+  min_years: 2
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  cache_dir: "data/cache"
+  reports_dir: "data/reports"
+
+features:
+  ema_periods: [20, 50, 200]
+  rsi_period: 14
+  roc_periods: [5, 10]
+  atr_period: 14
+  realized_vol_window: 20
+  volume_window: 20
+  obv_momentum_window: 10
+  normalization_window: 252
+  high_vix_percentile_threshold: 80.0
+  regime_trend_threshold: 0.15
+
+labels:
+  forward_horizon_sessions: 5
+  buy_threshold_net: 0.0075
+  sell_threshold_net: -0.0075
+
+splits:
+  train_ratio: 0.60
+  val_ratio: 0.20
+  test_ratio: 0.20
+  purge_sessions: 5
