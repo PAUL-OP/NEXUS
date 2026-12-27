@@ -1,0 +1,12 @@
+# Phase 39 — Top 10 Judge Q&A (Grounded in Actual Code & Measured Results)
+
+1. **Why these five factors?** Cover distinct axes (trend, momentum, volatility, custom volume-pressure, macro regime) bounded `[-1, +1]` using only day-`T` close data. Ablation showed `volatility` & `market_regime` strongly predict forward volatility (5/5 stocks), while `volume_pressure` is weak (`F_F` beat `A_orig5` in Phase 34).
+2. **Why isn't the system claiming profitability?** `2024–2025` 5-stock validation was negative after `~0.37%` RT NSE delivery costs, and `2026` was previously examined during diagnostics. We prioritize honest measurement and risk control over cherry-picked backtests.
+3. **How did you prevent data leakage?** Found a `dt - 10 calendar days` holiday bug in Phase 16; fixed with explicit `label_maturity_date < dt` purging + internal train/calibration purge (zero violations verified).
+4. **Why keep `isotonic` in production when `temperature` had lower ECE?** Phase 18 showed `temperature` collapsed trade counts at the `0.40` threshold (`8–14` vs `43` trades); we froze production to avoid post-hoc threshold chasing.
+5. **What is the strongest ML signal you found?** Forward **realized volatility** (`Ridge` on `C_vol_focused`): beats both `HistRV20` and `TrainMean` at `5d/10d/20d` (`ρ = +0.216 → +0.383`).
+6. **What about Phase 34's `5d bin_margin` `+1.266%` result?** Small sample (`15.2` trades/stock) on previously examined data — treated strictly as a Phase 35 shadow-evaluation hypothesis (`LogReg_L2`: `Bal Acc 0.5371`, `ROC-AUC 0.5553`).
+7. **Do SHAP and LIME explain the final trade decision?** No — they explain **raw model outputs only** (`output_margin`, `predict_proba`, or standardized `log-odds`), separate from calibrated probabilities, entropy gates, and risk locks.
+8. **Why do LIME and SHAP agree less on XGBoost (`ρ = +0.667`)?** Discretized LIME fits a Gaussian linear surrogate to `predict_proba`, whereas `TreeExplainer` explains exact tree `output_margin` paths.
+9. **How are transaction costs and slippage handled?** Exact NSE equity delivery charges (brokerage, STT, exchange, SEBI, GST, stamp duty) + `5 bps` slippage/side (`~0.37%` RT), counted **exactly once** in both backtest cash flow and Trade Simulator.
+10. **Are non-`RELIANCE` stocks using fabricated predictions?** No — `RELIANCE.NS` is frozen `v1_base` **Production**, and `HDFCBANK`, `INFY`, `TCS`, `ICICIBANK` run isolated zero-leakage walk-forward **Research (Non-Prod)** logs.
