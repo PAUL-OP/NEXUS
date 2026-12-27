@@ -235,8 +235,8 @@ def render_minimal_overview(
     with b1:
         with st.container(border=True):
             st.markdown(
-                "<div style='height:112px;display:flex;flex-direction:column;justify-content:flex-start;'>"
-                "<h4 style='margin:0 0 0.45rem 0;font-size:1.12rem;color:#F8FAFC;'>Trade Simulator</h4>"
+                "<div style='min-height:128px;margin-bottom:0.5rem;display:flex;flex-direction:column;justify-content:flex-start;'>"
+                "<div style='font-size:1.12rem;font-weight:700;color:#F8FAFC;margin-bottom:0.45rem;'>Trade Simulator</div>"
                 "<div class='nexus-muted' style='font-size:0.9rem;line-height:1.45;'>Plan hypothetical trades with real NSE delivery costs, stop-loss scenarios, and 0.50% max risk.</div>"
                 "</div>",
                 unsafe_allow_html=True,
@@ -265,12 +265,12 @@ def render_minimal_overview(
 
             st.markdown(
                 f"""
-                <div style="height:112px;display:flex;flex-direction:column;justify-content:flex-start;">
-                  <h4 style="margin:0 0 0.2rem 0;font-size:1.12rem;color:#F8FAFC;">Backtest Summary</h4>
-                  <div class="nexus-muted" style="font-size:0.82rem;margin-bottom:0.55rem;">{period_label} · RELIANCE.NS</div>
-                  <div style="display:flex;justify-content:space-between;padding-right:0.5rem;">
-                    <div><div style="font-size:1.45rem;font-weight:800;color:{ret_color};line-height:1.1;">{ret_str}</div><div class="nexus-muted" style="font-size:0.8rem;">Net Return</div></div>
-                    <div><div style="font-size:1.45rem;font-weight:800;color:#C4B5FD;line-height:1.1;">{wr_str}</div><div class="nexus-muted" style="font-size:0.8rem;">Win Rate</div></div>
+                <div style="min-height:128px;margin-bottom:0.5rem;display:flex;flex-direction:column;justify-content:flex-start;">
+                  <div style="font-size:1.12rem;font-weight:700;color:#F8FAFC;margin-bottom:0.2rem;">Backtest Summary</div>
+                  <div class="nexus-muted" style="font-size:0.82rem;margin-bottom:0.65rem;">{period_label} · RELIANCE.NS</div>
+                  <div style="display:flex;justify-content:space-between;padding-right:0.5rem;padding-bottom:0.35rem;">
+                    <div><div style="font-size:1.45rem;font-weight:800;color:{ret_color};line-height:1.15;">{ret_str}</div><div class="nexus-muted" style="font-size:0.8rem;margin-top:0.15rem;">Net Return</div></div>
+                    <div><div style="font-size:1.45rem;font-weight:800;color:#C4B5FD;line-height:1.15;">{wr_str}</div><div class="nexus-muted" style="font-size:0.8rem;margin-top:0.15rem;">Win Rate</div></div>
                   </div>
                 </div>
                 """,
@@ -282,8 +282,8 @@ def render_minimal_overview(
     with b3:
         with st.container(border=True):
             st.markdown(
-                f"<div style='height:112px;display:flex;flex-direction:column;justify-content:flex-start;'>"
-                f"<h4 style='margin:0 0 0.45rem 0;font-size:1.12rem;color:#F8FAFC;'>Historical Replay</h4>"
+                f"<div style='min-height:128px;margin-bottom:0.5rem;display:flex;flex-direction:column;justify-content:flex-start;'>"
+                f"<div style='font-size:1.12rem;font-weight:700;color:#F8FAFC;margin-bottom:0.45rem;'>Historical Replay</div>"
                 f"<div class='nexus-muted' style='font-size:0.9rem;line-height:1.45;'>Inspect {len(decisions_df)} recorded past signals with day-T factors and isolated post-decision outcomes.</div>"
                 f"</div>",
                 unsafe_allow_html=True,
