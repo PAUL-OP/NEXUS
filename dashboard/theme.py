@@ -17,55 +17,71 @@ def inject_nexus_theme() -> None:
             background: transparent;
         }
         .block-container {
-            padding-top: 1.2rem;
-            padding-bottom: 1.8rem;
-            max-width: 1400px;
+            padding-top: 0.65rem;
+            padding-bottom: 0.8rem;
+            padding-left: 1.3rem;
+            padding-right: 1.3rem;
+            max-width: 100% !important;
         }
-        /* Sidebar styling */
+        /* Sidebar styling (~14% of 1440px viewport) */
         section[data-testid="stSidebar"] {
             background-color: #0B1224;
             border-right: 1px solid rgba(59, 130, 246, 0.16);
+            min-width: 196px !important;
+            max-width: 216px !important;
+            width: 14.5vw !important;
+        }
+        section[data-testid="stSidebar"] > div:first-child {
+            padding-top: 0.8rem;
+            padding-left: 0.65rem;
+            padding-right: 0.65rem;
         }
         section[data-testid="stSidebar"] .stRadio > label {
             display: none;
         }
         section[data-testid="stSidebar"] div[role="radiogroup"] label {
-            padding: 0.45rem 0.75rem;
+            padding: 0.5rem 0.7rem;
             border-radius: 8px;
-            margin-bottom: 2px;
+            margin-bottom: 3px;
+            font-size: 0.92rem;
             transition: background 0.15s ease;
         }
         section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
-            background: rgba(37, 99, 235, 0.14);
+            background: rgba(37, 99, 235, 0.16);
         }
-        /* Bordered container cards */
+        /* Bordered container cards: tighter padding, fuller density */
         div[data-testid="stVerticalBlockBorderWrapper"] {
-            background: rgba(15, 23, 43, 0.88);
-            border: 1px solid rgba(59, 130, 246, 0.20) !important;
+            background: rgba(15, 23, 43, 0.90);
+            border: 1px solid rgba(59, 130, 246, 0.22) !important;
             border-radius: 14px !important;
-            padding: 0.85rem 1.05rem !important;
+            padding: 0.7rem 0.95rem !important;
+        }
+        div[data-testid="stVerticalBlock"] {
+            gap: 0.55rem;
         }
         /* Metric polish */
         div[data-testid="stMetric"] {
             background: rgba(11, 18, 36, 0.55);
-            border: 1px solid rgba(59, 130, 246, 0.14);
+            border: 1px solid rgba(59, 130, 246, 0.16);
             border-radius: 10px;
-            padding: 0.55rem 0.75rem;
+            padding: 0.65rem 0.85rem;
         }
         div[data-testid="stMetricLabel"] p {
-            font-size: 0.78rem;
+            font-size: 0.84rem;
             color: #94A3B8;
         }
         div[data-testid="stMetricValue"] {
-            font-size: 1.28rem;
+            font-size: 1.48rem;
             font-weight: 700;
             color: #F1F5F9;
         }
         /* Primary buttons */
         .stButton > button {
-            border-radius: 8px;
+            border-radius: 9px;
             font-weight: 600;
-            border: 1px solid rgba(59, 130, 246, 0.35);
+            font-size: 0.95rem;
+            padding: 0.5rem 0.9rem;
+            border: 1px solid rgba(59, 130, 246, 0.38);
             background: rgba(37, 99, 235, 0.18);
             color: #E6EDF7;
         }
@@ -82,53 +98,53 @@ def inject_nexus_theme() -> None:
         /* Custom pills & badges */
         .nexus-pill {
             display: inline-block;
-            padding: 0.22rem 0.65rem;
+            padding: 0.28rem 0.75rem;
             border-radius: 999px;
-            font-size: 0.76rem;
+            font-size: 0.82rem;
             font-weight: 600;
-            border: 1px solid rgba(59, 130, 246, 0.25);
-            background: rgba(15, 23, 43, 0.9);
+            border: 1px solid rgba(59, 130, 246, 0.28);
+            background: rgba(15, 23, 43, 0.92);
             color: #CBD5E1;
         }
         .nexus-pill-green {
-            background: rgba(16, 185, 129, 0.14);
-            border-color: rgba(16, 185, 129, 0.45);
+            background: rgba(16, 185, 129, 0.15);
+            border-color: rgba(16, 185, 129, 0.48);
             color: #34D399;
         }
         .nexus-pill-amber {
-            background: rgba(245, 158, 11, 0.14);
-            border-color: rgba(245, 158, 11, 0.45);
+            background: rgba(245, 158, 11, 0.15);
+            border-color: rgba(245, 158, 11, 0.48);
             color: #FBBF24;
         }
         .nexus-pill-red {
-            background: rgba(239, 68, 68, 0.14);
-            border-color: rgba(239, 68, 68, 0.45);
+            background: rgba(239, 68, 68, 0.15);
+            border-color: rgba(239, 68, 68, 0.48);
             color: #F87171;
         }
         .nexus-pill-purple {
-            background: rgba(139, 92, 246, 0.14);
-            border-color: rgba(139, 92, 246, 0.45);
+            background: rgba(139, 92, 246, 0.15);
+            border-color: rgba(139, 92, 246, 0.48);
             color: #C4B5FD;
         }
         .nexus-decision-banner {
             border-radius: 999px;
-            padding: 0.55rem 1.2rem;
+            padding: 0.85rem 1.4rem;
             text-align: center;
-            font-size: 1.55rem;
+            font-size: 2.15rem;
             font-weight: 800;
             letter-spacing: 0.06em;
-            margin: 0.35rem 0 0.75rem 0;
+            margin: 0.45rem 0 0.95rem 0;
         }
         .nexus-kv {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 0.38rem 0;
-            border-bottom: 1px solid rgba(148, 163, 184, 0.10);
-            font-size: 0.88rem;
+            padding: 0.56rem 0;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+            font-size: 0.96rem;
         }
         .nexus-kv:last-child { border-bottom: none; }
-        .nexus-muted { color: #94A3B8; font-size: 0.82rem; }
+        .nexus-muted { color: #94A3B8; font-size: 0.88rem; }
         </style>
         """,
         unsafe_allow_html=True,

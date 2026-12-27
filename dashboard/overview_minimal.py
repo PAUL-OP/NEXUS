@@ -1,4 +1,4 @@
-"""Minimal Demo-First Overview Page matching the NEXUS deep-navy mockup (real outputs only)."""
+"""Minimal Demo-First Overview Page scaled for 1440x900 desktop density (real outputs only)."""
 
 from typing import Any
 
@@ -26,19 +26,19 @@ def render_minimal_overview(
     exp_results: dict[str, Any],
     model_cfg: dict[str, Any],
 ) -> None:
-    """Render the clean header + Stock Analysis / AI Decision row + 3 compact bottom cards."""
+    """Render full-width 1440x900 header + Stock Analysis / AI Decision row + 3 bottom cards."""
     freshness = assess_data_freshness(features_df, "NSE (Offline Processed)")
 
     # --- Header ---
-    h_left, h_right = st.columns([3, 2])
+    h_left, h_right = st.columns([3.0, 2.0])
     with h_left:
         st.markdown(
             """
-            <div style="margin-bottom:0.25rem;">
-              <div style="font-size:1.75rem;font-weight:800;letter-spacing:-0.02em;color:#F8FAFC;line-height:1.15;">
+            <div style="margin-bottom:0.15rem;">
+              <div style="font-size:2.05rem;font-weight:800;letter-spacing:-0.02em;color:#F8FAFC;line-height:1.12;">
                 Smarter Trading. Lower Risk.
               </div>
-              <div class="nexus-muted" style="margin-top:0.2rem;">
+              <div class="nexus-muted" style="font-size:0.95rem;margin-top:0.18rem;">
                 AI-driven insights with transparent decision making — historical simulation only.
               </div>
             </div>
@@ -49,7 +49,7 @@ def render_minimal_overview(
         dot_color = "#10B981" if freshness.available else "#EF4444"
         st.markdown(
             f"""
-            <div style="display:flex;justify-content:flex-end;gap:0.5rem;align-items:center;padding-top:0.45rem;flex-wrap:wrap;">
+            <div style="display:flex;justify-content:flex-end;gap:0.6rem;align-items:center;padding-top:0.55rem;flex-wrap:wrap;">
               <span class="nexus-pill">
                 <span style="color:{dot_color};">●</span> Data: {freshness.source_label}
               </span>
@@ -59,15 +59,13 @@ def render_minimal_overview(
             unsafe_allow_html=True,
         )
 
-    st.write("")
-
-    # --- Main Row ---
-    left_col, right_col = st.columns([1.85, 1.0], gap="medium")
+    # --- Main Two-Column Row ---
+    left_col, right_col = st.columns([1.95, 1.0], gap="medium")
 
     with left_col:
         with st.container(border=True):
-            t_col1, t_col2 = st.columns([1.2, 1.0])
-            t_col1.markdown("#### Stock Analysis")
+            t_col1, t_col2 = st.columns([1.25, 1.0])
+            t_col1.markdown("<h3 style='margin:0;font-size:1.25rem;color:#F8FAFC;'>Stock Analysis</h3>", unsafe_allow_html=True)
             symbol = t_col2.selectbox(
                 "Stock",
                 UNIVERSE,
@@ -93,13 +91,13 @@ def render_minimal_overview(
                 chg_color = "#10B981" if chg >= 0 else "#EF4444"
                 pill_cls = "nexus-pill-green" if "PROCESSED" in badge else "nexus-pill-amber"
 
-                p_col, tf_col = st.columns([1.3, 1.0])
+                p_col, tf_col = st.columns([1.35, 1.0])
                 p_col.markdown(
                     f"""
-                    <div style="font-size:1.75rem;font-weight:800;color:#F8FAFC;line-height:1.1;">
+                    <div style="font-size:2.15rem;font-weight:800;color:#F8FAFC;line-height:1.08;">
                       ₹ {latest_close:,.2f}
                     </div>
-                    <div style="color:{chg_color};font-weight:600;font-size:0.9rem;margin:0.15rem 0 0.45rem 0;">
+                    <div style="color:{chg_color};font-weight:700;font-size:1.02rem;margin:0.18rem 0 0.25rem 0;">
                       {arrow} {chg:+,.2f} ({chg_pct:+.2f}%) &nbsp;
                       <span class="nexus-pill {pill_cls}">● {badge.split(' (')[0]}</span>
                     </div>
@@ -116,12 +114,12 @@ def render_minimal_overview(
                 )
                 tail = df_stock.tail(TIMEFRAMES[tf_label])
 
-                # Combined Candlestick + Volume subplot
+                # Combined Candlestick + Volume subplot scaled for 1440x900
                 fig = make_subplots(
                     rows=2,
                     cols=1,
                     shared_xaxes=True,
-                    vertical_spacing=0.04,
+                    vertical_spacing=0.035,
                     row_heights=[0.74, 0.26],
                 )
                 fig.add_trace(
@@ -142,7 +140,7 @@ def render_minimal_overview(
                 )
                 if "Volume" in tail.columns:
                     vol_colors = [
-                        "rgba(16,185,129,0.55)" if c >= o else "rgba(239,68,68,0.55)"
+                        "rgba(16,185,129,0.58)" if c >= o else "rgba(239,68,68,0.58)"
                         for o, c in zip(tail["Open"], tail["Close"])
                     ]
                     fig.add_trace(
@@ -153,20 +151,20 @@ def render_minimal_overview(
                 fig.update_layout(
                     template="plotly_dark",
                     paper_bgcolor="rgba(0,0,0,0)",
-                    plot_bgcolor="rgba(7,13,27,0.45)",
+                    plot_bgcolor="rgba(7,13,27,0.48)",
                     showlegend=False,
                     xaxis_rangeslider_visible=False,
-                    height=290,
-                    margin=dict(l=8, r=8, t=8, b=8),
+                    height=375,
+                    margin=dict(l=6, r=6, t=6, b=6),
                 )
-                fig.update_xaxes(showgrid=False)
-                fig.update_yaxes(gridcolor="rgba(148,163,184,0.08)", side="right")
+                fig.update_xaxes(showgrid=False, tickfont=dict(size=12))
+                fig.update_yaxes(gridcolor="rgba(148,163,184,0.09)", side="right", tickfont=dict(size=12))
                 st.plotly_chart(fig, width="stretch")
                 st.caption(f"Historical session close through `{s_fresh.latest_date}` ({len(tail)} sessions shown).")
 
     with right_col:
         with st.container(border=True):
-            st.markdown("#### AI Decision")
+            st.markdown("<h3 style='margin:0;font-size:1.25rem;color:#F8FAFC;'>AI Decision</h3>", unsafe_allow_html=True)
             if symbol == "RELIANCE.NS" and not decisions_df.empty:
                 latest_dec = decisions_df.iloc[-1]
                 dec_dt = decisions_df.index[-1].strftime("%Y-%m-%d")
@@ -174,14 +172,14 @@ def render_minimal_overview(
                 action = gates["action"]
 
                 if action == "BUY":
-                    bg, fg, icon = "rgba(16,185,129,0.20)", "#34D399", "▲"
+                    bg, fg, icon = "rgba(16,185,129,0.22)", "#34D399", "▲"
                 elif action == "SELL":
-                    bg, fg, icon = "rgba(239,68,68,0.20)", "#F87171", "▼"
+                    bg, fg, icon = "rgba(239,68,68,0.22)", "#F87171", "▼"
                 else:
-                    bg, fg, icon = "rgba(245,158,11,0.18)", "#FBBF24", "◆"
+                    bg, fg, icon = "rgba(245,158,11,0.20)", "#FBBF24", "◆"
 
                 st.markdown(
-                    f'<div class="nexus-decision-banner" style="background:{bg};color:{fg};border:1px solid {fg}55;">'
+                    f'<div class="nexus-decision-banner" style="background:{bg};color:{fg};border:1.5px solid {fg}66;">'
                     f"{icon} {action}</div>",
                     unsafe_allow_html=True,
                 )
@@ -189,17 +187,17 @@ def render_minimal_overview(
                 pc1, pc2, pc3 = st.columns(3)
                 pc1.markdown(
                     f"<div style='text-align:center;'><div class='nexus-muted'>Buy</div>"
-                    f"<div style='color:#10B981;font-weight:700;font-size:1.1rem;'>{gates['prob_buy']:.1%}</div></div>",
+                    f"<div style='color:#10B981;font-weight:800;font-size:1.45rem;'>{gates['prob_buy']:.1%}</div></div>",
                     unsafe_allow_html=True,
                 )
                 pc2.markdown(
                     f"<div style='text-align:center;'><div class='nexus-muted'>Sell</div>"
-                    f"<div style='color:#EF4444;font-weight:700;font-size:1.1rem;'>{gates['prob_sell']:.1%}</div></div>",
+                    f"<div style='color:#EF4444;font-weight:800;font-size:1.45rem;'>{gates['prob_sell']:.1%}</div></div>",
                     unsafe_allow_html=True,
                 )
                 pc3.markdown(
                     f"<div style='text-align:center;'><div class='nexus-muted'>Hold</div>"
-                    f"<div style='color:#F59E0B;font-weight:700;font-size:1.1rem;'>{gates['prob_hold']:.1%}</div></div>",
+                    f"<div style='color:#F59E0B;font-weight:800;font-size:1.45rem;'>{gates['prob_hold']:.1%}</div></div>",
                     unsafe_allow_html=True,
                 )
 
@@ -207,11 +205,11 @@ def render_minimal_overview(
                 rg_label = "Passed" if gates["risk_ok"] else gates["risk_status"]
                 st.markdown(
                     f"""
-                    <div style="margin-top:0.75rem;">
-                      <div class="nexus-kv"><span class="nexus-muted">Confidence (Top Class)</span><strong>{gates['max_prob']:.1%}</strong></div>
-                      <div class="nexus-kv"><span class="nexus-muted">Uncertainty (Entropy)</span><strong>{gates['entropy']:.3f}</strong></div>
+                    <div style="margin-top:0.85rem;margin-bottom:0.45rem;">
+                      <div class="nexus-kv"><span class="nexus-muted">Confidence (Top Class)</span><strong style="font-size:1.08rem;">{gates['max_prob']:.1%}</strong></div>
+                      <div class="nexus-kv"><span class="nexus-muted">Uncertainty (Entropy)</span><strong style="font-size:1.08rem;">{gates['entropy']:.3f}</strong></div>
                       <div class="nexus-kv"><span class="nexus-muted">Risk Gate</span><span class="nexus-pill {rg_pill}">{rg_label}</span></div>
-                      <div class="nexus-kv"><span class="nexus-muted">Decision Date</span><span>{dec_dt}</span></div>
+                      <div class="nexus-kv"><span class="nexus-muted">Decision Date</span><strong>{dec_dt}</strong></div>
                     </div>
                     """,
                     unsafe_allow_html=True,
@@ -222,7 +220,7 @@ def render_minimal_overview(
                     render_decision_explanation(dec_dt, latest_dec, feat_row, model_cfg, show_factors=True)
             else:
                 st.markdown(
-                    '<div class="nexus-decision-banner" style="background:rgba(148,163,184,0.12);color:#CBD5E1;border:1px solid rgba(148,163,184,0.28);">'
+                    '<div class="nexus-decision-banner" style="background:rgba(148,163,184,0.14);color:#CBD5E1;border:1.5px solid rgba(148,163,184,0.32);">'
                     "UNAVAILABLE</div>",
                     unsafe_allow_html=True,
                 )
@@ -231,21 +229,23 @@ def render_minimal_overview(
                     f"No fabricated signal is shown for `{symbol}`."
                 )
 
-    st.write("")
-
-    # --- Bottom Row: 3 Compact Action Cards ---
+    # --- Bottom Three-Column Row ---
     b1, b2, b3 = st.columns(3, gap="medium")
 
     with b1:
         with st.container(border=True):
-            st.markdown("##### Trade Simulator")
-            st.caption("Plan hypothetical trades with real NSE delivery costs and 0.50% max risk.")
+            st.markdown(
+                "<div style='min-height:82px;'>"
+                "<h4 style='margin:0 0 0.25rem 0;font-size:1.15rem;color:#F8FAFC;'>Trade Simulator</h4>"
+                "<div class='nexus-muted' style='font-size:0.93rem;'>Plan hypothetical trades with real NSE delivery costs, stop-loss scenarios, and 0.50% max risk.</div>"
+                "</div>",
+                unsafe_allow_html=True,
+            )
             if st.button("Open Simulator →", key="btn_open_sim", type="primary", width="stretch"):
                 _go_to("Trade Simulator")
 
     with b2:
         with st.container(border=True):
-            st.markdown("##### Backtest Summary")
             test_split = exp_results.get("splits", {}).get("unseen_test", {})
             period_label = (
                 f"{test_split.get('start', 'N/A')} to {test_split.get('end', 'N/A')}"
@@ -265,10 +265,13 @@ def render_minimal_overview(
 
             st.markdown(
                 f"""
-                <div class="nexus-muted" style="margin-bottom:0.35rem;">{period_label} · RELIANCE.NS</div>
-                <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;">
-                  <div><div style="font-size:1.2rem;font-weight:800;color:{ret_color};">{ret_str}</div><div class="nexus-muted">Net Return</div></div>
-                  <div><div style="font-size:1.2rem;font-weight:800;color:#C4B5FD;">{wr_str}</div><div class="nexus-muted">Win Rate</div></div>
+                <div style="min-height:82px;">
+                  <h4 style="margin:0 0 0.1rem 0;font-size:1.15rem;color:#F8FAFC;">Backtest Summary</h4>
+                  <div class="nexus-muted" style="margin-bottom:0.3rem;">{period_label} · RELIANCE.NS</div>
+                  <div style="display:flex;justify-content:space-between;padding-right:0.5rem;">
+                    <div><div style="font-size:1.55rem;font-weight:800;color:{ret_color};line-height:1.1;">{ret_str}</div><div class="nexus-muted">Net Return</div></div>
+                    <div><div style="font-size:1.55rem;font-weight:800;color:#C4B5FD;line-height:1.1;">{wr_str}</div><div class="nexus-muted">Win Rate</div></div>
+                  </div>
                 </div>
                 """,
                 unsafe_allow_html=True,
@@ -278,7 +281,12 @@ def render_minimal_overview(
 
     with b3:
         with st.container(border=True):
-            st.markdown("##### Historical Replay")
-            st.caption(f"Inspect {len(decisions_df)} recorded past signals with zero look-ahead.")
+            st.markdown(
+                f"<div style='min-height:82px;'>"
+                f"<h4 style='margin:0 0 0.25rem 0;font-size:1.15rem;color:#F8FAFC;'>Historical Replay</h4>"
+                f"<div class='nexus-muted' style='font-size:0.93rem;'>Inspect {len(decisions_df)} recorded past signals with day-T factors and isolated post-decision outcomes.</div>"
+                f"</div>",
+                unsafe_allow_html=True,
+            )
             if st.button("Open Replay →", key="btn_open_replay", width="stretch"):
                 _go_to("Historical Replay")
