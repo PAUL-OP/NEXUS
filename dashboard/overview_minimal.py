@@ -8,7 +8,7 @@ from plotly.subplots import make_subplots
 import streamlit as st
 
 from dashboard.decision_card import evaluate_decision_gates, render_decision_explanation
-from dashboard.stock_terminal import UNIVERSE, _load_stock_data
+from dashboard.stock_terminal import UNIVERSE, _load_stock_data, _load_stock_decisions
 from src.utils.data_status import assess_data_freshness
 
 TIMEFRAMES = {"1M": 22, "3M": 63, "6M": 126, "1Y": 252}
@@ -165,9 +165,10 @@ def render_minimal_overview(
     with right_col:
         with st.container(border=True):
             st.markdown("<h3 style='margin:0;font-size:1.25rem;color:#F8FAFC;'>AI Decision</h3>", unsafe_allow_html=True)
-            if symbol == "RELIANCE.NS" and not decisions_df.empty:
-                latest_dec = decisions_df.iloc[-1]
-                dec_dt = decisions_df.index[-1].strftime("%Y-%m-%d")
+            stock_dec_df, dec_badge = _load_stock_decisions(symbol, decisions_df)
+            if not stock_dec_df.empty:
+                latest_dec = stock_dec_df.iloc[-1]
+                dec_dt = stock_dec_df.index[-1].strftime("%Y-%m-%d")
                 gates = evaluate_decision_gates(latest_dec, model_cfg)
                 action = gates["action"]
 
@@ -203,19 +204,23 @@ def render_minimal_overview(
 
                 rg_pill = "nexus-pill-green" if gates["risk_ok"] else "nexus-pill-red"
                 rg_label = "Passed" if gates["risk_ok"] else gates["risk_status"]
+                mode_pill = "nexus-pill-purple" if "RESEARCH" in dec_badge else "nexus-pill-green"
+                mode_short = "Research (Non-Prod)" if "RESEARCH" in dec_badge else "Production"
                 st.markdown(
                     f"""
                     <div style="margin-top:0.85rem;margin-bottom:0.45rem;">
                       <div class="nexus-kv"><span class="nexus-muted">Confidence (Top Class)</span><strong style="font-size:1.08rem;">{gates['max_prob']:.1%}</strong></div>
                       <div class="nexus-kv"><span class="nexus-muted">Uncertainty (Entropy)</span><strong style="font-size:1.08rem;">{gates['entropy']:.3f}</strong></div>
                       <div class="nexus-kv"><span class="nexus-muted">Risk Gate</span><span class="nexus-pill {rg_pill}">{rg_label}</span></div>
-                      <div class="nexus-kv"><span class="nexus-muted">Decision Date</span><strong>{dec_dt}</strong></div>
+                      <div class="nexus-kv"><span class="nexus-muted">Engine · Date</span><span><span class="nexus-pill {mode_pill}">{mode_short}</span> &nbsp;{dec_dt}</span></div>
                     </div>
                     """,
                     unsafe_allow_html=True,
                 )
 
-                feat_row = features_df.loc[decisions_df.index[-1]] if decisions_df.index[-1] in features_df.index else None
+                feat_src = df_stock if not df_stock.empty else features_df
+                dec_idx = stock_dec_df.index[-1]
+                feat_row = feat_src.loc[dec_idx] if dec_idx in feat_src.index else None
                 with st.expander("Why this decision?"):
                     render_decision_explanation(dec_dt, latest_dec, feat_row, model_cfg, show_factors=True)
             else:
@@ -225,8 +230,7 @@ def render_minimal_overview(
                     unsafe_allow_html=True,
                 )
                 st.info(
-                    f"Production `v1_base` decisions are precomputed for `RELIANCE.NS` only. "
-                    f"No fabricated signal is shown for `{symbol}`."
+                    f"No decision log available for `{symbol}`. No fabricated signal is shown."
                 )
 
     # --- Bottom Three-Column Row (equal heights, zero overlap) ---

@@ -58,13 +58,13 @@ def test_stock_terminal_universe_and_honest_statuses() -> None:
     assert not df_rel.empty
     assert "PROCESSED" in badge_rel
 
-    # Other stocks load from local cache if present, or cleanly report UNAVAILABLE
+    # Other stocks load from local research/cache if present, or cleanly report UNAVAILABLE
     for sym in UNIVERSE[1:]:
         df_s, badge_s = _load_stock_data(sym, rel_df)
         if df_s.empty:
             assert "UNAVAILABLE" in badge_s
         else:
-            assert "CACHED" in badge_s
+            assert ("CACHED" in badge_s) or ("RESEARCH" in badge_s)
             assert {"Open", "High", "Low", "Close"}.issubset(df_s.columns)
 
     # Unknown symbol never fabricates data

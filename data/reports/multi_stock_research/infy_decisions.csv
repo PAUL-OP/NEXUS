@@ -1,0 +1,185 @@
+Date,action,prob_buy,prob_hold,prob_sell,disagreement,entropy,regime,adaptive_threshold,risk_status,equity,reasoning
+2025-03-25,HOLD,0.3863,0.2016,0.4121,0.0588,0.9608,bearish,0.44,ACTIVE,100000.0,HOLD due to uncertainty/confidence gate: Max probability 0.412 < adaptive threshold 0.440.
+2025-03-26,BUY,0.4776,0.1244,0.398,0.1175,0.891,bearish,0.44,ACTIVE,100000.0,"BUY 4 shares (P_buy=0.478 >= 0.440, disagreement=0.118, entropy=0.891). Regime 'bearish': threshold penalty +0.04, risk allocation 75%. Performance adaptation inactive (0/5 completed trades). Factors: trend=-0.64, momentum=-0.18, volatility=-0.85, volume_pressure=-0.50, market_regime=-0.28."
+2025-03-27,HOLD,0.4554,0.165,0.3795,0.0995,0.9314,bearish,0.44,ACTIVE,100018.96,Maintain open position; no exit trigger or gate failed (BUY).
+2025-03-28,HOLD,0.4776,0.1244,0.398,0.1365,0.891,bearish,0.44,ACTIVE,99887.36,Maintain open position; no exit trigger or gate failed (Ensemble disagreement 0.137 > limit 0.120).
+2025-04-01,HOLD,0.3765,0.1939,0.4296,0.1188,0.9547,bearish,0.44,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.430 < adaptive threshold 0.440.
+2025-04-02,HOLD,0.3765,0.1939,0.4296,0.1036,0.9547,sideways,0.43,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.430 < adaptive threshold 0.430.
+2025-04-03,HOLD,0.3765,0.1939,0.4296,0.1221,0.9547,sideways,0.43,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.430 < adaptive threshold 0.430; Ensemble disagreement 0.122 > limit 0.120.
+2025-04-04,HOLD,0.3765,0.1939,0.4296,0.108,0.9547,sideways,0.43,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.430 < adaptive threshold 0.430.
+2025-04-07,HOLD,0.4671,0.0,0.5329,0.0724,0.629,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-04-08,HOLD,0.4671,0.0,0.5329,0.0971,0.629,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-04-09,HOLD,0.3896,0.1659,0.4445,0.1141,0.9336,high_volatility,0.46,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.444 < adaptive threshold 0.460.
+2025-04-11,HOLD,0.4671,0.0,0.5329,0.1085,0.629,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-04-15,HOLD,0.3765,0.1939,0.4296,0.1256,0.9547,high_volatility,0.46,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.430 < adaptive threshold 0.460; Ensemble disagreement 0.126 > limit 0.120.
+2025-04-16,HOLD,0.3088,0.2149,0.4762,0.1313,0.9527,bearish,0.44,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Ensemble disagreement 0.131 > limit 0.120.
+2025-04-17,HOLD,0.3088,0.2149,0.4762,0.1245,0.9527,sideways,0.43,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Ensemble disagreement 0.124 > limit 0.120.
+2025-04-21,HOLD,0.3896,0.1659,0.4445,0.1465,0.9336,sideways,0.43,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Ensemble disagreement 0.146 > limit 0.120.
+2025-04-22,HOLD,0.4671,0.0,0.5329,0.1504,0.629,sideways,0.43,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Ensemble disagreement 0.150 > limit 0.120.
+2025-04-23,HOLD,0.3765,0.1939,0.4296,0.0974,0.9547,high_volatility,0.46,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.430 < adaptive threshold 0.460.
+2025-04-24,HOLD,0.3765,0.1939,0.4296,0.111,0.9547,high_volatility,0.46,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.430 < adaptive threshold 0.460.
+2025-04-25,HOLD,0.3109,0.2164,0.4726,0.0719,0.9546,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-04-28,HOLD,0.3109,0.2164,0.4726,0.0595,0.9546,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-04-29,HOLD,0.0,0.3141,0.6859,0.0622,0.5665,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-04-30,HOLD,0.3109,0.2164,0.4726,0.0549,0.9546,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-02,HOLD,0.1321,0.3428,0.5251,0.0394,0.8853,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-05,HOLD,0.3174,0.1833,0.4993,0.023,0.9303,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-06,HOLD,0.3292,0.1802,0.4907,0.033,0.932,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-07,HOLD,0.3292,0.1802,0.4907,0.0224,0.932,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-08,HOLD,0.3292,0.1802,0.4907,0.0272,0.932,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-09,HOLD,0.3742,0.1681,0.4577,0.0419,0.9332,high_volatility,0.46,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.458 < adaptive threshold 0.460.
+2025-05-12,HOLD,0.3063,0.1863,0.5074,0.0486,0.9282,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-13,HOLD,0.2465,0.2024,0.5511,0.0291,0.9074,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-14,HOLD,0.0,0.2686,0.7314,0.0523,0.5296,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-15,HOLD,0.1554,0.2268,0.6178,0.0409,0.8405,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-16,HOLD,0.3063,0.1863,0.5074,0.0317,0.9282,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-19,HOLD,0.3174,0.1833,0.4993,0.0599,0.9303,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-20,HOLD,0.3706,0.169,0.4604,0.0468,0.9334,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-21,HOLD,0.3706,0.169,0.4604,0.0141,0.9334,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-22,HOLD,0.3742,0.1681,0.4577,0.0332,0.9332,high_volatility,0.46,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.458 < adaptive threshold 0.460.
+2025-05-23,HOLD,0.3742,0.1681,0.4577,0.026,0.9332,high_volatility,0.46,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.458 < adaptive threshold 0.460.
+2025-05-26,HOLD,0.3706,0.169,0.4604,0.0083,0.9334,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-27,HOLD,0.3706,0.169,0.4604,0.01,0.9334,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-28,HOLD,0.3292,0.1802,0.4907,0.0157,0.932,high_volatility,0.46,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-29,HOLD,0.4498,0.0,0.5502,0.0158,0.6264,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-05-30,HOLD,0.4498,0.0,0.5502,0.0076,0.6264,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-02,HOLD,0.4007,0.1602,0.439,0.0119,0.9296,high_volatility,0.46,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.439 < adaptive threshold 0.460.
+2025-06-03,HOLD,0.4007,0.1602,0.439,0.0194,0.9296,high_volatility,0.46,ACTIVE,99740.77,HOLD due to uncertainty/confidence gate: Max probability 0.439 < adaptive threshold 0.460.
+2025-06-04,HOLD,0.4057,0.1498,0.4445,0.0067,0.9201,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-05,HOLD,0.4772,0.0,0.5228,0.0131,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-06,HOLD,0.4772,0.0,0.5228,0.0111,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-09,HOLD,0.4772,0.0,0.5228,0.0144,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-10,HOLD,0.4772,0.0,0.5228,0.0077,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-11,HOLD,0.4772,0.0,0.5228,0.0105,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-12,HOLD,0.4772,0.0,0.5228,0.0061,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-13,HOLD,0.4772,0.0,0.5228,0.004,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-16,HOLD,0.4772,0.0,0.5228,0.0041,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-17,HOLD,0.4772,0.0,0.5228,0.0052,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-18,HOLD,0.4772,0.0,0.5228,0.0079,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-19,HOLD,0.4772,0.0,0.5228,0.0053,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-20,HOLD,0.4772,0.0,0.5228,0.0096,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-23,HOLD,0.4772,0.0,0.5228,0.0121,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-24,HOLD,0.4772,0.0,0.5228,0.0159,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-25,HOLD,0.354,0.0,0.646,0.0106,0.5915,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-26,HOLD,0.4772,0.0,0.5228,0.0047,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-27,HOLD,0.3562,0.0,0.6438,0.0046,0.5928,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-06-30,HOLD,0.4772,0.0,0.5228,0.0087,0.63,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-01,HOLD,0.4822,0.0,0.5178,0.0047,0.6304,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-02,HOLD,0.2897,0.0,0.7103,0.011,0.5478,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-03,HOLD,0.4056,0.1588,0.4356,0.0053,0.9287,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-04,HOLD,0.4822,0.0,0.5178,0.0052,0.6304,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-07,HOLD,0.4822,0.0,0.5178,0.0134,0.6304,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-08,HOLD,0.4822,0.0,0.5178,0.0107,0.6304,bullish,0.4,ACTIVE,99740.77,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-09,BUY,0.4969,0.1344,0.3687,0.0159,0.8967,bullish,0.4,ACTIVE,99740.77,"BUY 8 shares (P_buy=0.497 >= 0.400, disagreement=0.016, entropy=0.897). Regime 'bullish': threshold penalty +0.00, risk allocation 100%. Performance adaptation inactive (1/5 completed trades). Factors: trend=-0.09, momentum=+0.16, volatility=+0.89, volume_pressure=+0.27, market_regime=+0.40."
+2025-07-10,SELL,0.4056,0.1588,0.4356,0.0077,0.9287,bullish,0.4,ACTIVE,99529.17,"SELL signal passed uncertainty gates (P_sell=0.436 >= 0.400). Regime 'bullish': threshold penalty +0.00, risk allocation 100%. Factors: trend=-0.14, momentum=+0.00, volatility=+0.88, volume_pressure=-0.30, market_regime=+0.39."
+2025-07-11,HOLD,0.4822,0.0,0.5178,0.0096,0.6304,bullish,0.4,ACTIVE,99211.66,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-14,BUY,0.626,0.0999,0.2741,0.0407,0.7994,bullish,0.4,ACTIVE,99211.66,"BUY 8 shares (P_buy=0.626 >= 0.400, disagreement=0.041, entropy=0.799). Regime 'bullish': threshold penalty +0.00, risk allocation 100%. Performance adaptation inactive (2/5 completed trades). Factors: trend=-0.25, momentum=-0.29, volatility=+0.68, volume_pressure=-0.32, market_regime=+0.33."
+2025-07-15,SELL,0.4056,0.1588,0.4356,0.0302,0.9287,bullish,0.4,ACTIVE,99350.07,"SELL signal passed uncertainty gates (P_sell=0.436 >= 0.400). Regime 'bullish': threshold penalty +0.00, risk allocation 100%. Factors: trend=-0.21, momentum=-0.22, volatility=+0.67, volume_pressure=+0.01, market_regime=+0.31."
+2025-07-16,HOLD,0.2158,0.108,0.6762,0.0076,0.7608,bullish,0.4,ACTIVE,99273.36,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-17,HOLD,0.4056,0.1588,0.4356,0.0248,0.9287,bullish,0.4,ACTIVE,99273.36,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-18,HOLD,0.2158,0.108,0.6762,0.0101,0.7608,bullish,0.4,ACTIVE,99273.36,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-21,HOLD,0.4056,0.1588,0.4356,0.0121,0.9287,bullish,0.4,ACTIVE,99273.36,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-22,BUY,0.5566,0.1185,0.3249,0.0139,0.8594,bullish,0.4,ACTIVE,99273.36,"BUY 8 shares (P_buy=0.557 >= 0.400, disagreement=0.014, entropy=0.859). Regime 'bullish': threshold penalty +0.00, risk allocation 100%. Performance adaptation inactive (3/5 completed trades). Factors: trend=-0.23, momentum=-0.20, volatility=+0.81, volume_pressure=-0.48, market_regime=+0.20."
+2025-07-23,SELL,0.4056,0.1588,0.4356,0.0125,0.9287,bullish,0.4,ACTIVE,99233.19,"SELL signal passed uncertainty gates (P_sell=0.436 >= 0.400). Regime 'bullish': threshold penalty +0.00, risk allocation 100%. Factors: trend=-0.22, momentum=-0.24, volatility=+0.82, volume_pressure=-0.00, market_regime=+0.19."
+2025-07-24,HOLD,0.4056,0.1588,0.4356,0.0469,0.9287,bullish,0.4,ACTIVE,99253.27,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-25,HOLD,0.4056,0.1588,0.4356,0.0615,0.9287,sideways,0.43,ACTIVE,99253.27,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-28,HOLD,0.4056,0.1588,0.4356,0.0416,0.9287,sideways,0.43,ACTIVE,99253.27,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-29,HOLD,0.4056,0.1588,0.4356,0.057,0.9287,sideways,0.43,ACTIVE,99253.27,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-07-30,BUY,0.5566,0.1185,0.3249,0.0533,0.8594,sideways,0.43,ACTIVE,99253.27,"BUY 6 shares (P_buy=0.557 >= 0.430, disagreement=0.053, entropy=0.859). Regime 'sideways': threshold penalty +0.03, risk allocation 80%. Performance adaptation inactive (4/5 completed trades). Factors: trend=-0.34, momentum=-0.41, volatility=+0.66, volume_pressure=+0.23, market_regime=+0.01."
+2025-07-31,HOLD,0.626,0.0999,0.2741,0.052,0.7994,sideways,0.43,ACTIVE,99230.55,Maintain open position; no exit trigger or gate failed (BUY).
+2025-08-01,HOLD,0.3978,0.1919,0.4103,0.0765,0.9549,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.410 < adaptive threshold 0.463.
+2025-08-04,HOLD,0.4467,0.1763,0.3769,0.0432,0.941,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.447 < adaptive threshold 0.463.
+2025-08-05,HOLD,0.4467,0.1763,0.3769,0.0581,0.941,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.447 < adaptive threshold 0.463.
+2025-08-06,HOLD,0.4467,0.1763,0.3769,0.0459,0.941,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.447 < adaptive threshold 0.463.
+2025-08-07,HOLD,0.3978,0.1919,0.4103,0.047,0.9549,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.410 < adaptive threshold 0.463.
+2025-08-08,HOLD,0.3978,0.1919,0.4103,0.0506,0.9549,bearish,0.4727,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.410 < adaptive threshold 0.473.
+2025-08-11,HOLD,0.3916,0.1889,0.4194,0.0703,0.9525,bearish,0.4727,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.419 < adaptive threshold 0.473.
+2025-08-12,HOLD,0.3978,0.1919,0.4103,0.0725,0.9549,bearish,0.4727,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.410 < adaptive threshold 0.473.
+2025-08-13,HOLD,0.4467,0.1763,0.3769,0.0463,0.941,bearish,0.4727,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.447 < adaptive threshold 0.473.
+2025-08-14,HOLD,0.3978,0.1919,0.4103,0.0657,0.9549,bearish,0.4727,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.410 < adaptive threshold 0.473.
+2025-08-18,HOLD,0.3978,0.1919,0.4103,0.0602,0.9549,bearish,0.4727,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.410 < adaptive threshold 0.473.
+2025-08-19,HOLD,0.4467,0.1763,0.3769,0.0562,0.941,bearish,0.4727,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.447 < adaptive threshold 0.473.
+2025-08-20,HOLD,0.3441,0.2037,0.4522,0.018,0.9558,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.452 < adaptive threshold 0.463.
+2025-08-21,HOLD,0.3916,0.1889,0.4194,0.0287,0.9525,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.419 < adaptive threshold 0.463.
+2025-08-22,HOLD,0.3978,0.1919,0.4103,0.0235,0.9549,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.410 < adaptive threshold 0.463.
+2025-08-25,HOLD,0.3916,0.1889,0.4194,0.0156,0.9525,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.419 < adaptive threshold 0.463.
+2025-08-26,HOLD,0.3916,0.1889,0.4194,0.023,0.9525,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.419 < adaptive threshold 0.463.
+2025-08-28,HOLD,0.3441,0.2037,0.4522,0.0224,0.9558,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.452 < adaptive threshold 0.463.
+2025-08-29,HOLD,0.3978,0.1919,0.4103,0.0327,0.9549,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.410 < adaptive threshold 0.463.
+2025-09-01,HOLD,0.1349,0.2278,0.6372,0.0116,0.8141,bearish,0.4727,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-09-02,HOLD,0.1349,0.2278,0.6372,0.0139,0.8141,bearish,0.4727,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-09-03,HOLD,0.3199,0.2065,0.4736,0.0195,0.9506,bearish,0.4727,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-09-04,HOLD,0.1411,0.3128,0.5461,0.0314,0.8831,bearish,0.4727,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-09-05,HOLD,0.3396,0.2405,0.4199,0.0427,0.9775,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.420 < adaptive threshold 0.463.
+2025-09-08,HOLD,0.3637,0.2093,0.427,0.0484,0.9635,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.427 < adaptive threshold 0.463.
+2025-09-09,HOLD,0.1499,0.253,0.5971,0.0107,0.8557,sideways,0.4627,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-09-10,HOLD,0.3723,0.1906,0.4371,0.0302,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-11,HOLD,0.3723,0.1906,0.4371,0.0197,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-12,HOLD,0.3723,0.1906,0.4371,0.0146,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-15,HOLD,0.3723,0.1906,0.4371,0.0129,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-16,HOLD,0.3723,0.1906,0.4371,0.0248,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-17,HOLD,0.3723,0.1906,0.4371,0.0193,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-18,HOLD,0.3723,0.1906,0.4371,0.0194,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-19,HOLD,0.3723,0.1906,0.4371,0.0164,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-22,HOLD,0.3723,0.1906,0.4371,0.0127,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-23,HOLD,0.3692,0.189,0.4418,0.0152,0.95,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.442 < adaptive threshold 0.463.
+2025-09-24,HOLD,0.3487,0.1952,0.4562,0.0123,0.9506,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.456 < adaptive threshold 0.463.
+2025-09-25,HOLD,0.3156,0.2037,0.4807,0.01,0.9468,sideways,0.4627,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-09-26,HOLD,0.3723,0.1906,0.4371,0.0183,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-29,HOLD,0.3723,0.1906,0.4371,0.0337,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-09-30,HOLD,0.3723,0.1906,0.4371,0.0207,0.9517,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.437 < adaptive threshold 0.463.
+2025-10-01,HOLD,0.3482,0.1991,0.4527,0.0278,0.9534,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.453 < adaptive threshold 0.463.
+2025-10-03,HOLD,0.3482,0.1991,0.4527,0.0206,0.9534,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.453 < adaptive threshold 0.463.
+2025-10-06,HOLD,0.3282,0.1876,0.4841,0.0215,0.9383,sideways,0.4627,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-07,HOLD,0.3139,0.1916,0.4944,0.0287,0.9363,sideways,0.4627,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-08,HOLD,0.3482,0.1991,0.4527,0.0154,0.9534,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.453 < adaptive threshold 0.463.
+2025-10-09,HOLD,0.3482,0.1991,0.4527,0.0095,0.9534,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.453 < adaptive threshold 0.463.
+2025-10-10,HOLD,0.3482,0.1991,0.4527,0.0124,0.9534,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.453 < adaptive threshold 0.463.
+2025-10-13,HOLD,0.3482,0.1991,0.4527,0.0087,0.9534,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.453 < adaptive threshold 0.463.
+2025-10-14,HOLD,0.3482,0.1991,0.4527,0.0124,0.9534,sideways,0.4627,ACTIVE,98966.28,HOLD due to uncertainty/confidence gate: Max probability 0.453 < adaptive threshold 0.463.
+2025-10-15,HOLD,0.3139,0.1916,0.4944,0.0144,0.9363,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-16,HOLD,0.3139,0.1916,0.4944,0.0042,0.9363,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-17,HOLD,0.1216,0.1485,0.7298,0.0074,0.7003,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-20,HOLD,0.3139,0.1916,0.4944,0.0048,0.9363,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-21,HOLD,0.4348,0.0,0.5652,0.0177,0.6232,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-23,HOLD,0.3482,0.1991,0.4527,0.0128,0.9534,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-24,HOLD,0.3482,0.1991,0.4527,0.0175,0.9534,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-27,HOLD,0.3482,0.1991,0.4527,0.0105,0.9534,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-28,HOLD,0.3282,0.1876,0.4841,0.0074,0.9383,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-29,HOLD,0.3282,0.1876,0.4841,0.006,0.9383,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-30,HOLD,0.3871,0.0419,0.571,0.0126,0.7467,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-10-31,HOLD,0.404,0.0,0.596,0.0154,0.6141,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-03,HOLD,0.3621,0.1635,0.4744,0.0166,0.9264,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-04,HOLD,0.4416,0.0,0.5584,0.0059,0.6247,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-06,HOLD,0.4416,0.0,0.5584,0.0131,0.6247,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-07,HOLD,0.4416,0.0,0.5584,0.0142,0.6247,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-10,HOLD,0.3573,0.1745,0.4682,0.0205,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-11,HOLD,0.3573,0.1745,0.4682,0.0099,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-12,HOLD,0.3573,0.1745,0.4682,0.0028,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-13,HOLD,0.3573,0.1745,0.4682,0.0108,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-14,HOLD,0.3655,0.1723,0.4622,0.0173,0.9353,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-17,HOLD,0.3573,0.1745,0.4682,0.0053,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-18,HOLD,0.4329,0.0,0.5671,0.0091,0.6227,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-19,HOLD,0.3573,0.1745,0.4682,0.0206,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-20,HOLD,0.3708,0.1602,0.469,0.0163,0.9251,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-21,HOLD,0.3573,0.1745,0.4682,0.0182,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-24,HOLD,0.3681,0.1735,0.4584,0.0137,0.9369,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-25,HOLD,0.3655,0.1723,0.4622,0.0132,0.9353,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-26,HOLD,0.3573,0.1745,0.4682,0.0109,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-27,HOLD,0.3573,0.1745,0.4682,0.0084,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-11-28,HOLD,0.3573,0.1745,0.4682,0.0108,0.9354,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-01,HOLD,0.347,0.1829,0.4701,0.0059,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-02,HOLD,0.347,0.1829,0.4701,0.0033,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-03,HOLD,0.347,0.1829,0.4701,0.0091,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-04,HOLD,0.347,0.1829,0.4701,0.0071,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-05,HOLD,0.347,0.1829,0.4701,0.0066,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-08,HOLD,0.347,0.1829,0.4701,0.0171,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-09,HOLD,0.347,0.1829,0.4701,0.0139,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-10,HOLD,0.347,0.1829,0.4701,0.0185,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-11,HOLD,0.2616,0.2069,0.5316,0.019,0.9218,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-12,HOLD,0.347,0.1829,0.4701,0.01,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-15,HOLD,0.347,0.1829,0.4701,0.0083,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-16,HOLD,0.347,0.1829,0.4701,0.0069,0.9401,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-17,HOLD,0.0,0.1585,0.8415,0.0123,0.3979,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-18,HOLD,0.0,0.1585,0.8415,0.0167,0.3979,bullish,0.4327,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
+2025-12-19,HOLD,0.0,0.1585,0.8415,0.017,0.3979,sideways,0.4627,ACTIVE,98966.28,SELL prediction while flat -> remain in cash (long-only strategy).
