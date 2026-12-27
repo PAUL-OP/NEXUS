@@ -7,6 +7,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from src.features.feature_pipeline import explain_factors
+from src.utils.data_status import assess_data_freshness
 
 UNIVERSE = ["RELIANCE.NS", "HDFCBANK.NS", "INFY.NS", "TCS.NS", "ICICIBANK.NS"]
 
@@ -29,7 +30,13 @@ def render_stock_terminal(reliance_features_df: pd.DataFrame, reliance_decisions
     symbol = st.selectbox("Select NSE Stock", UNIVERSE, index=0, key="term_stock_select")
 
     df, data_badge = _load_stock_data(symbol, reliance_features_df)
-    st.caption(f"**Data Source Status:** `{data_badge}` — Not real-time / live market data.")
+    freshness = assess_data_freshness(df, data_badge)
+    st.caption(
+        f"**Data Source Status:** `{freshness.source_label}` | "
+        f"Latest: `{freshness.latest_date}` · Rows: `{freshness.row_count}` · Missing OHLCV: `{freshness.missing_cells}` — Not live market data."
+    )
+    if freshness.available and freshness.warning:
+        st.caption(f"**Freshness Notice:** {freshness.warning}")
 
     if df.empty:
         st.warning(

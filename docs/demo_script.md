@@ -1,25 +1,27 @@
-# NEXUS Trade — 3–5 Minute Hackathon Demo Script
+# NEXUS Trade — 4–5 Minute Hackathon Demo Script (11-Tab App)
 
 ## Sequence
 
-1. **Problem & System Overview (`0:45`)**
-   - Launch `streamlit run app.py` and open **Tab 1: Overview**.
-   - Explain the problem: fixed indicator thresholds fail across shifting NSE regimes. NEXUS Trade combines 5 causal factors, a 3-member XGBoost ensemble, uncertainty gating, dual adaptation, and hard risk limits (simulation only).
-2. **Five-Factor Analysis (`0:45`)**
-   - Open **Tab 2: Five Factors**.
-   - Walk through the five normalized `[-1, +1]` scores (`Trend`, `Momentum`, `Volatility`, custom `Volume-Pressure Imbalance`, `Market Regime`) and their live indicator readouts.
-3. **AI Decision, Uncertainty & Explainability (`1:00`)**
-   - Open **Tab 3: AI Decision & Uncertainty** and **Tab 7: Explainability**.
-   - Show the calibrated `BUY/HOLD/SELL` probabilities, disagreement, normalized entropy, adaptive threshold, and full reasoning text — plus the separate post-decision retrospective expander (proving zero look-ahead).
-4. **Adaptation & Risk Management (`0:45`)**
-   - Open **Tab 4: Adaptive Intelligence** and **Tab 5: Risk Management**.
-   - Highlight the threshold history chart, `0.5%` risk budget, `2× ATR` trailing stop, `1.5%` daily loss lock, and `8%` max drawdown lock.
-5. **Backtest, Ablations & Honest Limitations (`1:00`)**
-   - Open **Tab 6: Backtest & Ablation**.
-   - Show capital preservation on `RELIANCE.NS` (2026: `+0.50%`, `0.81%` MaxDD vs Buy & Hold `-20.59%`, `25.67%` MaxDD) AND disclose honestly that the 5-stock 2024–2025 validation showed **no directional alpha** after `0.37%` RT NSE delivery costs.
-6. **Research Extension & Prospective Paper Trading (`0:30`)**
-   - Briefly show **Tab 8 (`v2 Risk Intelligence`)** and **Tab 9 (`v2 Prospective Paper Trading`)**, noting they are strictly isolated experimental views with `use_regime_for_sizing: false`.
+1. **Overview (`0:00 – 0:40`) — Tab 1**
+   - Launch `streamlit run app.py`.
+   - Highlight the problem (fixed thresholds break across shifting NSE regimes), frozen `v1_base` config, data freshness / checkpoint status, and hard risk limits (`0.50%`/trade, `1.5%` daily lock, `8.0%` max DD lock).
+2. **Five Factors (`0:40 – 1:25`) — Tab 2**
+   - Walk through the five normalized `[-1, +1]` scores (`Trend Strength`, `Momentum`, `Volatility`, custom `Volume-Pressure Imbalance`, `Market Regime` using NIFTY 50 & India VIX with realized-volatility fallback).
+3. **AI Decision & Uncertainty (`1:25 – 2:00`) — Tab 3**
+   - Show the reusable decision explanation card: calibrated `BUY/HOLD/SELL` probabilities, ensemble disagreement vs limit, normalized entropy vs limit, adaptive threshold, risk-gate status, and exact rejection reasons.
+4. **Adaptive Intelligence & Risk Management (`2:00 – 2:40`) — Tabs 4 & 5**
+   - Show one-way conservative adaptation and hard non-bypassable risk limits (`0.50%` risk/trade, `2× ATR` trailing stop, `1.5%` daily lock, `8.0%` max DD lock).
+5. **Backtest & Model Performance (`2:40 – 3:15`) — Tab 6**
+   - Point out the explicit separation between **Prediction Metrics** (log loss, Brier score, calibration method, decision distribution, disagreement) and **Trading Profitability** (net P&L, benchmarks, drawdown, sample size).
+   - Disclose honestly: `2026` `RELIANCE.NS` (`+0.50%`, `0.81%` MaxDD vs Buy & Hold `-20.59%`) was previously examined for diagnostics/tuning; `2024–2025` 5-stock validation showed negative net returns across all 5 stocks after NSE delivery costs.
+6. **Historical Signal Replay (`3:15 – 3:45`) — Tab 7 (`Explainability`)**
+   - Select a recorded session (`2026-01-05` to `2026-12-16`) to show day-`T` OHLCV, factors, probabilities, and rejection reasons — then open the separate **Retrospective Outcome** expander (proving zero look-ahead).
+7. **Stock Terminal & Trade Simulator (`3:45 – 4:30`) — Tabs 8 & 9**
+   - In **Stock Terminal**, inspect `RELIANCE.NS` (`PROCESSED HISTORICAL (Offline)`), then switch to `HDFCBANK.NS` (`CACHED` / `UNAVAILABLE`, no fabricated decisions).
+   - In **Trade Simulator**, show Breakeven exit after costs, Risk/Reward ratio, Capital Deployed, Planned Stop-Loss Risk, the 3-scenario table (Stop-Loss / Breakeven / Target), and the overnight gap-risk warning.
+8. **v2 Experimental Tabs (`4:30 – 4:50`) — Tabs 10 & 11**
+   - Briefly show `v2 Risk Intelligence (Experimental)` and `v2 Prospective Paper Trading` — strictly isolated from production (`use_regime_for_sizing: false`).
 
-## Fallback Plan (If Live Network or App Fails)
-- All processed datasets (`data/processed/`), reports (`data/reports/`), and frozen models (`models/`) are stored locally — the app runs **100% offline** with no Yahoo Finance call required.
-- If Streamlit fails to launch, walk through [final_backtest_report.md](file:///c:/Users/Acer/Desktop/Nexus/docs/final_backtest_report.md) and [hackathon_design_and_ai_log.md](file:///c:/Users/Acer/Desktop/Nexus/docs/hackathon_design_and_ai_log.md), and run `pytest tests/ -v` (`28 passed`).
+## Fallback Plan
+- All processed data (`data/processed/`), reports (`data/reports/`), and frozen models (`models/`) run **100% offline**.
+- If Streamlit cannot launch, run `pytest tests/ -v` and walk through [phase31_validation_report.md](file:///c:/Users/Acer/Desktop/Nexus/docs/phase31_validation_report.md) and [final_backtest_report.md](file:///c:/Users/Acer/Desktop/Nexus/docs/final_backtest_report.md).

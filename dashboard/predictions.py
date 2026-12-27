@@ -4,6 +4,8 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+from dashboard.decision_card import render_decision_explanation
+
 
 def render_predictions(decisions_df: pd.DataFrame, model_cfg: dict) -> None:
     """Render ensemble probabilities, uncertainty gates, and decision explanation."""
@@ -15,19 +17,7 @@ def render_predictions(decisions_df: pd.DataFrame, model_cfg: dict) -> None:
     dt_str = decisions_df.index[-1].strftime("%Y-%m-%d")
 
     st.subheader(f"AI Decision & Uncertainty Panel ({dt_str})")
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric("Final Decision", str(latest["action"]))
-    c2.metric("Adaptive Threshold", f"{float(latest['adaptive_threshold']):.3f}")
-    c3.metric(
-        "Ensemble Disagreement",
-        f"{float(latest['disagreement']):.4f}",
-        f"Limit: {model_cfg['uncertainty']['max_disagreement']}",
-    )
-    c4.metric(
-        "Normalized Entropy",
-        f"{float(latest['entropy']):.4f}",
-        f"Limit: {model_cfg['uncertainty']['max_normalized_entropy']}",
-    )
+    render_decision_explanation(dt_str, latest, None, model_cfg, show_factors=False)
 
     probs = [float(latest["prob_sell"]), float(latest["prob_hold"]), float(latest["prob_buy"])]
     labels = ["SELL", "HOLD", "BUY"]
@@ -56,4 +46,3 @@ def render_predictions(decisions_df: pd.DataFrame, model_cfg: dict) -> None:
         margin=dict(l=20, r=20, t=45, b=20),
     )
     st.plotly_chart(fig, use_container_width=True)
-    st.info(f"**Decision Reasoning:** {latest['reasoning']}")

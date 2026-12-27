@@ -116,9 +116,21 @@ def main() -> None:
     with tabs[4]:
         render_risk(data["equity"], configs["risk"], nexus_metrics)
     with tabs[5]:
-        render_backtest(data["bench_eq"], data["equity"], data["trades"], data["experiments"])
+        render_backtest(
+            data["bench_eq"],
+            data["equity"],
+            data["trades"],
+            data["experiments"],
+            decisions_df=data["decisions"],
+            model_versions=model_versions,
+        )
     with tabs[6]:
-        render_explainability(data["features"], data["decisions"])
+        render_explainability(
+            data["features"],
+            data["decisions"],
+            model_cfg=configs["model"],
+            trades_df=data["trades"],
+        )
     with tabs[7]:
         render_stock_terminal(data["features"], data["decisions"])
     with tabs[8]:

@@ -7,6 +7,9 @@ import plotly.graph_objects as go
 import streamlit as st
 
 
+from src.utils.data_status import assess_data_freshness, check_checkpoint_exists
+
+
 def render_overview(
     features_df: pd.DataFrame,
     decisions_df: pd.DataFrame,
@@ -15,8 +18,14 @@ def render_overview(
     model_versions: list[dict[str, Any]],
 ) -> None:
     """Render the main terminal overview and data/model status."""
+    freshness = assess_data_freshness(features_df, "PROCESSED HISTORICAL (Offline)")
+    ckpt_ok, ckpt_msg = check_checkpoint_exists(model_versions)
+    if not freshness.available:
+        st.error(freshness.warning)
+        return
+
     latest_feat = features_df.iloc[-1]
-    latest_date = features_df.index[-1].strftime("%Y-%m-%d")
+    latest_date = freshness.latest_date
     latest_close = float(latest_feat["Close"])
 
     latest_dec = decisions_df.iloc[-1] if not decisions_df.empty else None
@@ -51,9 +60,13 @@ def render_overview(
         )
         st.info(f"**Latest Decision Reasoning:** {latest_dec['reasoning']}")
         st.caption(
-            "Tabs 1–7 display the **Production Decision Engine** (`RELIANCE.NS`, historical simulation). "
-            "Tabs 8–9 (`v2 Risk Intelligence`, `v2 Prospective Paper Trading`) are **Experimental Research Views** and never influence production decisions."
+            "Tabs 1–9 cover the **Production Decision Engine**, **Stock Terminal**, and **Trade Simulator** (offline historical simulation). "
+            "Tabs 10–11 (`v2 Risk Intelligence`, `v2 Prospective Paper Trading`) are **Experimental Research Views** and never influence production decisions."
         )
+    if not ckpt_ok:
+        st.warning(f"**Checkpoint Status:** {ckpt_msg}")
+    if freshness.is_stale and freshness.warning:
+        st.caption(f"**Data Freshness Notice:** {freshness.warning}")
 
     # Price + EMA chart
     tail_df = features_df.tail(252)
