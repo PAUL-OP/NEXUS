@@ -1,0 +1,127 @@
+{
+  "ebm_installed": false,
+  "pygam_installed": false,
+  "gam_proxy": "sklearn SplineTransformer + LogisticRegression",
+  "benchmark_mean": [
+    {
+      "model": "ExtraTrees",
+      "bal_acc": 0.5136,
+      "macro_f1": 0.4692,
+      "roc_auc": 0.5477,
+      "precision": 0.336,
+      "recall": 0.1616,
+      "log_loss": 0.665,
+      "brier": 0.2361,
+      "ece": 0.0565,
+      "inf_ms": 14.698
+    },
+    {
+      "model": "GAM_Spline_LogReg",
+      "bal_acc": 0.5283,
+      "macro_f1": 0.4791,
+      "roc_auc": 0.5445,
+      "precision": 0.4339,
+      "recall": 0.1727,
+      "log_loss": 0.6621,
+      "brier": 0.2347,
+      "ece": 0.0682,
+      "inf_ms": 1.322
+    },
+    {
+      "model": "LogReg_L2",
+      "bal_acc": 0.5371,
+      "macro_f1": 0.5104,
+      "roc_auc": 0.5553,
+      "precision": 0.5309,
+      "recall": 0.2992,
+      "log_loss": 0.6701,
+      "brier": 0.2386,
+      "ece": 0.0594,
+      "inf_ms": 0.42
+    },
+    {
+      "model": "XGBoost",
+      "bal_acc": 0.5214,
+      "macro_f1": 0.4793,
+      "roc_auc": 0.536,
+      "precision": 0.3482,
+      "recall": 0.2176,
+      "log_loss": 0.6739,
+      "brier": 0.2405,
+      "ece": 0.0734,
+      "inf_ms": 0.858
+    }
+  ],
+  "calibration_mean": [
+    {
+      "method": "isotonic",
+      "log_loss": 2.4456,
+      "brier": 0.3406,
+      "ece": 0.2505
+    },
+    {
+      "method": "platt",
+      "log_loss": 0.7205,
+      "brier": 0.2601,
+      "ece": 0.0997
+    },
+    {
+      "method": "raw",
+      "log_loss": 0.6701,
+      "brier": 0.2386,
+      "ece": 0.0594
+    },
+    {
+      "method": "temperature",
+      "log_loss": 0.6791,
+      "brier": 0.243,
+      "ece": 0.0845
+    }
+  ],
+  "intrinsic_coefs_mean": [
+    {
+      "feature": "factor_market_regime",
+      "mean": -0.0746,
+      "std": 0.1031
+    },
+    {
+      "feature": "factor_momentum",
+      "mean": -0.0313,
+      "std": 0.0847
+    },
+    {
+      "feature": "factor_trend",
+      "mean": -0.215,
+      "std": 0.0542
+    },
+    {
+      "feature": "factor_volatility",
+      "mean": 0.0485,
+      "std": 0.1958
+    }
+  ],
+  "ridge_vol_mean": [
+    {
+      "horizon": 5,
+      "mae": 0.0687,
+      "rmse": 0.0907,
+      "r2": -0.0457,
+      "spearman": 0.2162
+    },
+    {
+      "horizon": 10,
+      "mae": 0.0565,
+      "rmse": 0.0719,
+      "r2": -0.0972,
+      "spearman": 0.2726
+    },
+    {
+      "horizon": 20,
+      "mae": 0.0472,
+      "rmse": 0.0575,
+      "r2": -0.2186,
+      "spearman": 0.3835
+    }
+  ],
+  "shadow_log_rows": 1538
+}
