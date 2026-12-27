@@ -1,0 +1,908 @@
+{
+  "inventory": {
+    "RELIANCE.NS": {
+      "rows_total": 1255,
+      "rows_post_warmup": 1223,
+      "start": "2021-11-29",
+      "end": "2026-12-24",
+      "warmup_start": "2022-01-12",
+      "missing_factor_pct": 0.0,
+      "vix_fallback_pct": 0.56
+    },
+    "HDFCBANK.NS": {
+      "rows_total": 1013,
+      "rows_post_warmup": 981,
+      "start": "2021-11-29",
+      "end": "2025-12-31",
+      "warmup_start": "2022-01-12",
+      "missing_factor_pct": 0.0,
+      "vix_fallback_pct": 0.49
+    },
+    "INFY.NS": {
+      "rows_total": 1013,
+      "rows_post_warmup": 981,
+      "start": "2021-11-29",
+      "end": "2025-12-31",
+      "warmup_start": "2022-01-12",
+      "missing_factor_pct": 0.0,
+      "vix_fallback_pct": 0.49
+    },
+    "TCS.NS": {
+      "rows_total": 1013,
+      "rows_post_warmup": 981,
+      "start": "2021-11-29",
+      "end": "2025-12-31",
+      "warmup_start": "2022-01-12",
+      "missing_factor_pct": 0.0,
+      "vix_fallback_pct": 0.49
+    },
+    "ICICIBANK.NS": {
+      "rows_total": 1013,
+      "rows_post_warmup": 981,
+      "start": "2021-11-29",
+      "end": "2025-12-31",
+      "warmup_start": "2022-01-12",
+      "missing_factor_pct": 0.0,
+      "vix_fallback_pct": 0.49
+    }
+  },
+  "factor_stats_reliance": {
+    "factor_trend": {
+      "n": 1223,
+      "mean": -0.017,
+      "median": -0.0332,
+      "std": 0.3867,
+      "min": -0.8263,
+      "max": 0.8599,
+      "skew": 0.107,
+      "missing_pct": 0.0,
+      "outlier_z3_pct": 0.0
+    },
+    "factor_momentum": {
+      "n": 1223,
+      "mean": -0.0014,
+      "median": -0.0018,
+      "std": 0.3127,
+      "min": -0.724,
+      "max": 0.7711,
+      "skew": 0.0318,
+      "missing_pct": 0.0,
+      "outlier_z3_pct": 0.0
+    },
+    "factor_volatility": {
+      "n": 1223,
+      "mean": 0.0625,
+      "median": 0.0675,
+      "std": 0.6047,
+      "min": -1.0,
+      "max": 0.9921,
+      "skew": -0.0552,
+      "missing_pct": 0.0,
+      "outlier_z3_pct": 0.0
+    },
+    "factor_volume_pressure": {
+      "n": 1223,
+      "mean": -0.0189,
+      "median": -0.0293,
+      "std": 0.3921,
+      "min": -0.8458,
+      "max": 0.8909,
+      "skew": 0.0506,
+      "missing_pct": 0.0,
+      "outlier_z3_pct": 0.0
+    },
+    "factor_market_regime": {
+      "n": 1223,
+      "mean": -0.143,
+      "median": -0.021,
+      "std": 0.5397,
+      "min": -1.0,
+      "max": 0.8854,
+      "skew": -0.0935,
+      "missing_pct": 0.0,
+      "outlier_z3_pct": 0.0
+    }
+  },
+  "corr_pearson_reliance": {
+    "factor_trend": {
+      "factor_trend": 1.0,
+      "factor_momentum": 0.5288,
+      "factor_volatility": 0.1759,
+      "factor_volume_pressure": 0.2265,
+      "factor_market_regime": 0.3841
+    },
+    "factor_momentum": {
+      "factor_trend": 0.5288,
+      "factor_momentum": 1.0,
+      "factor_volatility": 0.0758,
+      "factor_volume_pressure": 0.5418,
+      "factor_market_regime": 0.1594
+    },
+    "factor_volatility": {
+      "factor_trend": 0.1759,
+      "factor_momentum": 0.0758,
+      "factor_volatility": 1.0,
+      "factor_volume_pressure": 0.024,
+      "factor_market_regime": 0.5658
+    },
+    "factor_volume_pressure": {
+      "factor_trend": 0.2265,
+      "factor_momentum": 0.5418,
+      "factor_volatility": 0.024,
+      "factor_volume_pressure": 1.0,
+      "factor_market_regime": 0.0637
+    },
+    "factor_market_regime": {
+      "factor_trend": 0.3841,
+      "factor_momentum": 0.1594,
+      "factor_volatility": 0.5658,
+      "factor_volume_pressure": 0.0637,
+      "factor_market_regime": 1.0
+    }
+  },
+  "corr_spearman_reliance": {
+    "factor_trend": {
+      "factor_trend": 1.0,
+      "factor_momentum": 0.5134,
+      "factor_volatility": 0.1957,
+      "factor_volume_pressure": 0.2197,
+      "factor_market_regime": 0.4181
+    },
+    "factor_momentum": {
+      "factor_trend": 0.5134,
+      "factor_momentum": 1.0,
+      "factor_volatility": 0.0833,
+      "factor_volume_pressure": 0.5331,
+      "factor_market_regime": 0.1835
+    },
+    "factor_volatility": {
+      "factor_trend": 0.1957,
+      "factor_momentum": 0.0833,
+      "factor_volatility": 1.0,
+      "factor_volume_pressure": 0.0249,
+      "factor_market_regime": 0.5654
+    },
+    "factor_volume_pressure": {
+      "factor_trend": 0.2197,
+      "factor_momentum": 0.5331,
+      "factor_volatility": 0.0249,
+      "factor_volume_pressure": 1.0,
+      "factor_market_regime": 0.077
+    },
+    "factor_market_regime": {
+      "factor_trend": 0.4181,
+      "factor_momentum": 0.1835,
+      "factor_volatility": 0.5654,
+      "factor_volume_pressure": 0.077,
+      "factor_market_regime": 1.0
+    }
+  },
+  "ic_horizons_reliance": [
+    {
+      "factor": "factor_trend",
+      "horizon": 1,
+      "n": 1221,
+      "dir_spearman": -0.0052,
+      "dir_p": 0.8545966383414255,
+      "dir_pearson": -0.04,
+      "mag_spearman": -0.0596,
+      "mag_p": 0.03735146507393105,
+      "vol_spearman": 0.0,
+      "vol_p": 1.0,
+      "dir_fdr_q": 0.89958,
+      "mag_fdr_q": 0.09338,
+      "vol_fdr_q": 1.0
+    },
+    {
+      "factor": "factor_trend",
+      "horizon": 3,
+      "n": 1219,
+      "dir_spearman": -0.0361,
+      "dir_p": 0.20803726123676244,
+      "dir_pearson": -0.0711,
+      "mag_spearman": -0.0777,
+      "mag_p": 0.006673107531140585,
+      "vol_spearman": -0.1037,
+      "vol_p": 0.00028352078035824503,
+      "dir_fdr_q": 0.32218,
+      "mag_fdr_q": 0.02669,
+      "vol_fdr_q": 0.00047
+    },
+    {
+      "factor": "factor_trend",
+      "horizon": 5,
+      "n": 1217,
+      "dir_spearman": -0.0521,
+      "dir_p": 0.0694705042204861,
+      "dir_pearson": -0.0834,
+      "mag_spearman": -0.0249,
+      "mag_p": 0.38610133009924735,
+      "vol_spearman": -0.1354,
+      "vol_p": 2.0982206585756447e-06,
+      "dir_fdr_q": 0.17368,
+      "mag_fdr_q": 0.49822,
+      "vol_fdr_q": 0.0
+    },
+    {
+      "factor": "factor_trend",
+      "horizon": 10,
+      "n": 1212,
+      "dir_spearman": -0.0768,
+      "dir_p": 0.007472391397985489,
+      "dir_pearson": -0.1088,
+      "mag_spearman": 0.0094,
+      "mag_p": 0.7438530428218711,
+      "vol_spearman": -0.1682,
+      "vol_p": 3.784048548153189e-09,
+      "dir_fdr_q": 0.03736,
+      "mag_fdr_q": 0.783,
+      "vol_fdr_q": 0.0
+    },
+    {
+      "factor": "factor_momentum",
+      "horizon": 1,
+      "n": 1221,
+      "dir_spearman": -0.0034,
+      "dir_p": 0.9065785361033094,
+      "dir_pearson": -0.037,
+      "mag_spearman": -0.0253,
+      "mag_p": 0.37670233949179976,
+      "vol_spearman": 0.0,
+      "vol_p": 1.0,
+      "dir_fdr_q": 0.90658,
+      "mag_fdr_q": 0.49822,
+      "vol_fdr_q": 1.0
+    },
+    {
+      "factor": "factor_momentum",
+      "horizon": 3,
+      "n": 1219,
+      "dir_spearman": -0.0382,
+      "dir_p": 0.18274749726959436,
+      "dir_pearson": -0.0562,
+      "mag_spearman": -0.0422,
+      "mag_p": 0.1408397400537174,
+      "vol_spearman": -0.1144,
+      "vol_p": 6.19148615595054e-05,
+      "dir_fdr_q": 0.32218,
+      "mag_fdr_q": 0.28168,
+      "vol_fdr_q": 0.00011
+    },
+    {
+      "factor": "factor_momentum",
+      "horizon": 5,
+      "n": 1217,
+      "dir_spearman": -0.036,
+      "dir_p": 0.20941602776105023,
+      "dir_pearson": -0.0609,
+      "mag_spearman": -0.0069,
+      "mag_p": 0.810167376835652,
+      "vol_spearman": -0.1363,
+      "vol_p": 1.8063368824182449e-06,
+      "dir_fdr_q": 0.32218,
+      "mag_fdr_q": 0.81017,
+      "vol_fdr_q": 0.0
+    },
+    {
+      "factor": "factor_momentum",
+      "horizon": 10,
+      "n": 1212,
+      "dir_spearman": -0.0522,
+      "dir_p": 0.06928496891368306,
+      "dir_pearson": -0.0775,
+      "mag_spearman": 0.0243,
+      "mag_p": 0.3985738425350978,
+      "vol_spearman": -0.1165,
+      "vol_p": 4.771080479594671e-05,
+      "dir_fdr_q": 0.17368,
+      "mag_fdr_q": 0.49822,
+      "vol_fdr_q": 0.0001
+    },
+    {
+      "factor": "factor_volatility",
+      "horizon": 1,
+      "n": 1221,
+      "dir_spearman": -0.0192,
+      "dir_p": 0.5037413002422595,
+      "dir_pearson": -0.0399,
+      "mag_spearman": -0.0881,
+      "mag_p": 0.0020585672899232077,
+      "vol_spearman": 0.0,
+      "vol_p": 1.0,
+      "dir_fdr_q": 0.60952,
+      "mag_fdr_q": 0.01029,
+      "vol_fdr_q": 1.0
+    },
+    {
+      "factor": "factor_volatility",
+      "horizon": 3,
+      "n": 1219,
+      "dir_spearman": -0.0477,
+      "dir_p": 0.09578751352677409,
+      "dir_pearson": -0.0647,
+      "mag_spearman": -0.0895,
+      "mag_p": 0.0017659044123316033,
+      "vol_spearman": -0.1768,
+      "vol_p": 5.018148265404875e-10,
+      "dir_fdr_q": 0.21286,
+      "mag_fdr_q": 0.01029,
+      "vol_fdr_q": 0.0
+    },
+    {
+      "factor": "factor_volatility",
+      "horizon": 5,
+      "n": 1217,
+      "dir_spearman": -0.0588,
+      "dir_p": 0.04015019878444709,
+      "dir_pearson": -0.0808,
+      "mag_spearman": -0.0724,
+      "mag_p": 0.011489254025146943,
+      "vol_spearman": -0.2099,
+      "vol_p": 1.3702757704660716e-13,
+      "dir_fdr_q": 0.13383,
+      "mag_fdr_q": 0.0383,
+      "vol_fdr_q": 0.0
+    },
+    {
+      "factor": "factor_volatility",
+      "horizon": 10,
+      "n": 1212,
+      "dir_spearman": -0.0785,
+      "dir_p": 0.006223240456731191,
+      "dir_pearson": -0.1022,
+      "mag_spearman": -0.0648,
+      "mag_p": 0.024081434131748868,
+      "vol_spearman": -0.2637,
+      "vol_p": 9.623404718587505e-21,
+      "dir_fdr_q": 0.03736,
+      "mag_fdr_q": 0.0688,
+      "vol_fdr_q": 0.0
+    },
+    {
+      "factor": "factor_volume_pressure",
+      "horizon": 1,
+      "n": 1221,
+      "dir_spearman": -0.0245,
+      "dir_p": 0.3927004343563078,
+      "dir_pearson": -0.0243,
+      "mag_spearman": -0.0255,
+      "mag_p": 0.37360546519201593,
+      "vol_spearman": 0.0,
+      "vol_p": 1.0,
+      "dir_fdr_q": 0.54204,
+      "mag_fdr_q": 0.49822,
+      "vol_fdr_q": 1.0
+    },
+    {
+      "factor": "factor_volume_pressure",
+      "horizon": 3,
+      "n": 1219,
+      "dir_spearman": -0.044,
+      "dir_p": 0.12487650021698732,
+      "dir_pearson": -0.0486,
+      "mag_spearman": -0.0488,
+      "mag_p": 0.08849275135898532,
+      "vol_spearman": -0.0531,
+      "vol_p": 0.06392209931232241,
+      "dir_fdr_q": 0.24975,
+      "mag_fdr_q": 0.19665,
+      "vol_fdr_q": 0.09132
+    },
+    {
+      "factor": "factor_volume_pressure",
+      "horizon": 5,
+      "n": 1217,
+      "dir_spearman": -0.0162,
+      "dir_p": 0.5734501667689986,
+      "dir_pearson": -0.0252,
+      "mag_spearman": 0.0111,
+      "mag_p": 0.6999799836716473,
+      "vol_spearman": -0.0611,
+      "vol_p": 0.03288176049125761,
+      "dir_fdr_q": 0.63717,
+      "mag_fdr_q": 0.77776,
+      "vol_fdr_q": 0.05059
+    },
+    {
+      "factor": "factor_volume_pressure",
+      "horizon": 10,
+      "n": 1212,
+      "dir_spearman": -0.0186,
+      "dir_p": 0.5180889898357572,
+      "dir_pearson": -0.0231,
+      "mag_spearman": 0.0276,
+      "mag_p": 0.337543624747915,
+      "vol_spearman": -0.0357,
+      "vol_p": 0.21406044587204118,
+      "dir_fdr_q": 0.60952,
+      "mag_fdr_q": 0.49822,
+      "vol_fdr_q": 0.28541
+    },
+    {
+      "factor": "factor_market_regime",
+      "horizon": 1,
+      "n": 1221,
+      "dir_spearman": -0.0238,
+      "dir_p": 0.40653329850046094,
+      "dir_pearson": -0.0492,
+      "mag_spearman": -0.0906,
+      "mag_p": 0.0015331677057347321,
+      "vol_spearman": 0.0,
+      "vol_p": 1.0,
+      "dir_fdr_q": 0.54204,
+      "mag_fdr_q": 0.01029,
+      "vol_fdr_q": 1.0
+    },
+    {
+      "factor": "factor_market_regime",
+      "horizon": 3,
+      "n": 1219,
+      "dir_spearman": -0.0643,
+      "dir_p": 0.024795227561266783,
+      "dir_pearson": -0.0868,
+      "mag_spearman": -0.091,
+      "mag_p": 0.0014762798870808212,
+      "vol_spearman": -0.1632,
+      "vol_p": 9.918706774394954e-09,
+      "dir_fdr_q": 0.09918,
+      "mag_fdr_q": 0.01029,
+      "vol_fdr_q": 0.0
+    },
+    {
+      "factor": "factor_market_regime",
+      "horizon": 5,
+      "n": 1217,
+      "dir_spearman": -0.0903,
+      "dir_p": 0.0016197871589618217,
+      "dir_pearson": -0.1119,
+      "mag_spearman": -0.0364,
+      "mag_p": 0.2039692987126722,
+      "vol_spearman": -0.1922,
+      "vol_p": 1.3463902367930512e-11,
+      "dir_fdr_q": 0.0162,
+      "mag_fdr_q": 0.37085,
+      "vol_fdr_q": 0.0
+    },
+    {
+      "factor": "factor_market_regime",
+      "horizon": 10,
+      "n": 1212,
+      "dir_spearman": -0.1168,
+      "dir_p": 4.596703135207923e-05,
+      "dir_pearson": -0.1388,
+      "mag_spearman": -0.0172,
+      "mag_p": 0.5492100791009269,
+      "vol_spearman": -0.2442,
+      "vol_p": 6.336620201052788e-18,
+      "dir_fdr_q": 0.00092,
+      "mag_fdr_q": 0.64613,
+      "vol_fdr_q": 0.0
+    }
+  ],
+  "quantile_spreads_reliance_5d": {
+    "factor_trend": {
+      "means_pct": {
+        "Q1": 0.174,
+        "Q2": -0.215,
+        "Q3": -0.542,
+        "Q4": -0.196,
+        "Q5": -0.664
+      },
+      "q5_minus_q1_pct": -0.838
+    },
+    "factor_momentum": {
+      "means_pct": {
+        "Q1": 0.026,
+        "Q2": -0.347,
+        "Q3": 0.13,
+        "Q4": -0.882,
+        "Q5": -0.371
+      },
+      "q5_minus_q1_pct": -0.397
+    },
+    "factor_volatility": {
+      "means_pct": {
+        "Q1": 0.86,
+        "Q2": -0.978,
+        "Q3": -0.69,
+        "Q4": -0.286,
+        "Q5": -0.361
+      },
+      "q5_minus_q1_pct": -1.221
+    },
+    "factor_volume_pressure": {
+      "means_pct": {
+        "Q1": -0.031,
+        "Q2": -0.464,
+        "Q3": -0.148,
+        "Q4": -0.364,
+        "Q5": -0.436
+      },
+      "q5_minus_q1_pct": -0.405
+    },
+    "factor_market_regime": {
+      "means_pct": {
+        "Q1": 0.53,
+        "Q2": -0.336,
+        "Q3": -0.945,
+        "Q4": -0.078,
+        "Q5": -0.616
+      },
+      "q5_minus_q1_pct": -1.146
+    }
+  },
+  "cross_stock_dir_ic_5d": {
+    "RELIANCE.NS": {
+      "factor_trend": -0.0521,
+      "factor_momentum": -0.036,
+      "factor_volatility": -0.0588,
+      "factor_volume_pressure": -0.0162,
+      "factor_market_regime": -0.0903
+    },
+    "HDFCBANK.NS": {
+      "factor_trend": -0.1305,
+      "factor_momentum": -0.1074,
+      "factor_volatility": -0.0108,
+      "factor_volume_pressure": -0.0495,
+      "factor_market_regime": -0.1215
+    },
+    "INFY.NS": {
+      "factor_trend": -0.0361,
+      "factor_momentum": 0.0067,
+      "factor_volatility": -0.0144,
+      "factor_volume_pressure": -0.0148,
+      "factor_market_regime": -0.0127
+    },
+    "TCS.NS": {
+      "factor_trend": -0.0414,
+      "factor_momentum": -0.0944,
+      "factor_volatility": -0.0523,
+      "factor_volume_pressure": -0.0366,
+      "factor_market_regime": -0.0093
+    },
+    "ICICIBANK.NS": {
+      "factor_trend": -0.0792,
+      "factor_momentum": -0.0428,
+      "factor_volatility": -0.1023,
+      "factor_volume_pressure": -0.0218,
+      "factor_market_regime": -0.065
+    }
+  },
+  "cross_stock_vol_ic_5d": {
+    "RELIANCE.NS": {
+      "factor_trend": -0.1354,
+      "factor_momentum": -0.1363,
+      "factor_volatility": -0.2099,
+      "factor_volume_pressure": -0.0611,
+      "factor_market_regime": -0.1922
+    },
+    "HDFCBANK.NS": {
+      "factor_trend": 0.0335,
+      "factor_momentum": 0.0092,
+      "factor_volatility": -0.2485,
+      "factor_volume_pressure": 0.0225,
+      "factor_market_regime": -0.1857
+    },
+    "INFY.NS": {
+      "factor_trend": -0.172,
+      "factor_momentum": -0.1271,
+      "factor_volatility": -0.1151,
+      "factor_volume_pressure": -0.0679,
+      "factor_market_regime": -0.0923
+    },
+    "TCS.NS": {
+      "factor_trend": -0.1507,
+      "factor_momentum": -0.1073,
+      "factor_volatility": -0.1469,
+      "factor_volume_pressure": -0.1003,
+      "factor_market_regime": -0.1153
+    },
+    "ICICIBANK.NS": {
+      "factor_trend": 0.0509,
+      "factor_momentum": -0.0419,
+      "factor_volatility": -0.2147,
+      "factor_volume_pressure": -0.0291,
+      "factor_market_regime": -0.194
+    }
+  },
+  "yearly_dir_ic_5d_reliance": {
+    "2022": {
+      "factor_trend": -0.3279,
+      "factor_momentum": -0.0907,
+      "factor_volatility": -0.1993,
+      "factor_volume_pressure": 0.0021,
+      "factor_market_regime": -0.1687
+    },
+    "2023": {
+      "factor_trend": 0.007,
+      "factor_momentum": 0.0362,
+      "factor_volatility": 0.0856,
+      "factor_volume_pressure": -0.0212,
+      "factor_market_regime": 0.0332
+    },
+    "2024": {
+      "factor_trend": 0.121,
+      "factor_momentum": -0.019,
+      "factor_volatility": -0.1818,
+      "factor_volume_pressure": -0.08,
+      "factor_market_regime": -0.1878
+    },
+    "2025": {
+      "factor_trend": -0.1335,
+      "factor_momentum": -0.1103,
+      "factor_volatility": -0.0825,
+      "factor_volume_pressure": 0.0077,
+      "factor_market_regime": -0.0733
+    },
+    "2026": {
+      "factor_trend": -0.3619,
+      "factor_momentum": -0.1133,
+      "factor_volatility": -0.2593,
+      "factor_volume_pressure": -0.0201,
+      "factor_market_regime": -0.2035
+    }
+  },
+  "regime_segmentation_reliance": {
+    "bearish": {
+      "sessions": 309,
+      "pct_sessions": 25.27,
+      "mean_fwd_net_5_pct": -0.475,
+      "mean_fwd_gross_5_pct": -0.105,
+      "pct_positive_net_5": 43.04,
+      "mean_rv_5_pct": 21.64
+    },
+    "bullish": {
+      "sessions": 422,
+      "pct_sessions": 34.51,
+      "mean_fwd_net_5_pct": -0.295,
+      "mean_fwd_gross_5_pct": 0.075,
+      "pct_positive_net_5": 46.88,
+      "mean_rv_5_pct": 18.08
+    },
+    "high_volatility": {
+      "sessions": 230,
+      "pct_sessions": 18.81,
+      "mean_fwd_net_5_pct": 0.579,
+      "mean_fwd_gross_5_pct": 0.949,
+      "pct_positive_net_5": 55.22,
+      "mean_rv_5_pct": 24.87
+    },
+    "sideways": {
+      "sessions": 262,
+      "pct_sessions": 21.42,
+      "mean_fwd_net_5_pct": -0.821,
+      "mean_fwd_gross_5_pct": -0.451,
+      "pct_positive_net_5": 38.55,
+      "mean_rv_5_pct": 16.42
+    }
+  },
+  "target_audit_reliance": {
+    "round_trip_cost_pct": 0.37,
+    "horizons": {
+      "1": {
+        "n": 1221,
+        "mean_gross_pct": 0.018,
+        "median_gross_pct": -0.0,
+        "mean_net_pct": -0.353,
+        "pct_gross_gt_zero": 49.63,
+        "pct_gross_gt_rt_cost": 37.26,
+        "pct_net_gt_zero": 37.26,
+        "mean_abs_move_pct": 1.082,
+        "cost_to_abs_move_ratio": 0.342
+      },
+      "3": {
+        "n": 1219,
+        "mean_gross_pct": 0.05,
+        "median_gross_pct": 0.041,
+        "mean_net_pct": -0.32,
+        "pct_gross_gt_zero": 50.62,
+        "pct_gross_gt_rt_cost": 43.07,
+        "pct_net_gt_zero": 43.07,
+        "mean_abs_move_pct": 1.888,
+        "cost_to_abs_move_ratio": 0.196
+      },
+      "5": {
+        "n": 1217,
+        "mean_gross_pct": 0.081,
+        "median_gross_pct": 0.072,
+        "mean_net_pct": -0.289,
+        "pct_gross_gt_zero": 51.03,
+        "pct_gross_gt_rt_cost": 45.69,
+        "pct_net_gt_zero": 45.69,
+        "mean_abs_move_pct": 2.434,
+        "cost_to_abs_move_ratio": 0.152
+      },
+      "10": {
+        "n": 1212,
+        "mean_gross_pct": 0.187,
+        "median_gross_pct": 0.11,
+        "mean_net_pct": -0.183,
+        "pct_gross_gt_zero": 50.99,
+        "pct_gross_gt_rt_cost": 48.02,
+        "pct_net_gt_zero": 48.02,
+        "mean_abs_move_pct": 3.453,
+        "cost_to_abs_move_ratio": 0.107
+      }
+    },
+    "prod_5d_class_counts": {
+      "SELL": 518,
+      "BUY": 437,
+      "HOLD": 262
+    },
+    "prod_5d_class_pct": {
+      "SELL": 42.56,
+      "BUY": 35.91,
+      "HOLD": 21.53
+    }
+  },
+  "candidate_features_reliance": [
+    {
+      "candidate": "cand_rsi_14",
+      "n": 1217,
+      "dir5_spearman": -0.0427,
+      "dir5_p": 0.13642891947645536,
+      "vol5_spearman": -0.15,
+      "vol5_p": 1.435323478766068e-07,
+      "max_abs_corr_existing": 0.894,
+      "most_correlated_existing": "factor_momentum",
+      "dir5_fdr_q": 0.27286,
+      "vol5_fdr_q": 0.0
+    },
+    {
+      "candidate": "cand_rsi_slope_5",
+      "n": 1217,
+      "dir5_spearman": -0.023,
+      "dir5_p": 0.4235856213320214,
+      "vol5_spearman": -0.0632,
+      "vol5_p": 0.027481876233602813,
+      "max_abs_corr_existing": 0.705,
+      "most_correlated_existing": "factor_momentum",
+      "dir5_fdr_q": 0.59302,
+      "vol5_fdr_q": 0.04275
+    },
+    {
+      "candidate": "cand_adx_14",
+      "n": 1217,
+      "dir5_spearman": 0.0344,
+      "dir5_p": 0.22988111517629845,
+      "vol5_spearman": -0.0011,
+      "vol5_p": 0.9687938995204167,
+      "max_abs_corr_existing": 0.129,
+      "most_correlated_existing": "factor_trend",
+      "dir5_fdr_q": 0.35759,
+      "vol5_fdr_q": 0.96879
+    },
+    {
+      "candidate": "cand_atr_pct_252",
+      "n": 1217,
+      "dir5_spearman": 0.0464,
+      "dir5_p": 0.10545994777462224,
+      "vol5_spearman": 0.1983,
+      "vol5_p": 2.9009591247380003e-12,
+      "max_abs_corr_existing": 0.946,
+      "most_correlated_existing": "factor_volatility",
+      "dir5_fdr_q": 0.24607,
+      "vol5_fdr_q": 0.0
+    },
+    {
+      "candidate": "cand_rel_vol_20",
+      "n": 1217,
+      "dir5_spearman": -0.0109,
+      "dir5_p": 0.7043948663758587,
+      "vol5_spearman": 0.0568,
+      "vol5_p": 0.0474762622134759,
+      "max_abs_corr_existing": 0.076,
+      "most_correlated_existing": "factor_market_regime",
+      "dir5_fdr_q": 0.77816,
+      "vol5_fdr_q": 0.06647
+    },
+    {
+      "candidate": "cand_vwap_dev_20",
+      "n": 1217,
+      "dir5_spearman": -0.0561,
+      "dir5_p": 0.050575219651584256,
+      "vol5_spearman": -0.1241,
+      "vol5_p": 1.4120891902311575e-05,
+      "max_abs_corr_existing": 0.926,
+      "most_correlated_existing": "factor_momentum",
+      "dir5_fdr_q": 0.19956,
+      "vol5_fdr_q": 3e-05
+    },
+    {
+      "candidate": "cand_bb_pctb_20",
+      "n": 1217,
+      "dir5_spearman": -0.0517,
+      "dir5_p": 0.0712701279419824,
+      "vol5_spearman": -0.1357,
+      "vol5_p": 2.0201909056747465e-06,
+      "max_abs_corr_existing": 0.933,
+      "most_correlated_existing": "factor_momentum",
+      "dir5_fdr_q": 0.19956,
+      "vol5_fdr_q": 0.0
+    },
+    {
+      "candidate": "cand_ema20_dist",
+      "n": 1217,
+      "dir5_spearman": -0.0532,
+      "dir5_p": 0.06349582817667206,
+      "vol5_spearman": -0.1441,
+      "vol5_p": 4.4449879598371597e-07,
+      "max_abs_corr_existing": 0.944,
+      "most_correlated_existing": "factor_momentum",
+      "dir5_fdr_q": 0.19956,
+      "vol5_fdr_q": 0.0
+    },
+    {
+      "candidate": "cand_ema50_dist",
+      "n": 1217,
+      "dir5_spearman": -0.065,
+      "dir5_p": 0.023411801026596523,
+      "vol5_spearman": -0.1477,
+      "vol5_p": 2.23049439378198e-07,
+      "max_abs_corr_existing": 0.876,
+      "most_correlated_existing": "factor_trend",
+      "dir5_fdr_q": 0.16388,
+      "vol5_fdr_q": 0.0
+    },
+    {
+      "candidate": "cand_overnight_gap",
+      "n": 1217,
+      "dir5_spearman": 0.0075,
+      "dir5_p": 0.7938069878371607,
+      "vol5_spearman": -0.0535,
+      "vol5_p": 0.06195992605287513,
+      "max_abs_corr_existing": 0.203,
+      "most_correlated_existing": "factor_momentum",
+      "dir5_fdr_q": 0.79381,
+      "vol5_fdr_q": 0.07886
+    },
+    {
+      "candidate": "cand_range_pct",
+      "n": 1217,
+      "dir5_spearman": 0.0102,
+      "dir5_p": 0.7225771878330494,
+      "vol5_spearman": 0.1729,
+      "vol5_p": 1.2372841971021084e-09,
+      "max_abs_corr_existing": 0.385,
+      "most_correlated_existing": "factor_volatility",
+      "dir5_fdr_q": 0.77816,
+      "vol5_fdr_q": 0.0
+    },
+    {
+      "candidate": "cand_nifty_rs_5",
+      "n": 1215,
+      "dir5_spearman": -0.0361,
+      "dir5_p": 0.20796523768217046,
+      "vol5_spearman": -0.0425,
+      "vol5_p": 0.13827677847576617,
+      "max_abs_corr_existing": 0.693,
+      "most_correlated_existing": "factor_momentum",
+      "dir5_fdr_q": 0.35759,
+      "vol5_fdr_q": 0.16132
+    },
+    {
+      "candidate": "cand_nifty_rs_20",
+      "n": 1215,
+      "dir5_spearman": -0.0794,
+      "dir5_p": 0.005640962681888734,
+      "vol5_spearman": 0.0271,
+      "vol5_p": 0.3447478879611773,
+      "max_abs_corr_existing": 0.519,
+      "most_correlated_existing": "factor_trend",
+      "dir5_fdr_q": 0.07897,
+      "vol5_fdr_q": 0.37127
+    },
+    {
+      "candidate": "cand_vix_chg_5",
+      "n": 1217,
+      "dir5_spearman": 0.0133,
+      "dir5_p": 0.6425085847382289,
+      "vol5_spearman": 0.0891,
+      "vol5_p": 0.0018532811092045476,
+      "max_abs_corr_existing": 0.194,
+      "most_correlated_existing": "factor_market_regime",
+      "dir5_fdr_q": 0.77816,
+      "vol5_fdr_q": 0.00324
+    }
+  ]
+}
