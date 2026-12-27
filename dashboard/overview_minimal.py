@@ -15,9 +15,8 @@ TIMEFRAMES = {"1M": 22, "3M": 63, "6M": 126, "1Y": 252}
 
 
 def _go_to(page_name: str) -> None:
-    """Navigate sidebar to another dedicated page."""
+    """on_click callback to navigate sidebar before radio widget instantiation."""
     st.session_state["nav_page"] = page_name
-    st.rerun()
 
 
 def render_minimal_overview(
@@ -245,8 +244,14 @@ def render_minimal_overview(
                 "</div>",
                 unsafe_allow_html=True,
             )
-            if st.button("Open Simulator →", key="btn_open_sim", type="primary", width="stretch"):
-                _go_to("Trade Simulator")
+            st.button(
+                "Open Simulator →",
+                key="btn_open_sim",
+                type="primary",
+                width="stretch",
+                on_click=_go_to,
+                args=("Trade Simulator",),
+            )
 
     with b2:
         with st.container(border=True):
@@ -280,8 +285,13 @@ def render_minimal_overview(
                 """,
                 unsafe_allow_html=True,
             )
-            if st.button("View Details →", key="btn_open_bt", width="stretch"):
-                _go_to("Backtesting")
+            st.button(
+                "View Details →",
+                key="btn_open_bt",
+                width="stretch",
+                on_click=_go_to,
+                args=("Backtesting",),
+            )
 
     with b3:
         with st.container(border=True):
@@ -292,5 +302,10 @@ def render_minimal_overview(
                 f"</div>",
                 unsafe_allow_html=True,
             )
-            if st.button("Open Replay →", key="btn_open_replay", width="stretch"):
-                _go_to("Historical Replay")
+            st.button(
+                "Open Replay →",
+                key="btn_open_replay",
+                width="stretch",
+                on_click=_go_to,
+                args=("Historical Replay",),
+            )
