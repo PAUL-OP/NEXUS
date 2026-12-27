@@ -1,0 +1,121 @@
+{
+  "shap_version": "0.51.0",
+  "dataset": "RELIANCE.NS (strict 3-way maturity-purged split)",
+  "n_train_cal": 839,
+  "n_eval": 366,
+  "last_eval_date": "2026-12-16",
+  "additivity_max_abs_err": {
+    "xgboost_raw_margin": 1e-06,
+    "extratrees_raw_prob": 0.0,
+    "logreg_std_log_odds": 0.0
+  },
+  "global_importance": {
+    "XGBoost": {
+      "SELL": {
+        "factor_trend": 0.07882,
+        "factor_momentum": 0.01483,
+        "factor_volatility": 0.21037,
+        "factor_volume_pressure": 0.03809,
+        "factor_market_regime": 0.09496
+      },
+      "HOLD": {
+        "factor_trend": 0.09664,
+        "factor_momentum": 0.15888,
+        "factor_volatility": 0.04848,
+        "factor_volume_pressure": 0.07172,
+        "factor_market_regime": 0.08606
+      },
+      "BUY": {
+        "factor_trend": 0.07874,
+        "factor_momentum": 0.07554,
+        "factor_volatility": 0.13321,
+        "factor_volume_pressure": 0.06003,
+        "factor_market_regime": 0.13931
+      }
+    },
+    "ExtraTrees": {
+      "SELL": {
+        "factor_trend": 0.01438,
+        "factor_momentum": 0.00401,
+        "factor_volatility": 0.02041,
+        "factor_volume_pressure": 0.00447,
+        "factor_market_regime": 0.01707
+      },
+      "HOLD": {
+        "factor_trend": 0.00516,
+        "factor_momentum": 0.00455,
+        "factor_volatility": 0.00536,
+        "factor_volume_pressure": 0.00341,
+        "factor_market_regime": 0.00588
+      },
+      "BUY": {
+        "factor_trend": 0.01004,
+        "factor_momentum": 0.00602,
+        "factor_volatility": 0.02063,
+        "factor_volume_pressure": 0.00563,
+        "factor_market_regime": 0.02106
+      }
+    },
+    "LogReg": {
+      "SELL": {
+        "factor_trend": 0.05427,
+        "factor_momentum": 0.05011,
+        "factor_volatility": 0.00865,
+        "factor_volume_pressure": 0.02455,
+        "factor_market_regime": 0.07135
+      },
+      "HOLD": {
+        "factor_trend": 0.06398,
+        "factor_momentum": 0.10145,
+        "factor_volatility": 0.02814,
+        "factor_volume_pressure": 0.04819,
+        "factor_market_regime": 0.00387
+      },
+      "BUY": {
+        "factor_trend": 0.00971,
+        "factor_momentum": 0.05134,
+        "factor_volatility": 0.03678,
+        "factor_volume_pressure": 0.02363,
+        "factor_market_regime": 0.06747
+      }
+    }
+  },
+  "top_features_by_class": {
+    "XGBoost": {
+      "SELL": "factor_volatility",
+      "HOLD": "factor_momentum",
+      "BUY": "factor_market_regime"
+    },
+    "ExtraTrees": {
+      "SELL": "factor_volatility",
+      "HOLD": "factor_market_regime",
+      "BUY": "factor_market_regime"
+    },
+    "LogReg": {
+      "SELL": "factor_market_regime",
+      "HOLD": "factor_momentum",
+      "BUY": "factor_market_regime"
+    }
+  },
+  "spearman_vs_logreg_abs_coef_buy": {
+    "XGBoost_vs_LogRegCoef": 0.5,
+    "ExtraTrees_vs_LogRegCoef": 0.5,
+    "LogRegSHAP_vs_LogRegCoef": 1.0
+  },
+  "local_last_session_buy": {
+    "XGBoost_raw_margin": {
+      "factor_trend": 0.03385,
+      "factor_momentum": 0.02649,
+      "factor_volatility": -0.06929,
+      "factor_volume_pressure": -0.02276,
+      "factor_market_regime": -0.05128
+    },
+    "LogReg_log_odds": {
+      "factor_trend": -0.00115,
+      "factor_momentum": 0.11895,
+      "factor_volatility": 0.02724,
+      "factor_volume_pressure": -0.04117,
+      "factor_market_regime": -0.15111
+    }
+  }
+}
