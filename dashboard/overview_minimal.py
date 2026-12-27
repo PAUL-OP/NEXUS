@@ -154,8 +154,8 @@ def render_minimal_overview(
                     plot_bgcolor="rgba(7,13,27,0.48)",
                     showlegend=False,
                     xaxis_rangeslider_visible=False,
-                    height=375,
-                    margin=dict(l=6, r=6, t=6, b=6),
+                    height=330,
+                    margin=dict(l=8, r=8, t=8, b=8),
                 )
                 fig.update_xaxes(showgrid=False, tickfont=dict(size=12))
                 fig.update_yaxes(gridcolor="rgba(148,163,184,0.09)", side="right", tickfont=dict(size=12))
@@ -229,15 +229,15 @@ def render_minimal_overview(
                     f"No fabricated signal is shown for `{symbol}`."
                 )
 
-    # --- Bottom Three-Column Row ---
+    # --- Bottom Three-Column Row (equal heights, zero overlap) ---
     b1, b2, b3 = st.columns(3, gap="medium")
 
     with b1:
         with st.container(border=True):
             st.markdown(
-                "<div style='min-height:82px;'>"
-                "<h4 style='margin:0 0 0.25rem 0;font-size:1.15rem;color:#F8FAFC;'>Trade Simulator</h4>"
-                "<div class='nexus-muted' style='font-size:0.93rem;'>Plan hypothetical trades with real NSE delivery costs, stop-loss scenarios, and 0.50% max risk.</div>"
+                "<div style='height:112px;display:flex;flex-direction:column;justify-content:flex-start;'>"
+                "<h4 style='margin:0 0 0.45rem 0;font-size:1.12rem;color:#F8FAFC;'>Trade Simulator</h4>"
+                "<div class='nexus-muted' style='font-size:0.9rem;line-height:1.45;'>Plan hypothetical trades with real NSE delivery costs, stop-loss scenarios, and 0.50% max risk.</div>"
                 "</div>",
                 unsafe_allow_html=True,
             )
@@ -265,12 +265,12 @@ def render_minimal_overview(
 
             st.markdown(
                 f"""
-                <div style="min-height:82px;">
-                  <h4 style="margin:0 0 0.1rem 0;font-size:1.15rem;color:#F8FAFC;">Backtest Summary</h4>
-                  <div class="nexus-muted" style="margin-bottom:0.3rem;">{period_label} · RELIANCE.NS</div>
+                <div style="height:112px;display:flex;flex-direction:column;justify-content:flex-start;">
+                  <h4 style="margin:0 0 0.2rem 0;font-size:1.12rem;color:#F8FAFC;">Backtest Summary</h4>
+                  <div class="nexus-muted" style="font-size:0.82rem;margin-bottom:0.55rem;">{period_label} · RELIANCE.NS</div>
                   <div style="display:flex;justify-content:space-between;padding-right:0.5rem;">
-                    <div><div style="font-size:1.55rem;font-weight:800;color:{ret_color};line-height:1.1;">{ret_str}</div><div class="nexus-muted">Net Return</div></div>
-                    <div><div style="font-size:1.55rem;font-weight:800;color:#C4B5FD;line-height:1.1;">{wr_str}</div><div class="nexus-muted">Win Rate</div></div>
+                    <div><div style="font-size:1.45rem;font-weight:800;color:{ret_color};line-height:1.1;">{ret_str}</div><div class="nexus-muted" style="font-size:0.8rem;">Net Return</div></div>
+                    <div><div style="font-size:1.45rem;font-weight:800;color:#C4B5FD;line-height:1.1;">{wr_str}</div><div class="nexus-muted" style="font-size:0.8rem;">Win Rate</div></div>
                   </div>
                 </div>
                 """,
@@ -282,9 +282,9 @@ def render_minimal_overview(
     with b3:
         with st.container(border=True):
             st.markdown(
-                f"<div style='min-height:82px;'>"
-                f"<h4 style='margin:0 0 0.25rem 0;font-size:1.15rem;color:#F8FAFC;'>Historical Replay</h4>"
-                f"<div class='nexus-muted' style='font-size:0.93rem;'>Inspect {len(decisions_df)} recorded past signals with day-T factors and isolated post-decision outcomes.</div>"
+                f"<div style='height:112px;display:flex;flex-direction:column;justify-content:flex-start;'>"
+                f"<h4 style='margin:0 0 0.45rem 0;font-size:1.12rem;color:#F8FAFC;'>Historical Replay</h4>"
+                f"<div class='nexus-muted' style='font-size:0.9rem;line-height:1.45;'>Inspect {len(decisions_df)} recorded past signals with day-T factors and isolated post-decision outcomes.</div>"
                 f"</div>",
                 unsafe_allow_html=True,
             )

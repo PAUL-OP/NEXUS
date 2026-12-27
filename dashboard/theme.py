@@ -13,15 +13,17 @@ def inject_nexus_theme() -> None:
             background: radial-gradient(circle at 20% 0%, #0E1B3A 0%, #070D1B 55%);
             color: #E6EDF7;
         }
+        .block-container {
+            padding-top: 2.6rem;
+            padding-bottom: 1.0rem;
+            padding-left: 1.35rem;
+            padding-right: 1.35rem;
+            max-width: 100% !important;
+        }
+        /* Keep Streamlit toolbar visible without colliding with header */
         header[data-testid="stHeader"] {
             background: transparent;
-        }
-        .block-container {
-            padding-top: 0.65rem;
-            padding-bottom: 0.8rem;
-            padding-left: 1.3rem;
-            padding-right: 1.3rem;
-            max-width: 100% !important;
+            height: 2.4rem;
         }
         /* Sidebar styling (~14% of 1440px viewport) */
         section[data-testid="stSidebar"] {
@@ -49,15 +51,15 @@ def inject_nexus_theme() -> None:
         section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
             background: rgba(37, 99, 235, 0.16);
         }
-        /* Bordered container cards: tighter padding, fuller density */
+        /* Bordered container cards: clean breathing room, balanced height */
         div[data-testid="stVerticalBlockBorderWrapper"] {
             background: rgba(15, 23, 43, 0.90);
             border: 1px solid rgba(59, 130, 246, 0.22) !important;
             border-radius: 14px !important;
-            padding: 0.7rem 0.95rem !important;
+            padding: 0.85rem 1.05rem !important;
         }
         div[data-testid="stVerticalBlock"] {
-            gap: 0.55rem;
+            gap: 0.68rem;
         }
         /* Metric polish */
         div[data-testid="stMetric"] {
