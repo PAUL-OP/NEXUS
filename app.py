@@ -1,7 +1,6 @@
-"""NEXUS Trade — Adaptive Five-Factor Trading Intelligence Terminal."""
+"""NEXUS Trade — Minimal Demo-First Financial Terminal (Sidebar Navigation)."""
 
 import json
-from pathlib import Path
 
 import pandas as pd
 import streamlit as st
@@ -10,15 +9,29 @@ from dashboard.adaptation import render_adaptation
 from dashboard.backtest import render_backtest
 from dashboard.explainability import render_explainability
 from dashboard.factors import render_factors
-from dashboard.overview import render_overview
+from dashboard.info_pages import render_about_page, render_settings_page
+from dashboard.overview_minimal import render_minimal_overview
 from dashboard.paper_trading_v2 import render_paper_trading_v2
 from dashboard.predictions import render_predictions
 from dashboard.risk import render_risk
 from dashboard.risk_intelligence_v2 import render_risk_intelligence_v2
 from dashboard.stock_terminal import render_stock_terminal
+from dashboard.theme import inject_nexus_theme
 from dashboard.trade_simulator_ui import render_trade_simulator
 from src.models.model_registry import list_model_versions
 from src.utils.helpers import get_project_root, load_all_configs
+
+NAV_PAGES = [
+    "Overview",
+    "Stock Terminal",
+    "Trade Simulator",
+    "Backtesting",
+    "Model Performance",
+    "Risk Analytics",
+    "Historical Replay",
+    "Settings",
+    "About",
+]
 
 
 @st.cache_data(show_spinner=False)
@@ -72,16 +85,16 @@ def load_pipeline_artifacts() -> dict:
 
 def main() -> None:
     st.set_page_config(
-        page_title="NEXUS Trade | Adaptive Five-Factor Trading Intelligence",
+        page_title="NEXUS Trade | Smarter Trading. Lower Risk.",
         page_icon="📈",
         layout="wide",
+        initial_sidebar_state="expanded",
     )
+    inject_nexus_theme()
+
     configs = load_all_configs()
     data = load_pipeline_artifacts()
     model_versions = list_model_versions()
-
-    st.title("NEXUS Trade — Adaptive Five-Factor Trading Intelligence")
-    st.caption("NSE Daily Historical Simulation (RELIANCE.NS) | XGBoost Ensemble + Uncertainty + Dual Adaptation")
 
     nexus_metrics = {}
     for item in data["experiments"].get("architecture_ablation", []):
@@ -89,33 +102,40 @@ def main() -> None:
             nexus_metrics = item.get("metrics", {})
             break
 
-    tabs = st.tabs(
-        [
-            "Overview",
-            "Five Factors",
-            "AI Decision & Uncertainty",
-            "Adaptive Intelligence",
-            "Risk Management",
-            "Backtest & Ablation",
-            "Explainability",
-            "Stock Terminal",
-            "Trade Simulator",
-            "v2 Risk Intelligence (Experimental)",
-            "v2 Prospective Paper Trading",
-        ]
-    )
+    # Sidebar branding & navigation (matching minimal mockup)
+    with st.sidebar:
+        st.markdown(
+            """
+            <div style="padding:0.25rem 0 0.85rem 0;">
+              <div style="font-size:1.35rem;font-weight:900;color:#3B82F6;letter-spacing:-0.02em;">N &nbsp;<span style="color:#F8FAFC;">NEXUS Trade</span></div>
+              <div class="nexus-muted" style="margin-top:0.15rem;">AI-Powered Trading Intelligence</div>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+        if "nav_page" not in st.session_state:
+            st.session_state["nav_page"] = "Overview"
+        selected_page = st.radio(
+            "Navigation",
+            NAV_PAGES,
+            key="nav_page",
+            label_visibility="collapsed",
+        )
+        st.markdown("---")
+        st.caption("Historical Simulation Only · Frozen `v1_base` · No Live Orders")
 
-    with tabs[0]:
-        render_overview(data["features"], data["decisions"], data["equity"], data["quality"], model_versions)
-    with tabs[1]:
-        render_factors(data["features"])
-    with tabs[2]:
-        render_predictions(data["decisions"], configs["model"])
-    with tabs[3]:
-        render_adaptation(data["decisions"], data["trades"], model_versions)
-    with tabs[4]:
-        render_risk(data["equity"], configs["risk"], nexus_metrics)
-    with tabs[5]:
+    # Dedicated page routing (all backend views preserved)
+    if selected_page == "Overview":
+        render_minimal_overview(data["features"], data["decisions"], data["experiments"], configs["model"])
+    elif selected_page == "Stock Terminal":
+        t1, t2 = st.tabs(["Stock Terminal", "Five Factors"])
+        with t1:
+            render_stock_terminal(data["features"], data["decisions"])
+        with t2:
+            render_factors(data["features"])
+    elif selected_page == "Trade Simulator":
+        render_trade_simulator()
+    elif selected_page == "Backtesting":
         render_backtest(
             data["bench_eq"],
             data["equity"],
@@ -124,21 +144,33 @@ def main() -> None:
             decisions_df=data["decisions"],
             model_versions=model_versions,
         )
-    with tabs[6]:
+    elif selected_page == "Model Performance":
+        t1, t2 = st.tabs(["AI Decision & Uncertainty", "Adaptive Intelligence"])
+        with t1:
+            render_predictions(data["decisions"], configs["model"])
+        with t2:
+            render_adaptation(data["decisions"], data["trades"], model_versions)
+    elif selected_page == "Risk Analytics":
+        t1, t2, t3 = st.tabs(
+            ["Production Risk", "v2 Risk Intelligence (Experimental)", "v2 Prospective Paper Trading"]
+        )
+        with t1:
+            render_risk(data["equity"], configs["risk"], nexus_metrics)
+        with t2:
+            render_risk_intelligence_v2()
+        with t3:
+            render_paper_trading_v2()
+    elif selected_page == "Historical Replay":
         render_explainability(
             data["features"],
             data["decisions"],
             model_cfg=configs["model"],
             trades_df=data["trades"],
         )
-    with tabs[7]:
-        render_stock_terminal(data["features"], data["decisions"])
-    with tabs[8]:
-        render_trade_simulator()
-    with tabs[9]:
-        render_risk_intelligence_v2()
-    with tabs[10]:
-        render_paper_trading_v2()
+    elif selected_page == "Settings":
+        render_settings_page(configs, data["features"], model_versions)
+    elif selected_page == "About":
+        render_about_page()
 
 
 if __name__ == "__main__":
