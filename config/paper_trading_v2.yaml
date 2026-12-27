@@ -1,0 +1,34 @@
+# NEXUS v2 — Frozen Prospective Paper-Trading Configuration
+# Simulation only. No live broker connection or real-money orders.
+
+mode: "prospective_paper_trading_simulation"
+model_version: "v2_research_frozen_phase25"
+universe:
+  - "RELIANCE.NS"
+  - "HDFCBANK.NS"
+  - "INFY.NS"
+  - "TCS.NS"
+  - "ICICIBANK.NS"
+
+risk_sizing:
+  # Per Phase 25: regime classifier did NOT beat persistence on 0/5 stocks,
+  # so it is strictly disabled for sizing and kept for research logging ONLY.
+  use_regime_for_sizing: false
+  use_quantile_for_sizing: true
+  max_exposure_multiplier: 1.0
+  risk_per_trade_pct: 0.005
+  atr_stop_multiplier: 2.5
+  max_holding_sessions: 7
+  daily_loss_limit_pct: 0.015
+  max_drawdown_limit_pct: 0.08
+  max_portfolio_exposure_pct: 0.95
+
+data_quality:
+  max_staleness_calendar_days: 5
+  reject_on_nan_features: true
+
+artifacts:
+  log_dir: "data/paper_trading_v2"
+  frozen_regime_model: "models/v2_research/reliance_regime_classifier.joblib"
+  frozen_quantile_model: "models/v2_research/reliance_quantile_estimator.joblib"
+  frozen_hashes_file: "experiments/phase25/artifact_hashes.json"
