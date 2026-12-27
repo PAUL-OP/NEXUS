@@ -1,0 +1,936 @@
+{
+  "data_label": "PREVIOUSLY EXAMINED VALIDATION DATA (2024-2025, NOT untouched OOS)",
+  "artifact_hashes": {
+    "config/settings.yaml": "c41dabcf28ff39982ab3e12664809e22c021e7644b3972d89281abc09442ca04",
+    "config/risk_config.yaml": "023aa3b18383370a598ce131cb98542e593c1435a761b8d92abc7ed017dfcdef",
+    "config/model_config.yaml": "1e94531b2927d50a6356845bcac33bb52761e38347a0a4d0db4a8bcb7833ed24",
+    "models/checkpoints/v1_base/ensemble.joblib": "97e1e455bf0b7b4a7b4a69b204fe21e62eb93a5e52d568d2681df2ecba1afb02",
+    "models/v2_research/reliance_regime_classifier.joblib": "edd0b78d6a31ced506e58c3acc27205cf3d77a422df6f63c4f979bf8d2bf8577",
+    "models/v2_research/reliance_quantile_estimator.joblib": "1e1b628405f2d55d267342da9819be4fc63088776c4ca9269fc6619c18779fb1"
+  },
+  "regime_comparison": {
+    "RELIANCE.NS": {
+      "n_eval": 486,
+      "random": {
+        "acc_pct": 18.52,
+        "bal_acc_pct": 18.44,
+        "macro_f1": 0.1842
+      },
+      "majority_class": {
+        "acc_pct": 17.7,
+        "bal_acc_pct": 20.0,
+        "macro_f1": 0.0601,
+        "majority_name": "low_volatility"
+      },
+      "persistence_baseline": {
+        "acc_pct": 42.39,
+        "bal_acc_pct": 44.04,
+        "macro_f1": 0.4438
+      },
+      "phase24_classifier": {
+        "acc_pct": 30.86,
+        "bal_acc_pct": 32.94,
+        "macro_f1": 0.2538
+      },
+      "transition_detection": {
+        "actual_transition_rate_pct": 57.61,
+        "pred_transition_rate_pct": 65.84,
+        "precision": 0.675,
+        "recall": 0.7714,
+        "f1": 0.72
+      }
+    },
+    "HDFCBANK.NS": {
+      "n_eval": 486,
+      "random": {
+        "acc_pct": 22.84,
+        "bal_acc_pct": 23.15,
+        "macro_f1": 0.2274
+      },
+      "majority_class": {
+        "acc_pct": 25.31,
+        "bal_acc_pct": 20.0,
+        "macro_f1": 0.0808,
+        "majority_name": "low_volatility"
+      },
+      "persistence_baseline": {
+        "acc_pct": 51.44,
+        "bal_acc_pct": 49.64,
+        "macro_f1": 0.4958
+      },
+      "phase24_classifier": {
+        "acc_pct": 42.59,
+        "bal_acc_pct": 41.01,
+        "macro_f1": 0.3564
+      },
+      "transition_detection": {
+        "actual_transition_rate_pct": 48.56,
+        "pred_transition_rate_pct": 58.44,
+        "precision": 0.6373,
+        "recall": 0.7669,
+        "f1": 0.6962
+      }
+    },
+    "INFY.NS": {
+      "n_eval": 486,
+      "random": {
+        "acc_pct": 19.96,
+        "bal_acc_pct": 20.31,
+        "macro_f1": 0.1981
+      },
+      "majority_class": {
+        "acc_pct": 12.35,
+        "bal_acc_pct": 20.0,
+        "macro_f1": 0.044,
+        "majority_name": "low_volatility"
+      },
+      "persistence_baseline": {
+        "acc_pct": 46.09,
+        "bal_acc_pct": 44.74,
+        "macro_f1": 0.4494
+      },
+      "phase24_classifier": {
+        "acc_pct": 42.59,
+        "bal_acc_pct": 42.8,
+        "macro_f1": 0.3398
+      },
+      "transition_detection": {
+        "actual_transition_rate_pct": 53.91,
+        "pred_transition_rate_pct": 53.29,
+        "precision": 0.6641,
+        "recall": 0.6565,
+        "f1": 0.6603
+      }
+    },
+    "TCS.NS": {
+      "n_eval": 486,
+      "random": {
+        "acc_pct": 17.08,
+        "bal_acc_pct": 17.3,
+        "macro_f1": 0.1686
+      },
+      "majority_class": {
+        "acc_pct": 17.49,
+        "bal_acc_pct": 20.0,
+        "macro_f1": 0.0595,
+        "majority_name": "low_volatility"
+      },
+      "persistence_baseline": {
+        "acc_pct": 45.68,
+        "bal_acc_pct": 42.38,
+        "macro_f1": 0.4254
+      },
+      "phase24_classifier": {
+        "acc_pct": 37.65,
+        "bal_acc_pct": 37.04,
+        "macro_f1": 0.3373
+      },
+      "transition_detection": {
+        "actual_transition_rate_pct": 54.32,
+        "pred_transition_rate_pct": 62.96,
+        "precision": 0.6601,
+        "recall": 0.7652,
+        "f1": 0.7088
+      }
+    },
+    "ICICIBANK.NS": {
+      "n_eval": 486,
+      "random": {
+        "acc_pct": 18.93,
+        "bal_acc_pct": 19.17,
+        "macro_f1": 0.1878
+      },
+      "majority_class": {
+        "acc_pct": 26.95,
+        "bal_acc_pct": 20.0,
+        "macro_f1": 0.0849,
+        "majority_name": "low_volatility"
+      },
+      "persistence_baseline": {
+        "acc_pct": 52.06,
+        "bal_acc_pct": 49.76,
+        "macro_f1": 0.4986
+      },
+      "phase24_classifier": {
+        "acc_pct": 47.33,
+        "bal_acc_pct": 45.02,
+        "macro_f1": 0.4195
+      },
+      "transition_detection": {
+        "actual_transition_rate_pct": 47.94,
+        "pred_transition_rate_pct": 50.62,
+        "precision": 0.6585,
+        "recall": 0.6953,
+        "f1": 0.6764
+      }
+    }
+  },
+  "quantile_audit": {
+    "1": [
+      {
+        "stock": "RELIANCE.NS",
+        "n": 490,
+        "coverage_pct": 86.73,
+        "undercov_pct": 5.92,
+        "overcov_pct": 7.35,
+        "mean_width_pct": 3.752,
+        "median_width_pct": 3.373,
+        "pinball_q10": 0.246,
+        "pinball_q50": 0.5052,
+        "pinball_q90": 0.2576,
+        "width_vs_err_rho": 0.1164,
+        "cov_2024_pct": 86.59,
+        "cov_2025_pct": 86.89,
+        "cov_low_vol_pct": 86.0,
+        "cov_high_vol_pct": 86.26
+      },
+      {
+        "stock": "HDFCBANK.NS",
+        "n": 490,
+        "coverage_pct": 81.84,
+        "undercov_pct": 8.57,
+        "overcov_pct": 9.59,
+        "mean_width_pct": 3.337,
+        "median_width_pct": 3.203,
+        "pinball_q10": 0.2467,
+        "pinball_q50": 0.5129,
+        "pinball_q90": 0.2505,
+        "width_vs_err_rho": 0.0859,
+        "cov_2024_pct": 80.89,
+        "cov_2025_pct": 82.79,
+        "cov_low_vol_pct": 89.4,
+        "cov_high_vol_pct": 78.38
+      },
+      {
+        "stock": "INFY.NS",
+        "n": 490,
+        "coverage_pct": 80.82,
+        "undercov_pct": 10.0,
+        "overcov_pct": 9.18,
+        "mean_width_pct": 3.757,
+        "median_width_pct": 3.695,
+        "pinball_q10": 0.2761,
+        "pinball_q50": 0.5556,
+        "pinball_q90": 0.2786,
+        "width_vs_err_rho": 0.0185,
+        "cov_2024_pct": 82.93,
+        "cov_2025_pct": 78.69,
+        "cov_low_vol_pct": 78.79,
+        "cov_high_vol_pct": 80.65
+      },
+      {
+        "stock": "TCS.NS",
+        "n": 490,
+        "coverage_pct": 79.59,
+        "undercov_pct": 10.2,
+        "overcov_pct": 10.2,
+        "mean_width_pct": 3.231,
+        "median_width_pct": 3.241,
+        "pinball_q10": 0.2406,
+        "pinball_q50": 0.5162,
+        "pinball_q90": 0.2754,
+        "width_vs_err_rho": 0.112,
+        "cov_2024_pct": 76.02,
+        "cov_2025_pct": 83.2,
+        "cov_low_vol_pct": 79.44,
+        "cov_high_vol_pct": 74.32
+      },
+      {
+        "stock": "ICICIBANK.NS",
+        "n": 490,
+        "coverage_pct": 83.88,
+        "undercov_pct": 6.33,
+        "overcov_pct": 9.8,
+        "mean_width_pct": 3.308,
+        "median_width_pct": 3.299,
+        "pinball_q10": 0.2186,
+        "pinball_q50": 0.4928,
+        "pinball_q90": 0.2494,
+        "width_vs_err_rho": 0.0736,
+        "cov_2024_pct": 81.3,
+        "cov_2025_pct": 86.48,
+        "cov_low_vol_pct": 86.81,
+        "cov_high_vol_pct": 83.19
+      }
+    ],
+    "3": [
+      {
+        "stock": "RELIANCE.NS",
+        "n": 488,
+        "coverage_pct": 81.76,
+        "undercov_pct": 9.02,
+        "overcov_pct": 9.22,
+        "mean_width_pct": 6.103,
+        "median_width_pct": 5.828,
+        "pinball_q10": 0.4159,
+        "pinball_q50": 0.9232,
+        "pinball_q90": 0.45,
+        "width_vs_err_rho": 0.1806,
+        "cov_2024_pct": 83.33,
+        "cov_2025_pct": 80.17,
+        "cov_low_vol_pct": 83.67,
+        "cov_high_vol_pct": 80.15
+      },
+      {
+        "stock": "HDFCBANK.NS",
+        "n": 488,
+        "coverage_pct": 79.51,
+        "undercov_pct": 9.84,
+        "overcov_pct": 10.66,
+        "mean_width_pct": 5.391,
+        "median_width_pct": 5.214,
+        "pinball_q10": 0.4376,
+        "pinball_q50": 0.8136,
+        "pinball_q90": 0.3938,
+        "width_vs_err_rho": 0.0508,
+        "cov_2024_pct": 76.02,
+        "cov_2025_pct": 83.06,
+        "cov_low_vol_pct": 83.89,
+        "cov_high_vol_pct": 77.48
+      },
+      {
+        "stock": "INFY.NS",
+        "n": 488,
+        "coverage_pct": 74.18,
+        "undercov_pct": 11.07,
+        "overcov_pct": 14.75,
+        "mean_width_pct": 6.1,
+        "median_width_pct": 5.949,
+        "pinball_q10": 0.4851,
+        "pinball_q50": 1.0054,
+        "pinball_q90": 0.4646,
+        "width_vs_err_rho": 0.0457,
+        "cov_2024_pct": 74.39,
+        "cov_2025_pct": 73.97,
+        "cov_low_vol_pct": 75.26,
+        "cov_high_vol_pct": 74.19
+      },
+      {
+        "stock": "TCS.NS",
+        "n": 488,
+        "coverage_pct": 76.64,
+        "undercov_pct": 11.68,
+        "overcov_pct": 11.68,
+        "mean_width_pct": 5.219,
+        "median_width_pct": 5.134,
+        "pinball_q10": 0.4218,
+        "pinball_q50": 0.9163,
+        "pinball_q90": 0.4428,
+        "width_vs_err_rho": 0.1108,
+        "cov_2024_pct": 74.39,
+        "cov_2025_pct": 78.93,
+        "cov_low_vol_pct": 76.19,
+        "cov_high_vol_pct": 78.38
+      },
+      {
+        "stock": "ICICIBANK.NS",
+        "n": 488,
+        "coverage_pct": 77.46,
+        "undercov_pct": 10.04,
+        "overcov_pct": 12.5,
+        "mean_width_pct": 4.895,
+        "median_width_pct": 4.868,
+        "pinball_q10": 0.3475,
+        "pinball_q50": 0.8764,
+        "pinball_q90": 0.4077,
+        "width_vs_err_rho": 0.2121,
+        "cov_2024_pct": 73.58,
+        "cov_2025_pct": 81.4,
+        "cov_low_vol_pct": 80.28,
+        "cov_high_vol_pct": 79.65
+      }
+    ],
+    "5": [
+      {
+        "stock": "RELIANCE.NS",
+        "n": 486,
+        "coverage_pct": 78.6,
+        "undercov_pct": 11.93,
+        "overcov_pct": 9.47,
+        "mean_width_pct": 7.434,
+        "median_width_pct": 7.052,
+        "pinball_q10": 0.5625,
+        "pinball_q50": 1.1842,
+        "pinball_q90": 0.5685,
+        "width_vs_err_rho": 0.111,
+        "cov_2024_pct": 80.89,
+        "cov_2025_pct": 76.25,
+        "cov_low_vol_pct": 76.04,
+        "cov_high_vol_pct": 80.92
+      },
+      {
+        "stock": "HDFCBANK.NS",
+        "n": 486,
+        "coverage_pct": 80.66,
+        "undercov_pct": 10.08,
+        "overcov_pct": 9.26,
+        "mean_width_pct": 7.127,
+        "median_width_pct": 6.857,
+        "pinball_q10": 0.5812,
+        "pinball_q50": 1.0628,
+        "pinball_q90": 0.4936,
+        "width_vs_err_rho": 0.1246,
+        "cov_2024_pct": 73.58,
+        "cov_2025_pct": 87.92,
+        "cov_low_vol_pct": 81.08,
+        "cov_high_vol_pct": 77.48
+      },
+      {
+        "stock": "INFY.NS",
+        "n": 486,
+        "coverage_pct": 72.84,
+        "undercov_pct": 11.11,
+        "overcov_pct": 16.05,
+        "mean_width_pct": 7.366,
+        "median_width_pct": 7.181,
+        "pinball_q10": 0.6477,
+        "pinball_q50": 1.3381,
+        "pinball_q90": 0.5883,
+        "width_vs_err_rho": 0.0821,
+        "cov_2024_pct": 72.36,
+        "cov_2025_pct": 73.33,
+        "cov_low_vol_pct": 73.68,
+        "cov_high_vol_pct": 66.45
+      },
+      {
+        "stock": "TCS.NS",
+        "n": 486,
+        "coverage_pct": 71.4,
+        "undercov_pct": 12.76,
+        "overcov_pct": 15.84,
+        "mean_width_pct": 6.242,
+        "median_width_pct": 6.094,
+        "pinball_q10": 0.5699,
+        "pinball_q50": 1.2221,
+        "pinball_q90": 0.5591,
+        "width_vs_err_rho": 0.0809,
+        "cov_2024_pct": 68.29,
+        "cov_2025_pct": 74.58,
+        "cov_low_vol_pct": 70.87,
+        "cov_high_vol_pct": 69.59
+      },
+      {
+        "stock": "ICICIBANK.NS",
+        "n": 486,
+        "coverage_pct": 76.75,
+        "undercov_pct": 10.49,
+        "overcov_pct": 12.76,
+        "mean_width_pct": 6.413,
+        "median_width_pct": 6.62,
+        "pinball_q10": 0.431,
+        "pinball_q50": 1.095,
+        "pinball_q90": 0.5046,
+        "width_vs_err_rho": 0.0476,
+        "cov_2024_pct": 76.02,
+        "cov_2025_pct": 77.5,
+        "cov_low_vol_pct": 78.57,
+        "cov_high_vol_pct": 77.88
+      }
+    ],
+    "10": [
+      {
+        "stock": "RELIANCE.NS",
+        "n": 481,
+        "coverage_pct": 74.84,
+        "undercov_pct": 13.1,
+        "overcov_pct": 12.06,
+        "mean_width_pct": 9.86,
+        "median_width_pct": 9.579,
+        "pinball_q10": 0.7817,
+        "pinball_q50": 1.7619,
+        "pinball_q90": 0.7855,
+        "width_vs_err_rho": -0.0011,
+        "cov_2024_pct": 72.76,
+        "cov_2025_pct": 77.02,
+        "cov_low_vol_pct": 71.43,
+        "cov_high_vol_pct": 67.94
+      },
+      {
+        "stock": "HDFCBANK.NS",
+        "n": 481,
+        "coverage_pct": 77.75,
+        "undercov_pct": 10.6,
+        "overcov_pct": 11.64,
+        "mean_width_pct": 9.174,
+        "median_width_pct": 8.858,
+        "pinball_q10": 0.838,
+        "pinball_q50": 1.6681,
+        "pinball_q90": 0.7191,
+        "width_vs_err_rho": 0.0751,
+        "cov_2024_pct": 67.89,
+        "cov_2025_pct": 88.09,
+        "cov_low_vol_pct": 78.38,
+        "cov_high_vol_pct": 74.77
+      },
+      {
+        "stock": "INFY.NS",
+        "n": 481,
+        "coverage_pct": 71.73,
+        "undercov_pct": 13.51,
+        "overcov_pct": 14.76,
+        "mean_width_pct": 10.651,
+        "median_width_pct": 10.503,
+        "pinball_q10": 0.9445,
+        "pinball_q50": 2.0105,
+        "pinball_q90": 0.8431,
+        "width_vs_err_rho": -0.1236,
+        "cov_2024_pct": 71.54,
+        "cov_2025_pct": 71.91,
+        "cov_low_vol_pct": 83.33,
+        "cov_high_vol_pct": 61.29
+      },
+      {
+        "stock": "TCS.NS",
+        "n": 481,
+        "coverage_pct": 73.8,
+        "undercov_pct": 14.76,
+        "overcov_pct": 11.43,
+        "mean_width_pct": 8.725,
+        "median_width_pct": 8.758,
+        "pinball_q10": 0.8041,
+        "pinball_q50": 1.6776,
+        "pinball_q90": 0.7237,
+        "width_vs_err_rho": -0.0034,
+        "cov_2024_pct": 71.54,
+        "cov_2025_pct": 76.17,
+        "cov_low_vol_pct": 71.43,
+        "cov_high_vol_pct": 71.62
+      },
+      {
+        "stock": "ICICIBANK.NS",
+        "n": 481,
+        "coverage_pct": 69.85,
+        "undercov_pct": 13.93,
+        "overcov_pct": 16.22,
+        "mean_width_pct": 9.132,
+        "median_width_pct": 9.325,
+        "pinball_q10": 0.7367,
+        "pinball_q50": 1.7838,
+        "pinball_q90": 0.8211,
+        "width_vs_err_rho": 0.0417,
+        "cov_2024_pct": 74.8,
+        "cov_2025_pct": 64.68,
+        "cov_low_vol_pct": 64.44,
+        "cov_high_vol_pct": 78.76
+      }
+    ]
+  },
+  "portfolio_summary": [
+    {
+      "config": "A. Fixed Risk",
+      "net_return_pct": -0.98,
+      "max_dd_pct": 1.15,
+      "total_trades": 133,
+      "mean_exposure_pct": 2.45,
+      "max_mult_seen": 1.0,
+      "max_planned_risk_pct": 0.4993,
+      "b10_bootstrap": {
+        "net_return_95ci": [
+          -2.33,
+          0.39
+        ],
+        "max_dd_95ci": [
+          0.52,
+          2.47
+        ]
+      }
+    },
+    {
+      "config": "B. Regime Only",
+      "net_return_pct": -1.07,
+      "max_dd_pct": 1.18,
+      "total_trades": 133,
+      "mean_exposure_pct": 2.23,
+      "max_mult_seen": 1.0,
+      "max_planned_risk_pct": 0.4995,
+      "b10_bootstrap": {
+        "net_return_95ci": [
+          -2.28,
+          0.11
+        ],
+        "max_dd_95ci": [
+          0.51,
+          2.42
+        ]
+      }
+    },
+    {
+      "config": "C. Quantile Unc Only",
+      "net_return_pct": -1.09,
+      "max_dd_pct": 1.19,
+      "total_trades": 133,
+      "mean_exposure_pct": 2.27,
+      "max_mult_seen": 1.0,
+      "max_planned_risk_pct": 0.4999,
+      "b10_bootstrap": {
+        "net_return_95ci": [
+          -2.31,
+          0.13
+        ],
+        "max_dd_95ci": [
+          0.53,
+          2.43
+        ]
+      }
+    },
+    {
+      "config": "D. Combined",
+      "net_return_pct": -1.09,
+      "max_dd_pct": 1.18,
+      "total_trades": 133,
+      "mean_exposure_pct": 2.05,
+      "max_mult_seen": 1.0,
+      "max_planned_risk_pct": 0.4997,
+      "b10_bootstrap": {
+        "net_return_95ci": [
+          -2.2,
+          0.01
+        ],
+        "max_dd_95ci": [
+          0.52,
+          2.32
+        ]
+      }
+    }
+  ],
+  "per_stock_risk": {
+    "RELIANCE.NS": {
+      "A. Fixed Risk": {
+        "net_return_pct": 0.51,
+        "max_dd_pct": 1.65,
+        "trades": 15,
+        "win_rate_pct": 53.33,
+        "exposure_pct": 1.59,
+        "avg_mult": 1.0,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4981
+      },
+      "B. Regime Only": {
+        "net_return_pct": 0.32,
+        "max_dd_pct": 1.44,
+        "trades": 15,
+        "win_rate_pct": 53.33,
+        "exposure_pct": 1.44,
+        "avg_mult": 0.9,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4982
+      },
+      "C. Quantile Unc Only": {
+        "net_return_pct": 0.29,
+        "max_dd_pct": 1.43,
+        "trades": 15,
+        "win_rate_pct": 53.33,
+        "exposure_pct": 1.43,
+        "avg_mult": 0.877,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4982
+      },
+      "D. Combined": {
+        "net_return_pct": 0.18,
+        "max_dd_pct": 1.22,
+        "trades": 15,
+        "win_rate_pct": 53.33,
+        "exposure_pct": 1.31,
+        "avg_mult": 0.802,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4982
+      }
+    },
+    "HDFCBANK.NS": {
+      "A. Fixed Risk": {
+        "net_return_pct": 0.43,
+        "max_dd_pct": 0.95,
+        "trades": 17,
+        "win_rate_pct": 70.59,
+        "exposure_pct": 1.49,
+        "avg_mult": 1.0,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4991
+      },
+      "B. Regime Only": {
+        "net_return_pct": 0.33,
+        "max_dd_pct": 0.95,
+        "trades": 17,
+        "win_rate_pct": 70.59,
+        "exposure_pct": 1.45,
+        "avg_mult": 0.971,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4995
+      },
+      "C. Quantile Unc Only": {
+        "net_return_pct": 0.26,
+        "max_dd_pct": 0.95,
+        "trades": 17,
+        "win_rate_pct": 70.59,
+        "exposure_pct": 1.43,
+        "avg_mult": 0.922,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4999
+      },
+      "D. Combined": {
+        "net_return_pct": 0.16,
+        "max_dd_pct": 0.95,
+        "trades": 17,
+        "win_rate_pct": 70.59,
+        "exposure_pct": 1.38,
+        "avg_mult": 0.897,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4923
+      }
+    },
+    "INFY.NS": {
+      "A. Fixed Risk": {
+        "net_return_pct": -4.2,
+        "max_dd_pct": 4.81,
+        "trades": 69,
+        "win_rate_pct": 42.03,
+        "exposure_pct": 6.69,
+        "avg_mult": 0.95,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4993
+      },
+      "B. Regime Only": {
+        "net_return_pct": -4.22,
+        "max_dd_pct": 4.77,
+        "trades": 69,
+        "win_rate_pct": 42.03,
+        "exposure_pct": 5.97,
+        "avg_mult": 0.843,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4989
+      },
+      "C. Quantile Unc Only": {
+        "net_return_pct": -4.4,
+        "max_dd_pct": 4.98,
+        "trades": 69,
+        "win_rate_pct": 42.03,
+        "exposure_pct": 6.26,
+        "avg_mult": 0.893,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4942
+      },
+      "D. Combined": {
+        "net_return_pct": -4.2,
+        "max_dd_pct": 4.71,
+        "trades": 69,
+        "win_rate_pct": 42.03,
+        "exposure_pct": 5.47,
+        "avg_mult": 0.784,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4997
+      }
+    },
+    "TCS.NS": {
+      "A. Fixed Risk": {
+        "net_return_pct": -0.91,
+        "max_dd_pct": 1.23,
+        "trades": 16,
+        "win_rate_pct": 50.0,
+        "exposure_pct": 1.72,
+        "avg_mult": 1.0,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4971
+      },
+      "B. Regime Only": {
+        "net_return_pct": -1.04,
+        "max_dd_pct": 1.28,
+        "trades": 16,
+        "win_rate_pct": 50.0,
+        "exposure_pct": 1.54,
+        "avg_mult": 0.934,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4967
+      },
+      "C. Quantile Unc Only": {
+        "net_return_pct": -0.98,
+        "max_dd_pct": 1.21,
+        "trades": 16,
+        "win_rate_pct": 50.0,
+        "exposure_pct": 1.57,
+        "avg_mult": 0.93,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4958
+      },
+      "D. Combined": {
+        "net_return_pct": -0.96,
+        "max_dd_pct": 1.2,
+        "trades": 16,
+        "win_rate_pct": 50.0,
+        "exposure_pct": 1.44,
+        "avg_mult": 0.871,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4957
+      }
+    },
+    "ICICIBANK.NS": {
+      "A. Fixed Risk": {
+        "net_return_pct": -0.7,
+        "max_dd_pct": 0.79,
+        "trades": 16,
+        "win_rate_pct": 25.0,
+        "exposure_pct": 0.76,
+        "avg_mult": 1.0,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4956
+      },
+      "B. Regime Only": {
+        "net_return_pct": -0.7,
+        "max_dd_pct": 0.79,
+        "trades": 16,
+        "win_rate_pct": 25.0,
+        "exposure_pct": 0.76,
+        "avg_mult": 1.0,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4956
+      },
+      "C. Quantile Unc Only": {
+        "net_return_pct": -0.6,
+        "max_dd_pct": 0.73,
+        "trades": 16,
+        "win_rate_pct": 25.0,
+        "exposure_pct": 0.67,
+        "avg_mult": 0.884,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4922
+      },
+      "D. Combined": {
+        "net_return_pct": -0.6,
+        "max_dd_pct": 0.73,
+        "trades": 16,
+        "win_rate_pct": 25.0,
+        "exposure_pct": 0.67,
+        "avg_mult": 0.884,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4922
+      }
+    }
+  },
+  "cost_stress_reliance": {
+    "5.0bps": {
+      "A. Fixed Risk": {
+        "net_return_pct": 0.51,
+        "max_dd_pct": 1.65,
+        "trades": 15,
+        "win_rate_pct": 53.33,
+        "exposure_pct": 1.59,
+        "avg_mult": 1.0,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4981
+      },
+      "B. Regime Only": {
+        "net_return_pct": 0.32,
+        "max_dd_pct": 1.44,
+        "trades": 15,
+        "win_rate_pct": 53.33,
+        "exposure_pct": 1.44,
+        "avg_mult": 0.9,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4982
+      },
+      "C. Quantile Unc Only": {
+        "net_return_pct": 0.29,
+        "max_dd_pct": 1.43,
+        "trades": 15,
+        "win_rate_pct": 53.33,
+        "exposure_pct": 1.43,
+        "avg_mult": 0.877,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4982
+      },
+      "D. Combined": {
+        "net_return_pct": 0.18,
+        "max_dd_pct": 1.22,
+        "trades": 15,
+        "win_rate_pct": 53.33,
+        "exposure_pct": 1.31,
+        "avg_mult": 0.802,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4982
+      }
+    },
+    "15.0bps": {
+      "A. Fixed Risk": {
+        "net_return_pct": 0.2,
+        "max_dd_pct": 1.74,
+        "trades": 15,
+        "win_rate_pct": 46.67,
+        "exposure_pct": 1.59,
+        "avg_mult": 1.0,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4985
+      },
+      "B. Regime Only": {
+        "net_return_pct": 0.03,
+        "max_dd_pct": 1.52,
+        "trades": 15,
+        "win_rate_pct": 46.67,
+        "exposure_pct": 1.44,
+        "avg_mult": 0.9,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4986
+      },
+      "C. Quantile Unc Only": {
+        "net_return_pct": 0.01,
+        "max_dd_pct": 1.51,
+        "trades": 15,
+        "win_rate_pct": 46.67,
+        "exposure_pct": 1.43,
+        "avg_mult": 0.877,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4986
+      },
+      "D. Combined": {
+        "net_return_pct": -0.07,
+        "max_dd_pct": 1.29,
+        "trades": 15,
+        "win_rate_pct": 46.67,
+        "exposure_pct": 1.31,
+        "avg_mult": 0.802,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4986
+      }
+    },
+    "25.0bps": {
+      "A. Fixed Risk": {
+        "net_return_pct": -0.12,
+        "max_dd_pct": 1.83,
+        "trades": 15,
+        "win_rate_pct": 46.67,
+        "exposure_pct": 1.6,
+        "avg_mult": 1.0,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.4989
+      },
+      "B. Regime Only": {
+        "net_return_pct": -0.26,
+        "max_dd_pct": 1.6,
+        "trades": 15,
+        "win_rate_pct": 46.67,
+        "exposure_pct": 1.44,
+        "avg_mult": 0.9,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.499
+      },
+      "C. Quantile Unc Only": {
+        "net_return_pct": -0.27,
+        "max_dd_pct": 1.6,
+        "trades": 15,
+        "win_rate_pct": 46.67,
+        "exposure_pct": 1.43,
+        "avg_mult": 0.877,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.499
+      },
+      "D. Combined": {
+        "net_return_pct": -0.33,
+        "max_dd_pct": 1.38,
+        "trades": 15,
+        "win_rate_pct": 46.67,
+        "exposure_pct": 1.31,
+        "avg_mult": 0.802,
+        "max_mult_seen": 1.0,
+        "max_planned_risk_pct": 0.499
+      }
+    }
+  }
+}
