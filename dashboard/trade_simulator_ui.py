@@ -9,7 +9,8 @@ def render_trade_simulator() -> None:
     """Render an interactive calculator enforcing production risk caps and NSE delivery costs."""
     st.subheader("Interactive Hypothetical Trade Simulator (No Orders Placed)")
     st.caption(
-        "Reuses production sizing, ATR stop-loss, and NSE equity delivery cost calculations. "
+        "**Simulation Only — Not a Prediction or Guaranteed Return.** "
+        "Reuses production sizing, ATR stop-loss, and NSE equity delivery cost calculations (unslipped inputs; slippage counted once). "
         "Hard limit: risk per trade cannot exceed `0.50%`."
     )
 
@@ -43,6 +44,10 @@ def render_trade_simulator() -> None:
     m4.metric("Capital Required", f"₹{plan.capital_required_inr:,.2f}")
 
     m5, m6, m7 = st.columns(3)
-    m5.metric("Est. Round-Trip Costs + Slippage", f"₹{plan.total_round_trip_cost_inr:,.2f}")
-    m6.metric("Scenario Gross PnL", f"₹{plan.estimated_gross_pnl_inr:+,.2f}")
-    m7.metric("Scenario Net PnL", f"₹{plan.estimated_net_pnl_inr:+,.2f}")
+    m5.metric("Est. Round-Trip Costs (incl. Slippage)", f"₹{plan.total_round_trip_cost_inr:,.2f}")
+    m6.metric("Hypothetical Gross PnL", f"₹{plan.estimated_gross_pnl_inr:+,.2f}")
+    m7.metric("Hypothetical Net PnL", f"₹{plan.estimated_net_pnl_inr:+,.2f}")
+    st.caption(
+        f"Entry Cost: `₹{plan.entry_cost_inr:,.2f}` · Exit Cost: `₹{plan.exit_cost_at_target_inr:,.2f}` · "
+        f"Stop-Loss Floor: `₹{plan.stop_loss:,.2f}` (max planned risk excludes overnight gap risk)."
+    )
